@@ -2,6 +2,20 @@
   "topic": "vendor",
   "articles": [
     {
+      "title": "新型RAT「Olympic」が登場、偽のCloudflare認証で攻撃 - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRlV2WDVYd0VEYUUyOGRqVzFwLVNBSTdiNzJJendaVWJyMlJLTlpsOHJzNmMySDZsbUZaRHdSb3d5M0RnTUwxR3U4cFk2SjVmVTdfNWF4Q2lTT1NwRFdNNGFlUUpvYTVpaGtRQ3dTeTk5WUlqR3ZQblJ4aEpucTNTdFBQd3VyMlJGRDlnb09kVVA?oc=5",
+      "description": "新型RAT「Olympic」が登場、偽のCloudflare認証で攻撃&nbsp;&nbsp;Pasquale Pillitteri",
+      "source": "Pasquale Pillitteri",
+      "publishedAt": "2026-11-28T08:42:10.000Z"
+    },
+    {
+      "title": "Cloudflare, Inc.【NET】 流動資産合計の推移 - ストレイナー",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkckNiZl9ZTmJyeXo0cC1uanc5RVc5VGFld2x5VFQ5TnhsbDRENXJMaTNsQkl5RE0xWGowd2llUk8tOU84YjNuSEgwLXJpQUFrNHVWU191WEJTU1Y1aDQ1YkxKVVVUdWJMdk83WDBtdnNvaVJlZ0VManlzS24?oc=5",
+      "description": "Cloudflare, Inc.【NET】 流動資産合計の推移&nbsp;&nbsp;ストレイナー",
+      "source": "ストレイナー",
+      "publishedAt": "2026-11-27T11:02:18.000Z"
+    },
+    {
       "title": "Cloudflareはなぜネオラボになったのか — Michelle Chen氏（Cloudflare）｜AI Engineer - BigGo ファイナンス",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yVVhWaV9WbGRsN0Vlc2gzcVpKVUNjcGxzdFZ4b2xlVXlkTDZsVU9pY3pmS21RUEJ2cHEwS1lwV3ZtcXMyRVptTmgwVk9zczNsSGF3U0hOU3RPR0FxaWc?oc=5",
       "description": "Cloudflareはなぜネオラボになったのか — Michelle Chen氏（Cloudflare）｜AI Engineer&nbsp;&nbsp;BigGo ファイナンス",
@@ -14,6 +28,13 @@
       "description": "PoCがSYSTEM権限に到達、CrowdStrikeがFalconFlankのゼロデイを調査&nbsp;&nbsp;eSecurity Planet",
       "source": "eSecurity Planet",
       "publishedAt": "2026-11-26T23:39:50.000Z"
+    },
+    {
+      "title": "サイバーセキュリティ総研、無料ウェビナー「AI時代の脅威に備える！ - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPcXVvTW9RYWVtSXBoM0JRQkpFaXd3Qml1Z3kwV2NGTkdoY25NM2JQQmZfNmlUNzVpelVPcWhDcmQxOE5CdGZnOXEwY09ZLUFBZTM1TFdaMjEweExkZERYR01RLS1HeVVJ?oc=5",
+      "description": "サイバーセキュリティ総研、無料ウェビナー「AI時代の脅威に備える！&nbsp;&nbsp;ニコニコニュース",
+      "source": "ニコニコニュース",
+      "publishedAt": "2026-11-26T16:30:21.000Z"
     },
     {
       "title": "2026年～2031年のZscaler Tokenized Stock (Reality)（RZS）の価格予測 - Bybit",
@@ -30,25 +51,11 @@
       "publishedAt": "2026-11-26T02:04:06.000Z"
     },
     {
-      "title": "無料のCloudflareアカウントを使って動かすパーソナルAIエージェント「Talorys」 - GIGAZINE",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14ZTU3Qlc3QUhLS0FXTnNjZzRLdWV3WHd0SC1vNFphOFhOVmIwZ3N0aFZnd29OZVQ3Z0VSeDJQTlJLdDBJTzk4WV91UlJPODRSczltM3dR?oc=5",
-      "description": "無料のCloudflareアカウントを使って動かすパーソナルAIエージェント「Talorys」&nbsp;&nbsp;GIGAZINE",
-      "source": "GIGAZINE",
-      "publishedAt": "2026-11-25T14:00:00.000Z"
-    },
-    {
       "title": "CrowdStrikeの不具合アップデートが世界規模のMicrosoft障害を引き起こす - eSecurity Planet",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRzNDbEpEbUJhdzNUWG1aSUgwZ3JzN3dJZEF4OU5uWjVubXlqNDlHVkE3ejZVNjFXQmx6NFdBRlp1Z01XM1VBRFJBLUJPUm9sYjY2dG1Wd3kxSG1xWU9zZFNCbzQ0eVZaTWg4cjRNTW1aejNsTE94MUJfbTE5djZHY2JrNFkyMW1meGZVdmlaWXExOTB6Y0hscHpCR1lsLTl6cXd0LVRJNA?oc=5",
       "description": "CrowdStrikeの不具合アップデートが世界規模のMicrosoft障害を引き起こす&nbsp;&nbsp;eSecurity Planet",
       "source": "eSecurity Planet",
-      "publishedAt": "2026-11-24T22:08:51.000Z"
-    },
-    {
-      "title": "Cloudflare Radarの「Zero Wire」、脆弱性の影響範囲や深刻度を調べられるページをCVEごとに公開 - gihyo.jp",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xVi03WHBaZXNLWmx4ZTJGUDd6NXpJYkNUYkJxbDJFYWFvRDMzdHRJeXlqRmdiUGhUNjFnalhtS0h2cmlUYkZBc21TdEl3RW0zNTI1a2g0ZVFsejNYdDI0c0ViMHJtMm1OVGdXNUxUQUo?oc=5",
-      "description": "Cloudflare Radarの「Zero Wire」、脆弱性の影響範囲や深刻度を調べられるページをCVEごとに公開&nbsp;&nbsp;gihyo.jp",
-      "source": "gihyo.jp",
-      "publishedAt": "2026-11-21T07:57:36.000Z"
+      "publishedAt": "2026-11-25T08:00:00.000Z"
     },
     {
       "title": "Nikesh Aroraが語る、取引の成立、買収による成長、そしてサイバーセキュリティの未来｜David Senra - BigGo ファイナンス",
@@ -58,6 +65,13 @@
       "publishedAt": "2026-11-09T14:09:59.000Z"
     },
     {
+      "title": "Anthropic、Claude Coworkの仮想マシン内にEDRセンサーを導入可能に CrowdStrikeなど7社に対応、AIエージェントの実行状況を監視|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVE9pT0JIaXVGSl9GQklxaUJhSG9hZmF4c2x1dTZXVFRsM1dhYVJ4aFh6N1pyZzBJNlRVa1VOTUhMbU1TTE9Iem5PenJXV2ZNeE0wcjd1a0RsNnNKd1NHbElLTDFzVllWenVzaTktdHlQRkI0NkxJRG5NdlhaY1BxUms5M2RiX2d2SUtwTEdSZTJTeC1zd3k0WC1FODRsdXMxdEVycnhjQ3RQWk9R?oc=5",
+      "description": "Anthropic、Claude Coworkの仮想マシン内にEDRセンサーを導入可能に CrowdStrikeなど7社に対応、AIエージェントの実行状況を監視|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "source": "合同会社ロケットボーイズ",
+      "publishedAt": "2026-11-04T08:00:00.000Z"
+    },
+    {
       "title": "ProofpointによるVaronis買収、63億ドルのAIセキュリティプラットフォームを試す - remio",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWEFlakdzMDdxdkdpS2RaTVIxdFd2MkJOeHdzSW1pODY5VXgtLVZZb1FNVU5wUF9URzBzZ1ZmVUpwb0I5bmdfbDl3Wkc1a183VGFXNG5PSzRaVEJvNkRfQkExNkwzSklLekZXLUFrT0FsUDdHRWpGQ1VSYmtUekMtZHBfdFR5eWpTZVd5VWFQVmowNXdtTklCVlZwWldaSWhVaHBfV3RnQ0pYVW9DaVE?oc=5",
       "description": "ProofpointによるVaronis買収、63億ドルのAIセキュリティプラットフォームを試す&nbsp;&nbsp;remio",
@@ -65,17 +79,17 @@
       "publishedAt": "2026-10-21T04:06:51.000Z"
     },
     {
-      "title": "キヤノンMJグループが網屋の「Verona」を活用した中小企業向けSASEサービスを提供開始 - ニュースメディアVOIX",
+      "title": "キヤノンMJグループが���屋の「Verona」を活用した中小企業向けSASEサービスを提供開始 - ニュースメディアVOIX",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvcnZGMDhMUHdXYk1Vc01US3RtRXh3OHpkNms5Ulp2N0xxZ2pxemRXam9OcEVFN3pMbmZrUVE3eHVlVUgxR0NzTWl1TFZXYXJGSjVxUjVTYjRkTnQtU3RYbG5QSjc0Uzg?oc=5",
       "description": "キヤノンMJグループが網屋の「Verona」を活用した中小企業向けSASEサービスを提供開始&nbsp;&nbsp;ニュースメディアVOIX",
       "source": "ニュースメディアVOIX",
       "publishedAt": "2026-10-20T07:00:00.000Z"
     },
     {
-      "title": "キヤノンMJグループの中小企業向けに特化したSASEサービスに網屋の「Verona」を提供 - 時事ドットコム",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aRk1YZWdLbHdBc1hBR0UxNTA2N1JIZDVJYmswNElQNUhEZktyRDFReHZhZTBuRnQ5N2x4YUZnQ2gwRFBNR1hWT1hzcTdEeFpfY2UyTThUMFV3bjJwM0Z2SE9XY1h4MzQwOUZJ?oc=5",
-      "description": "キヤノンMJグループの中小企業向けに特化したSASEサービスに網屋の「Verona」を提供&nbsp;&nbsp;時事ドットコム",
-      "source": "時事ドットコム",
+      "title": "網屋がキヤノンMJの中小企業向けSASEにVeronaを提供 - ニュースメディアVOIX",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HbEVQMUpYdHA4dDZ5NnNFX0dtbkpNRTF2ajVFRnRNbkZaWGVIc00yODh0eUxLZzJQYTVENkFIcks1Vmw5Y3ZiYjFuTFN4R1VjRWNR?oc=5",
+      "description": "網屋がキヤノンMJの中小企業向けSASEにVeronaを提供&nbsp;&nbsp;ニュースメディアVOIX",
+      "source": "ニュースメディアVOIX",
       "publishedAt": "2026-10-19T07:00:00.000Z"
     },
     {
@@ -100,13 +114,6 @@
       "publishedAt": "2026-08-13T12:49:19.000Z"
     },
     {
-      "title": "LLM発展後のEDRとの攻防 - 検知ロジックの解析がもたらす攻撃・防御の変化 - gmo-cybersecurity.com",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0d3AxdUdFWHB3WHc5ZVRJUDhiMGJHdTdvUWpEU1hPUXZzRWFsLWNGSllTOXdoOC1qWl9KYjc5ZTF5NDFfTHVnZUZRcnJRZHZkSUVkOWpFenZZLWdWN21lV29wZ25VVjBTRnlNNw?oc=5",
-      "description": "LLM発展後のEDRとの攻防 - 検知ロジックの解析がもたらす攻撃・防御の変化&nbsp;&nbsp;gmo-cybersecurity.com",
-      "source": "gmo-cybersecurity.com",
-      "publishedAt": "2026-08-04T07:00:00.000Z"
-    },
-    {
       "title": "Cato Networks APJ Partner Summit 2026にて「Rising Star Partner 2026, Japan」および「Marketing Excellence Award 2025, Japan」を受賞 - ソフトバンク",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BWFBoV0VvWFlSbDJ6NmdyWjNPWm83eWJXbkRsdy1lbjMxalZJaFVRSy1jX3pCUHVfNGk4anotLWtkaGRzU0JSUVhpZ2ZSaDRSOER0R1pPLTVaZXZMQmpj?oc=5",
       "description": "Cato Networks APJ Partner Summit 2026にて「Rising Star Partner 2026, Japan」および「Marketing Excellence Award 2025, Japan」を受賞&nbsp;&nbsp;ソフトバンク",
@@ -119,13 +126,6 @@
       "description": "次は“シャドーAIエージェント”が標的？ Cato Networks幹部が語る、次世代脅威への対抗策 (1/2)&nbsp;&nbsp;ASCII.jp",
       "source": "ASCII.jp",
       "publishedAt": "2026-07-13T07:00:00.000Z"
-    },
-    {
-      "title": "ランサムウェア攻撃における「EDR回避」事例から考える「セキュリティの原則」 - www.trendmicro.com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTXhGblhnWnUzbHRFcWZzZmJWT1FBa3V4anF2Yjh0QkJsLVhSVEhpd2EweGFRU3dyTG15WHJJQTZWYkZNRnpfQUo5dVViMThaQW9MYWZzOGcyakZXR19KaHFtR3poZmhZQmg2RkFLbjVlT2p4MzVNX0lLeTh1QmdBMXVfRQ?oc=5",
-      "description": "ランサムウェア攻撃における「EDR回避」事例から考える「セキュリティの原則」&nbsp;&nbsp;www.trendmicro.com",
-      "source": "www.trendmicro.com",
-      "publishedAt": "2026-06-10T07:00:00.000Z"
     }
   ]
 }
