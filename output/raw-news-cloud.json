@@ -2,6 +2,20 @@
   "topic": "cloud",
   "articles": [
     {
+      "title": "最先端の製品・サービスが集結──「TD SYNNEX Inspire Japan 2026」に見るITビジネスの未来 - マイナビニュース",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YVjIyX1JzZ09VRFdmcGVsVU1DM3AxZ1ZwRE0tUlM1M1ItaDRfSktyZHpfMWxMaW9fZ2hPLUp1NWFDOEZ0VGsyaWpmRkhDQmluM1dmZ2NDZ1FZRUp0WG1tOWk5OHEwRVU?oc=5",
+      "description": "最先端の製品・サービスが集結──「TD SYNNEX Inspire Japan 2026」に見るITビジネスの未来&nbsp;&nbsp;マイナビニュース",
+      "source": "マイナビニュース",
+      "publishedAt": "2026-11-30T01:00:00.000Z"
+    },
+    {
+      "title": "AIインフラ投資の焦点は需要から回収へ？ネオクラウド・光通信と資金調達を解説 - ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UdWxJRTJiQWhMTG9sZUxkemE1elZpOFhEbWRDM3B4SlpzLUxfdW85aEZZTTcxMm8zOExCRVFpTC1DckNCbW5admtkWXJQMTloc0tEMndsODdnZXFqQTFF?oc=5",
+      "description": "AIインフラ投資の焦点は需要から回収へ？ネオクラウド・光通信と資金調達を解説&nbsp;&nbsp;ライブドアニュース",
+      "source": "ライブドアニュース",
+      "publishedAt": "2026-11-29T03:05:39.000Z"
+    },
+    {
       "title": "SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」 - ITmedia",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uM0xrX2dPemxkLURQNnJ1YzdvYmtEUVRiZ0NxM2d1OUwwQkI5alY4bnp5SGZ5OVlWM1ZFTnhvaXE4NFBGOUFlMmVJYUZDUklRQi1lMGVEbFZOZmJCSlk3NUVoSEFZZjN3OFBmV0c4d1JyNmpE?oc=5",
       "description": "SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」&nbsp;&nbsp;ITmedia",
@@ -13,28 +27,14 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IejVUZEZUTTY4b096dDRGY0JVT3JPcEFTXy14MjN2X19UaUhEMGZJWmFucXNrd1JXT3lTejRMSkZZZmlHcHpoSnFKR29yYmFhWXY0S25iS3B6cTk4UUYyQTlzYmNfMEgzcy0tdzBLSVY4d0Z4UDlkM08yTGhHdlE?oc=5",
       "description": "AIクラウド株急落で露呈、「資金調達バブルの転換点」と数兆円規模の債務&nbsp;&nbsp;Yahoo!ニュース",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-28T22:34:08.000Z"
+      "publishedAt": "2026-11-28T22:30:00.000Z"
     },
     {
-      "title": "イスラエルがデータセンター建設を加速させる。ベトナムはそこから何を学ぶべきか？ - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbW9yTThQUElETkRZM3k3ZTRjbFBPNnJ0QXhvcE56Y0s3TEgwQll5NndMWTRNdnRqcUJDWU14VHpxM3Q4MndxYkVBRzJIVUVPc3d4Zm1QNHJJVHZoeTR3RDNlOWRIc19JY3RkZUtZWWpSRGhhb1g5YmFJNXZ2clhMa24zNFBwTWpEUEpPcnBjWmRXTUN6T3EzVE9IV3YzQQ?oc=5",
-      "description": "イスラエルがデータセンター建設を加速させる。ベトナムはそこから何を学ぶべきか？&nbsp;&nbsp;Vietnam.vn",
-      "source": "Vietnam.vn",
-      "publishedAt": "2026-11-28T17:08:53.000Z"
-    },
-    {
-      "title": "米空軍クラウドに不正侵入と報道、国防総省「システムは安全」 - AFPBB News",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CaU5BSkw3MWVrR2w2cWxuVU9heUlDUXA4VThvNVR0dldGWnlYYWxoamZQbks2WThOV3VhRVMtNkV1OVdnQkJvaWdia3VCcFFydlHSAVRBVV95cUxQUF8tWjliWTdiaXdEV3llMXk0cmtWNUM5M1JtYm84NUViMGxHaDZ3QlBSUDdRd1ZGbk5xYnVTelpPUy12Z3dIZUNSYXlqYU4wcGtTOEE?oc=5",
-      "description": "米空軍クラウドに不正侵入と報道、国防総省「システム��安全」&nbsp;&nbsp;AFPBB News",
-      "source": "AFPBB News",
-      "publishedAt": "2026-11-28T05:32:34.000Z"
-    },
-    {
-      "title": "さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表 - Publickey",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiVkU3Ulh3eHZXcEpDNnRlVDdJMThDZlYxSFdQLVJGQkxocVktYWxucU4wTWFqb1lISmhHWk1FUW5wVXdMMTdqZFNmeF9NY2M2LWN3aVJKZFJVaTg?oc=5",
-      "description": "さくらのクラウド、新ネットワーク基盤、新データベースサービスなど投入。東京リージョン第三ゾーン新設も発表&nbsp;&nbsp;Publickey",
-      "source": "Publickey",
-      "publishedAt": "2026-11-26T13:55:24.000Z"
+      "title": "株式会社G-gen、「Google Cloud Partner Tech Influencer Challenge 2026」において最優秀賞���受賞 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BUVlHUlpUejB2dzUxZlE0aFh0dHhUbXQ0UUFMd3RiZl9sRGJXemMyOWNUMjgtWVR3VXhMZWdFaG1DeGR3NVd0aXdpR3B3WjBjUnNwaWdkdG95V1YxcXZQbFZtUTN3VFFp?oc=5",
+      "description": "株式会社G-gen、「Google Cloud Partner Tech Influencer Challenge 2026」において最優秀賞を受賞&nbsp;&nbsp;ニコニコニュース",
+      "source": "ニコニコニュース",
+      "publishedAt": "2026-11-26T17:00:14.000Z"
     },
     {
       "title": "さくらインターネット、AWSやAzureなど他クラウドをバックアップ可能な新ストレージ「Object Storage Suite」（OS2）発表 - Publickey",
@@ -44,11 +44,11 @@
       "publishedAt": "2026-11-26T13:49:24.000Z"
     },
     {
-      "title": "Google Cloud Partner Top Engineer 2027 アワード プログラム 受賞者発表 - Google Cloud",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU2hSOVJSSl84WHktTFNHVl9laTJPSjFUT1hPUGxJWXprY3hCUkNXWEVZeHVRQ2tRVFFPREpjTVZzcTJJSHIwLWVVcW50VVdxWE5HdkZJN0dCRktFNnpQQ05SdDBCX0dES3h3ME8wMF9SenFZekRqekJBRjNRSGlvd054bGtCUE9RWlE0VFlicmZPU2VDQURNdFd4aGo2WXc4YWdZMGkyUDN4U00zOGd2cVdiZEZCTGEwcDFoYVVhR3NKZURmZ1M5Q2VBaw?oc=5",
-      "description": "Google Cloud Partner Top Engineer 2027 アワード プログラム 受賞者発表&nbsp;&nbsp;Google Cloud",
-      "source": "Google Cloud",
-      "publishedAt": "2026-11-24T23:28:20.000Z"
+      "title": "クラウドサービス「Notion」のAI機能委託先への不正アクセスに関するお知らせ（第一報） - 株式会社SmartHR",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8tU0NTVFY3cHp4S09YcXNUaDRzWWRXNG1YNUZVMmFqNTNHY1VyQS1rVUVCTjlxdWdNckw4NHgyWEVWVlp1M0tqOVhDMl9tMjBNaElB?oc=5",
+      "description": "クラウドサービス「Notion」のAI機能委託先への不正アクセスに関するお知らせ（第一報）&nbsp;&nbsp;株式会社SmartHR",
+      "source": "株式会社SmartHR",
+      "publishedAt": "2026-11-17T08:00:00.000Z"
     },
     {
       "title": "Oracle AI Database@Azure, Google Cloud, AWS：技術記事一覧 - Oracle Blogs",
@@ -65,11 +65,11 @@
       "publishedAt": "2026-11-13T08:00:00.000Z"
     },
     {
-      "title": "Google Cloud と NVIDIA が共同エンジニアリングのコラボレーションを拡大、エージェントの時代に向けてインフラストラクチャを拡張 - Google Cloud",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcF9JcmI2eFBnczR5RjA3b05ONTZWQ1NrU0V0OEk4TDNVMUpzemlFVFBndWJncHEwRS1TRnlyMVl2d3EyRUdnMEk3R0Y1OFJZakh6azc1Rmd5Rm43NUQ5djVJTnJiLVdHQzBfQlpiVHNwWjVhcE9JbktWZjlrNU51dUduTlk2WWNBVTdvLU5uTEFWaUZYcjdubV9JbHA2RTctc05YSmcyVHlEVE1lVDBnYg?oc=5",
-      "description": "Google Cloud と NVIDIA が共同エンジニアリングのコラボレーションを拡大、エージェントの時代に向けてインフラストラクチャを拡張&nbsp;&nbsp;Google Cloud",
-      "source": "Google Cloud",
-      "publishedAt": "2026-11-13T08:00:00.000Z"
+      "title": "AI を活用した総点検で発見 ～ デジタルアーツのクラウドサービス運用環境に不正アクセス - ScanNetSecurity",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEcjBXYzVzY2haRHNDbzZMMW5oaDRtS0ZldkpGT29UbUpONEliVE1GZVZndDBMdlgxYlNlU1ZzWUpoZlp5M2pSdlBtOTdoMDJ0ZXAxVlZJbng3TzdfQVlhdHd2NDZmS3NOd2VSNQ?oc=5",
+      "description": "AI を活用した総点検で発見 ～ デジタルアーツのクラウドサービス運用環境に不正アクセス&nbsp;&nbsp;ScanNetSecurity",
+      "source": "ScanNetSecurity",
+      "publishedAt": "2026-11-02T08:00:00.000Z"
     }
   ]
 }
