@@ -2,18 +2,25 @@
   "topic": "network",
   "articles": [
     {
+      "title": "アルファネット、AIとホワイトハッカーによる「AI ネットワーク脆弱性診断サービス」を提供開始 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tX3ZoQkx4Ulp3bjNyRFR3ZUZjNHEzejQtOVdwZ3MtQmFzU3ZzcVEwVk95OXd5SWV4U2xmWkd0bEVZamo2NHRsdVBmQjhYTEF4QjBSemRuZDVPZTRST1VYZWNKZFI1NDFCSG13NnNBWEtLTkNWTHc?oc=5",
+      "description": "アルファネット、AIとホワイトハッカーによる「AI ネットワーク脆弱性診断サービス」を提供開始&nbsp;&nbsp;ニコニコニュース",
+      "source": "ニコニコニュース",
+      "publishedAt": "2026-12-01T05:45:24.000Z"
+    },
+    {
+      "title": "アルファネット、AIネットワーク脆弱性診断サービスを開始 - Dellows News",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9NQ25DbTBJeFl6ZnZPVlh3VFE2dmszdzlnX2xOS2hNSGtWZldNTV9IUnVVQkgxQmhCT2dGeGFaYm40eTN4RFlr?oc=5",
+      "description": "アルファネット、AIネットワーク脆弱性診断サービスを開始&nbsp;&nbsp;Dellows News",
+      "source": "Dellows News",
+      "publishedAt": "2026-12-01T01:00:02.000Z"
+    },
+    {
       "title": "人材不足とAIの脅威に全方位の防御を――ＪＢＣＣグループ×Palo Alto Networksが実現する「全体最適」の次世代セキュリティ運用 - ITmedia",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kNXhLMk85NFljZzNyejgtQnFncUVWMy15cFVzdDNSWU1Ha3Y2T29zN1NXOEZJZTc2YnZCbXVHdVc0bmRlVGxnblJMTGltbmtocHIxcllTS2NSaUpFQVRTeTJUMGVndEVDaTdQRHQyVU16UQ?oc=5",
       "description": "人材不足とAIの脅威に全方位の防御を――ＪＢＣＣグループ×Palo Alto Networksが実現する「全体最適」の次世代セキュリティ運用&nbsp;&nbsp;ITmedia",
       "source": "ITmedia",
       "publishedAt": "2026-11-27T01:00:00.000Z"
-    },
-    {
-      "title": "DellのネットワークOS「Enterprise SONiC」に重大な脆弱性(CVE-2026-103782 他)、CVSS最大9.9 独自コードの13件をバージョン4.6.1で修正|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcFlxZFMwUGl4M3lXbkFVdkdSN3dkT2YzLUY1aHp3Wk8yc3ZDQnIyY0lvcWRCSV9GWThnVWh4VVFtaGlfSnhaX2pNaGswY0E3ZGR5LUtnZnhsMUJ5UWdGd04wdGtOUkNEeFNfQUFvNldYNjQ2T3pnVk9DR3RrU2kwQjU3TjQwN01OQlY3dVpVajRnSW5yUlhkcw?oc=5",
-      "description": "DellのネットワークOS「Enterprise SONiC」に重大な脆弱性(CVE-2026-103782 他)、CVSS最大9.9 独自コードの13件をバージョン4.6.1で修正|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
-      "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-11-27T00:00:52.000Z"
     },
     {
       "title": "中国、Palo Alto Networks製品のサイバーセキュリティ審査を開始 - eSecurity Planet",
@@ -23,27 +30,6 @@
       "publishedAt": "2026-11-26T08:00:00.000Z"
     },
     {
-      "title": "SD-WANの市場規模、シェア、動向、2032年までの世界予測（MarketsandMarkets） - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YLXFQZF9KNkM2b1lTRUZiLXg3RFAtTVZFcy1mNXZwWTRiVTZfYkEwdXhpSVY3dmo2VHVfRUstbDFINU8xTXBhTy1PVVBYbUx3aW9aNTV3Mnc4c2tDWjZUblBYeWplVDlfUFBYVDgzbi05bzBSLWc?oc=5",
-      "description": "SD-WANの市場規模、シェア、動向、2032年までの世界予測（MarketsandMarkets）&nbsp;&nbsp;ニコニコニュース",
-      "source": "ニコニコニュース",
-      "publishedAt": "2026-11-26T00:09:18.000Z"
-    },
-    {
-      "title": "SD-WANの市場規模、シェア、動向、2032年までの世界予測（MarketsandMarkets） - Excite エキサイト",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YbVZPdVNGRFpWcndjRDhBUmVWejAxd0pJMUU2UW9iUmJjMFpka1FRSjFaUlo4TzRBSEFMdk5JeHBXQ3JiSUZUVTdCZEZTWm13MWplVm5wb3dsQWZFUzZXVVVnZkd0cVdxcEE?oc=5",
-      "description": "SD-WANの市場規模、シェア、動向、2032年までの世界予測（MarketsandMarkets）&nbsp;&nbsp;Excite エキサイト",
-      "source": "Excite エキサイト",
-      "publishedAt": "2026-11-26T00:00:00.000Z"
-    },
-    {
-      "title": "InfraTrust、ネットワーク機器に組み込まれたソフトウェアの脆弱性が悪用されていると警告 - Mezha.net",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT3ZOM2xURGx5VHNEeGFxUERpZFQ5UjBJYVFwb285SE4yTFNGYUM4Z1N6VThXdDBLanE4SDZEamh2TkNkcXpkZlQ4OTRzOUo1MUUzc3ZkYV8xanp2RkhRYnpOUE0tQkZzYnpVNjdSNmc1UllfVGNXZnpWdTl3alp6cFBzT1VGcE50dWZXVjA0VHAtQjN2WlhVZENQc2g?oc=5",
-      "description": "InfraTrust、ネットワーク機器に組み込まれたソフトウェアの脆弱性が悪用されていると警告&nbsp;&nbsp;Mezha.net",
-      "source": "Mezha.net",
-      "publishedAt": "2026-11-25T08:15:00.000Z"
-    },
-    {
       "title": "Palo Alto Networks、PAN-OSとIdiraに重大脆弱性 NGINX2Root・Java4Shellが影響 - 合同会社ロケットボーイズ",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ3lZNzZOUmdrdS1XTVdmVkMzbjFGeUNKM2I5M3B3WTRJaW90cVhtR1A0M3dySDRBWWpfZE5QZ3Z4TV9vSE9sdFZxTnU0MnNHeFByVUhfYkJvUHROSEhnUUh3RUZsdmFXUzdHMllOR3B2R2FzeS1MODFHVkZSSlhRU2dvaDBINXBwcUQtckVVTDBVRjNRZXhsdVo4eFdDdw?oc=5",
       "description": "Palo Alto Networks、PAN-OSとIdiraに重大脆弱性 NGINX2Root・Java4Shellが影響&nbsp;&nbsp;合同会社ロケットボーイズ",
@@ -51,18 +37,25 @@
       "publishedAt": "2026-11-23T20:30:04.000Z"
     },
     {
-      "title": "グローバルネットワークセキュリティ ファイアウォール市場調査データ2026：販売量、平均価格、成長トレンド - Newscast.jp",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QYURrb1BNYTljTjNsc2tVTUFiYXdKa3A4VC02cmhLUnBUZ1FGU0FzQXJQbGZsZG1EVk9fekFlNnFMem5kY29TbWRvZ00zM1U?oc=5",
-      "description": "グローバルネットワークセキュリティ ファイアウォール市場調査データ2026：販売量、平均価格、成長トレンド&nbsp;&nbsp;Newscast.jp",
+      "title": "ネットワークセキュリティ ファイアウォール市場分析レポート：売上拡大、価格変動、需要予測2026-2032 - Newscast.jp",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oNG0yTUVBckFBcm1BTUgxNndhWU5xSGVpTDlEeE8zNktJbGZMdHdSbndsRk9lMFR1eUxWcHdhWEJHcjZ4ZmRvY095LU9zLUE?oc=5",
+      "description": "ネットワークセキュリティ ファイアウォール市場分析レポート：売上拡大、価格変動、需要予測2026-2032&nbsp;&nbsp;Newscast.jp",
       "source": "Newscast.jp",
-      "publishedAt": "2026-11-23T06:30:00.000Z"
+      "publishedAt": "2026-11-20T08:00:00.000Z"
     },
     {
-      "title": "Palo Alto’s CEO Says AI Security “Could Be Bigger Than What We Do Today.” Here’s the Math - TIKR.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNjJ4LUxOeFBNZFU4TFYwZm0ta3dMRFNid0dwWEZwUkpTNW5nTWFHaGdVOElWa0ZvLWNRNE15TVM4SWdMYjZ5MTRjUlo1bnE5dmU3Q1g5VG9PNHRKeFI1TDlQcVlieC1XRWR2UGZ6bVM5WmVJVHFGcW1UTjRmbG1xOGM4OVlCcWhXTUYxOGpONEVKQ3I4UndHMG1iVzNrQ3J1a2pya1NxOG1WRUdaazkwRzh3RQ?oc=5",
-      "description": "Palo Alto’s CEO Says AI Security “Could Be Bigger Than What We Do Today.” Here’s the Math&nbsp;&nbsp;TIKR.com",
-      "source": "TIKR.com",
-      "publishedAt": "2026-11-19T23:46:28.000Z"
+      "title": "AI時代の「時間との戦い」に挑むテクマトリックス Palo Alto Networks製品を自社で使い倒した知見で販売パートナーを支援 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MU0xGUVQ2c2hHMmlXSG5hZ1h3VHhNSE5ld2k5aTV6NVV1OUMwdFQ5bFU2aDhYMzFsajBhTmlwSzd6RnBsMS0yTnhhOGpDdEYtX2Y1MXhXVEVEaWt5S3FqSFNuOExSVElDYWJGemQ5akZPQQ?oc=5",
+      "description": "AI時代の「時間との戦い」に挑むテクマトリックス Palo Alto Networks製品を自社で使い倒した知見で販売パートナーを支援&nbsp;&nbsp;ITmedia",
+      "source": "ITmedia",
+      "publishedAt": "2026-11-13T08:00:00.000Z"
+    },
+    {
+      "title": "Web アプリケーション ファイアウォール [WAF] 市場規模、シェア、2026 ～ 2034 年 - Fortune Business Insights",
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNQk5nSE5oRkY2WWw1d2JpVkhGV29LRGlCc3Q5SWhuVENidVBZeUJlQWRBU1hzYWZ2cExVbnZZVUtocko4QThEbng4ZTZydlJ6WDd2R3c5WG56QjdlLThzME5lcUZtdE5iWkZwLU9OUTMzZGljbXN2by14ZmpFdm1MNWFMV1JkSVNVTTM1UjVjNWxISjYwMU5JR0NmR3hiRVZQcHY2czZ2dzV2ZDdaZzVQdk96aHNJX3BETTNEZWVGODBuVkNRN1FJdWlDZTZ4WGRfSTZZajdDd1FmejZOM1Ztc2U4eTdPaDBHcm5NZFBxaDdtZ1pQLTJhQTVoTUIxYXdwc1BpaEg2aWw1a0xscldRcm1RX2JYb0lkdmlfUFZkSUJfSF8wZjgtZDRHb2lKalZscXVyaXRuUW9PNWFYVE1scGtwSjlDVzlIQ2tfUlEyUXd1d3ZTSlV0Q0ViQQ?oc=5",
+      "description": "Web アプリケーション ファイアウォール [WAF] 市場規模、シェア、2026 ～ 2034 年&nbsp;&nbsp;Fortune Business Insights",
+      "source": "Fortune Business Insights",
+      "publishedAt": "2026-11-09T08:00:00.000Z"
     },
     {
       "title": "Genians「企業内部ネットワークのPHP機器96%、『PHP2Shell』脆弱性に露出」 - BigGo ファイナンス",
@@ -70,6 +63,13 @@
       "description": "Genians「企業内部ネットワークのPHP機器96%、『PHP2Shell』脆弱性に露出」&nbsp;&nbsp;BigGo ファイナンス",
       "source": "BigGo ファイナンス",
       "publishedAt": "2026-10-29T07:00:00.000Z"
+    },
+    {
+      "title": "SD-WANの次は、次世代LAN？ キャンパスNaaSが告げる「ネットワークは所有しない」時代 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9FQ3FVUDkwdlRlZDk2b0hVV1RSRWZWSnptTURIVUljMzFWM2l5Qlo2RFhDanNVN0t2bU5ldUdCdEFTNHNtSm9maUVxNURNa0QtYkUxTHVfamxYdlFSWDJtMk94TjEweDZlWTRuV1pELWdoQQ?oc=5",
+      "description": "SD-WANの次は、次世代LAN？ キャンパスNaaSが告げる「ネットワークは所有しない」時代&nbsp;&nbsp;ITmedia",
+      "source": "ITmedia",
+      "publishedAt": "2026-04-21T07:00:00.000Z"
     }
   ]
 }

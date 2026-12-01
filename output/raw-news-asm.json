@@ -2,46 +2,46 @@
   "topic": "asm",
   "articles": [
     {
-      "title": "日鉄ソリューションズの外為サービス「CrossMeetz」に不正アクセス、山形銀行の法人の外国送金依頼情報が漏洩-PDF表示機能の脆弱性を悪用|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX3NHZGJFYW1oRUNKaG5jbWhwMUd6Vzl2dVlRWVAzUDEtYnBreU5rUUtvMzZrMFpDanRRZms0eXdiQW9sSEdmbFpUNzZrMGRlSXN0aGd3QXYxa0pIUG43WS1LaUxDeTZnczdLdFRMeTdnMHF6WkFtbm5GalpJa3lfNjI2d1M4OXN1cVlGcUJfX3FST0ZxOHJzbHJVOV8?oc=5",
-      "description": "日鉄ソリューションズの外為サービス「CrossMeetz」に不正アクセス、山形銀行の法人の外国送金依頼情報が漏洩-PDF表示機能の脆弱性を悪用|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
-      "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-11-30T00:00:41.000Z"
+      "title": "GMOイエラエ、「ネットde診断 ASM」にAIの脆弱性対策支援機能 対策に着手する順番の目安を提示 - ドローントリビューン",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IS1RDSlU0NXpYa1lTQ1RzUnlBNFZlN3MzWUtKQzNuQjVSeVUyS2M2MG1Dc251RGFrUlJoY21sMDJ6U3ZlY3JzWUhNc2NSdzlr?oc=5",
+      "description": "GMOイエラエ、「ネットde診断 ASM」にAIの脆弱性対策支援機能 対策に着手する順番の目安を提示&nbsp;&nbsp;ドローントリビューン",
+      "source": "ドローントリビューン",
+      "publishedAt": "2026-12-01T09:04:16.000Z"
     },
     {
-      "title": "Jenkinsの11プラグインに21件の脆弱性、任意コード実行や機密情報漏洩の恐れ-サンドボックス回避などを修正（CVE-2026-136834～136854）|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSEhSdUFOczlPanljVVdsZ0phTng5NGdZUG9teF9JdGczaG9ISWM5a0hpVFZGb0pIRy04eHBhZi0wRTlLdFMxZ0RraEZvcjg0XzkwOGgxNVp6NXgzcFpvOUJLbHltMVFCMkR5NWcyWGVMbWRKZnlzSW9VZTdpdkl5M1hSYUI5RDNZR2l3T2pkbjdPcmc?oc=5",
-      "description": "Jenkinsの11プラグインに21件の脆弱性、任意コード実行や機密情報漏洩の恐れ-サンドボックス回避などを修正（CVE-2026-136834～136854）|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
-      "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-11-29T22:00:45.000Z"
+      "title": "GMOサイバーセキュリティ byイエラエ、AIを活用した脆弱性対策支援機能を「ネット de 診断 ASM」に追加 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92VWtKcGJPR0JyUk4zVGhwX1ppeHM4TVdWVVRERHlGMWI4SVpmbWg3M2NrXzZZZ3NVT21tZlNGUDJzeGg3aGUyTFdJMHZENkRrcXhHNWJhSVhRWEZ2ODV5OGJ4VWpqZUc0eDRrMmpBNjY4Zw?oc=5",
+      "description": "GMOサイバーセキュリティ byイエラエ、AIを活用した脆弱性対策支援機能を「ネット de 診断 ASM」に追加&nbsp;&nbsp;Infoseek",
+      "source": "Infoseek",
+      "publishedAt": "2026-12-01T08:15:26.000Z"
     },
     {
-      "title": "マイナアプリに3件の脆弱性、不正サイトへの誘導やカード情報窃取のおそれ - JAPANSecuritySummit Update",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IN2ZBeXFINi1tYWtVM1ZNanRzRmJRTllnMktlS3o0eldsMnF4dWpaelpqcWhZOEJsTlF3MkxDZWVESDc0MkpZalFlVnV2WUlyNEV0ZjZ2T1pSdw?oc=5",
-      "description": "マイナアプリに3件の脆弱性、不正サイトへの誘導やカード情報窃取のおそれ&nbsp;&nbsp;JAPANSecuritySummit Update",
-      "source": "JAPANSecuritySummit Update",
-      "publishedAt": "2026-11-27T13:04:57.000Z"
+      "title": "アルファネット、AIとホワイトハッカーによる「AI ネットワーク脆弱性診断サービス」を提供開始 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tX3ZoQkx4Ulp3bjNyRFR3ZUZjNHEzejQtOVdwZ3MtQmFzU3ZzcVEwVk95OXd5SWV4U2xmWkd0bEVZamo2NHRsdVBmQjhYTEF4QjBSemRuZDVPZTRST1VYZWNKZFI1NDFCSG13NnNBWEtLTkNWTHc?oc=5",
+      "description": "アルファネット、AIとホワイトハッカーによる「AI ネットワーク脆弱性診断サービス」を提供開始&nbsp;&nbsp;ニコニコニュース",
+      "source": "ニコニコニュース",
+      "publishedAt": "2026-12-01T05:45:24.000Z"
     },
     {
-      "title": "富士通、OpenAIと連携拡大。悪用可能な脆弱性を特定するAI診断サービス開始（あたらしい経済） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUT1FLWnhvWk95TFN6U2pHUUs3dXlQWFhpcGZMYzIxUkQ4OW1ySTJoaTVEY2M5SG40SWNHVG42NlJ4NkFHTzNHZ1kwOHU1T1hNZmZkbV9sOERPUjd2X29Gdk5LNjB5U3F2OVA2d09nWThDeEdHOW9zN1FfNURodlE?oc=5",
-      "description": "富士通、OpenAIと連携拡大。悪用可能な脆弱性を特定するAI診断サービス開始（あたらしい経済）&nbsp;&nbsp;Yahoo!ニュース",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-27T06:26:37.000Z"
+      "title": "AI攻撃対策・脆弱性対応 実践講座 - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9WeDZqZUg5NVFxWVdJdXpGc080VmVZemswWEx0VGtoVGpLWDFkQkVPcEtWaTVKNl9uZ09qSThQNWpBNmRQQW8ydTZsRGo?oc=5",
+      "description": "AI攻撃対策・脆弱性対応 実践講座&nbsp;&nbsp;ビジネス+IT",
+      "source": "ビジネス+IT",
+      "publishedAt": "2026-12-01T03:48:13.000Z"
     },
     {
-      "title": "株式会社インディバース、セキュリティ分野の業務委託案件を探せる「セキュリティ案件.com」を提供開始 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iLUpWbWRaS2FJWWl6MnNqcFlQSmR2WlFuR1FFNkRmSnJreTVWa0xaaHpqQTRrdUpNU090bHVUR2dBSURjb1dFMF9wRmdYSG15dmV1VGN6aXltLXpDQ1NKV050eUI4THctX1E?oc=5",
-      "description": "株式会社インディバース、セキュリティ分野の業務委託案件を探せる「セキュリティ案件.com」を提供開始&nbsp;&nbsp;PR TIMES",
-      "source": "PR TIMES",
-      "publishedAt": "2026-11-27T01:00:02.000Z"
+      "title": "ラモ・テクノロジーがプリザンター内製化、市民開発を支援する脆弱性診断サービスを12月16日より提供開始 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZ2FaWkpOeEdmMkFVZi1XSjNJbHRaMHVFNGZhS3VrMmxXb1pRaTRCeXZqdUEyY3MzNXdiUmxsRHJRd01td3I2RHcxbTBJaGlGQ1drODJrWkxtNENBXzV2a3Bna3ctbU1vZlJCaWM3WFIwS1pBSGp2YWhpVQ?oc=5",
+      "description": "ラモ・テクノロジーがプリザンター内製化、市民開発を支援する脆弱性診断サービスを12月16日より提供開始&nbsp;&nbsp;ニコニコニュース",
+      "source": "ニコニコニュース",
+      "publishedAt": "2026-12-01T03:15:24.000Z"
     },
     {
-      "title": "サイバーセキュリティ総研、UTMの監視に特化したAI-SOCサービス「FastTriage for UTM」を提供開始 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CV1A2Q3FxLV8zZm43RGwtQmxUZzEtbUtMaUxuOEhuQV96Nk5odjdIYWQ3WHVxdmxITFVSM1JGTDVyVkdRZzZ3SURBc2haUmVEN0xhSUhiR2EzVWNfYVlqZnNqSTQ3WVFWOVE?oc=5",
-      "description": "サイバーセキュリティ総研、UTMの監視に特化したAI-SOCサービス「FastTriage for UTM」を提供開始&nbsp;&nbsp;PR TIMES",
-      "source": "PR TIMES",
-      "publishedAt": "2026-11-25T09:13:50.000Z"
+      "title": "リワイア、点検サービスReEdge Patrolの提供開始 - Dellows News",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBFNmNwZTFRd1BsdWpVcWNERjF2OXp0U3NPaVNWak8zMmJMZDA3aVViZGVsSVpDRzBCRVpqWWlRZnptem1XcFN3?oc=5",
+      "description": "リワイア、点検サービスReEdge Patrolの提供開始&nbsp;&nbsp;Dellows News",
+      "source": "Dellows News",
+      "publishedAt": "2026-12-01T02:00:03.000Z"
     },
     {
       "title": "攻撃対象領域管理（ASM）市場、2035年に100億米ドル規模へ拡大予測｜サイバー攻撃の高度化とデジタル資産の可視化需要が成長を後押し - Newscast.jp",
@@ -51,18 +51,11 @@
       "publishedAt": "2026-11-24T02:30:00.000Z"
     },
     {
-      "title": "CSE、日本企業に最適化された進化系EASMプラットフォーム「RiskSensor（リスクセンサー）」を2026年11月17日よ���販売開始 - PR TIMES",
+      "title": "CSE、日本企業に最適化された進化系EASMプラットフォーム「RiskSensor（リスクセンサー）」を2026年11月17日より販売開始 - PR TIMES",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JaFVYU2Eta3hGNzFIYTZUZUgxUlZxdFJ4VlR3cDdyeU1hQ0dFV1BUdDRUd0RfUE04Nzd3SXl0aUVnM2ZHUUV2WHFWcHprazVWdU9mYjdQbEZfQmFnV0NsdjI5b0Z3dEFPN0E?oc=5",
       "description": "CSE、日本企業に最適化された進化系EASMプラットフォーム「RiskSensor（リスクセンサー）」を2026年11月17日より販売開始&nbsp;&nbsp;PR TIMES",
       "source": "PR TIMES",
       "publishedAt": "2026-11-17T08:00:00.000Z"
-    },
-    {
-      "title": "統合セキュリティプラットフォーム「Securify」、 Japan IT Week／Japan DX & AX Week【関西】2026 に出展 - ZDNET Japan",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93WUhMZW9JdUJJRnh1VExHV05WamJOQ2NQZFZMOHllSWNxTnpKcWI2TGwwWEdjTzNMWFpqcFp4dlpfXzVYbUFBWExWdGhvaGV2ZHRB?oc=5",
-      "description": "統合セキュリティプラットフォーム「Securify」、 Japan IT Week／Japan DX & AX Week【関西】2026 に出展&nbsp;&nbsp;ZDNET Japan",
-      "source": "ZDNET Japan",
-      "publishedAt": "2026-11-11T08:00:00.000Z"
     },
     {
       "title": "統合セキュリティプラットフォーム「Securify」、Japan IT Week／Japan DX & AX Week【関西】2026 に出展 - PR TIMES",
@@ -86,11 +79,18 @@
       "publishedAt": "2026-10-27T07:00:00.000Z"
     },
     {
-      "title": "政府・関係機関による不正アクセスへの注意喚��を受け、Securify「外部公開システム 点検プラン」の無償提供を開始 - Dellows News",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBpbGYwTjBtNFZyWTl5NHhYOGRaRG1MUUs5WVVPZkZEeldkSXFSWmlKRGxyY1laWDhCbkxyVGdJRXVaSWZmekE?oc=5",
-      "description": "政府・関係機関による不正アクセスへの注意喚起を受け、Securify「外部公開システム 点検プラン」の無償提供を開始&nbsp;&nbsp;Dellows News",
-      "source": "Dellows News",
-      "publishedAt": "2026-10-23T20:27:14.000Z"
+      "title": "政府・関係機関による不正アクセスへの注意喚起を受け、Securify「外部公開システム 点検プラン」の無償提供を開始 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYV1dkLWowbDhOdnA0ZFJZQmozVTdqS1JzeG1HYnIwR1ZMc2JnY2Z6b1l1YkR5UE0wbWxzTGV5aXhVU29lTS1meDAwTUZUcWVNMkNieXF3NFZZVjNmeFI1Z2hUVExtaHAxYmc?oc=5",
+      "description": "政府・関係機関による不正アクセスへの注意喚起を受け、Securify「外部公開システム 点検プラン」の無償提供を開始&nbsp;&nbsp;PR TIMES",
+      "source": "PR TIMES",
+      "publishedAt": "2026-10-23T07:00:00.000Z"
+    },
+    {
+      "title": "Securify、「ITreview Grid Award 2026 Fall」の脆弱性診断ツール/サービス総合部門で最高位の「Leader」を11期連続受賞 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nM3NlZFNFakl3S05sUW0tTEZUcFNqbmhHQmQ4MHllbGIwLVpIMTdYdUUtX2RZRWRJUUZHU3dVcUp6a1VuRnp2TjlYY0hwTGxRWEJBSFVsc1lCazNMbkZnZUw5YVZqTEUwZ3c?oc=5",
+      "description": "Securify、「ITreview Grid Award 2026 Fall」の脆弱性診断ツール/サービス総合部門で最高位の「Leader」を11期連続受賞&nbsp;&nbsp;PR TIMES",
+      "source": "PR TIMES",
+      "publishedAt": "2026-10-14T07:00:00.000Z"
     },
     {
       "title": "Tenable、エクスポージャー管理「Tenable One」でAIセキュリティ＆運用自動化が可能に - EnterpriseZine",
@@ -102,7 +102,7 @@
     {
       "title": "「プロテクティブDNS」ベンダーのInfoblox、外部攻撃対象領域管理（EASM）領域に参入 - INTERNET Watch",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kNlF5QTQ3YmZpdEEyVUUwbFp4LWcyaHRhZUo4Vk9WeWZhZ2JROVMta0RsQmhUbmdwOWtxb0xhRHdySlBKMFZJWmg0SzB0M25xUDFJOHlKWVEydFBnZkVZdTFzUXowaktTemJr?oc=5",
-      "description": "「プロテクティブDNS」ベンダーのInfoblox、外部攻撃対象領域管理（EASM）領域に参入&nbsp;&nbsp;INTERNET Watch",
+      "description": "「プロテクティブDNS」ベンダーのInfoblox、外部攻撃対象領域管理（EASM）領���に参入&nbsp;&nbsp;INTERNET Watch",
       "source": "INTERNET Watch",
       "publishedAt": "2026-07-31T07:00:00.000Z"
     }
