@@ -2,53 +2,60 @@
   "topic": "security",
   "articles": [
     {
-      "title": "GMOイエラエ、「ネットde診断 ASM」にAIの脆弱性対策支援機能 対策に着手する順番の目安を提示 - ドローントリビューン",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IS1RDSlU0NXpYa1lTQ1RzUnlBNFZlN3MzWUtKQzNuQjVSeVUyS2M2MG1Dc251RGFrUlJoY21sMDJ6U3ZlY3JzWUhNc2NSdzlr?oc=5",
-      "description": "GMOイエラエ、「ネットde診断 ASM」にAIの脆弱性対策支援機能 対策に着手する順番の目安を提示&nbsp;&nbsp;ドローントリビューン",
-      "source": "ドローントリビューン",
-      "publishedAt": "2026-12-01T09:04:16.000Z"
+      "title": "グーグル、ユーザー操作なしでコード実行を可能にするAndroidの3つの脆弱性を修正 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vY21JTElfeTJJYXdfTHJMVWdURlNrUWs4Z0JmOWJHczdmclZtdVRkX0hoMWVJVWw5N0lrY2FhOUhuNmtKUTJGenpTTWRscVdOMzZlSjcxNzItb0d3REN2ckVVd0pENzlVOEFaVjJGYWZiS3Ix?oc=5",
+      "description": "グーグル、ユーザー操作なしでコード実行を可能にするAndroidの3つの脆弱性を修正&nbsp;&nbsp;BigGo ファイナンス",
+      "source": "BigGo ファイナンス",
+      "publishedAt": "2026-12-02T16:05:00.000Z"
     },
     {
-      "title": "小林製薬、通販利用者6万件の情報漏洩 プレイド「KARTE」へのサイバー攻撃で、契約終了後も顧客データが残存 - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX3BtV2UzTVJYeVRFcGhMSzJTSjgtSnRxRnhtRVV0SmtIZGFDVHREWVV6NjVqaTdPeHhYSTJEYmZsV3doVEM2YmVBckRGdzRKTXk5UVhobVU2MVppaE4yalBObjRDSkRZSEE0WXFfOEx2eWQyd1hzNmU4NHZwV25BTmNJSGJZV0xKVmpSck80bS1pTmZfdHEtNkwyUEtlV0ZyWFNFTw?oc=5",
-      "description": "小林製薬、通販利用者6万件の情報漏洩 プレイド「KARTE」へのサイバー攻撃で、契約終了後も顧客データが残存&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "title": "Google Chrome 158で229件の脆弱性を修正、Criticalは21件 CVE-2026-141751など、Windows・macOS・Linux・Androidで更新を|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT0ZtSk80VWs0bUptb2hQV0FWd3JyaVlLZlpDcnhJMmdjM2hOUFRpMWlMWmJNWkVQeWZJUFJycmMta2xUQXJmSHFvZWh5dDFqT3dFZDVjbDlwTEowR0FzSVVCcTJiZmRIWUxEMUptcVRvQnNudGhnS0JSUTd1YXhtZTlJX21TVUl6RHcyQjNCa3VudThmc1AxSmZPbGNHTkdrOFhB?oc=5",
+      "description": "Google Chrome 158で229件の脆弱性を修正、Criticalは21件 CVE-2026-141751など、Windows・macOS・Linux・Androidで更新を|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
       "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-01T09:00:42.000Z"
+      "publishedAt": "2026-12-02T14:25:08.000Z"
     },
     {
-      "title": "サイバートラスト、OSSの導入から公式サポート終了後までも支援する新サービス - ZDNET Japan",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92S3UtcWxFWWVScHA1QURTbGRZcEJwekJmT1lmNG9ha3lLa1BKZHZjdDZQTzVRNDJjbjVseEhRaDBLOEdqdXl2OXpOOE5BU3hkRElN?oc=5",
-      "description": "サイバートラスト、OSSの導入から公式サポート終了後までも支援する新サービス&nbsp;&nbsp;ZDNET Japan",
-      "source": "ZDNET Japan",
-      "publishedAt": "2026-12-01T07:58:00.000Z"
+      "title": "エンジニアリングチームによるソフトウェア脆弱性の修正と検証を支援するツールをCycodeが追加 - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaVFyajhfU2pqWFRqaXdQX1FiTEM5SDJqNVJLQ2NUak03REhZTXVKc1ExdVlrM3RiRXVuOGYydHl5Z1RDRzJiWlNyS1U0WW14UzZFQ1d2X1hpQ2VYamI2Nml2ak5yU1EtVHBXYVN5MHBkdkk1U1Y4WWpGLVZUV0NqN21NTkZmZw?oc=5",
+      "description": "エンジニアリングチームによるソフトウェア脆弱性の修正と検証を支援するツールをCycodeが追加&nbsp;&nbsp;Unite.AI",
+      "source": "Unite.AI",
+      "publishedAt": "2026-12-02T14:00:00.000Z"
     },
     {
-      "title": "GMOサイバーセキュリティ byイエラエ、AIを活用した脆弱性対策支援機能を「ネット de 診断 ASM」に追加（PR TIMES） - 毎日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fWlJLMXRNczMwSFl5a29UVHJyTlczVnJhdDRUX0NrenJaUzliWmJtdk1kc0E5QWZDeE9FNEJ1OWNzMkl1OFY3Vmc5VHZhcmF0XzdGRHJVdmtla0xaSVdWU1NoQWhrNk5I?oc=5",
-      "description": "GMOサイバーセキュリティ byイエラエ、AIを活用した脆弱性対策支援機能を「ネット de 診断 ASM」に追加（PR TIMES）&nbsp;&nbsp;毎日新聞",
-      "source": "毎日新聞",
-      "publishedAt": "2026-12-01T07:52:59.000Z"
+      "title": "JSecurity、ブロードと「Ridge Security」製品の国内販売拡大に向けた協業を開始 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXN3ZBVzBsNjYwQnN6SVptTHQydjJNTkV6RHFEeGxMOUhmaWJ6dTZvN1hrNG0yRFpGUmJyOXJLTTFpY1VmZV9ENDNLdWFIb2EwZ0RrOWpoclFUM3h6eVdzQ3FFLS0wNzVO?oc=5",
+      "description": "JSecurity、ブロードと「Ridge Security」製品の国内販売拡大に向けた協業を開始&nbsp;&nbsp;ニコニコニュース",
+      "source": "ニコニコニュース",
+      "publishedAt": "2026-12-02T13:51:15.000Z"
     },
     {
-      "title": "ハンゲへのサイバー攻撃で「チョコットランド」など5タイトルがサービス終了を前倒し―新システム基盤への��行が困難 - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORXYtcTFzNkZ2U181clhqVTZzeFI2ajJTQUZPVS15NWZUaUtrcVhrejN5MmFSSmVWNGpvMEVFa1dQeHJxYmJQa3FJS3NGeWtIR0lmcmRiZDVvSWNQMXAwN2dnc3hwekctZ3E1YkRkOXB4bGRTY09YaEhTb2NsVmVQUkwxQmI3Y2xDMW5ybEFiQ1V0UzRGdkFqVTl1dWtCNDRxbjYzR1lxR2FCNGJN?oc=5",
-      "description": "ハンゲへのサイバー攻撃で「チョコットランド」など5タイトルがサービス終了を前倒し―新システム基盤への移行が困難&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "title": "X Mile（クロスマイル）の求人サービス「クロスワーク」に不正アクセス、個人情報漏洩の恐れ 職歴・応募先・推薦文も対象、転職詐欺や脅迫に注意|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOanNKUURJYzJKOV9SWnhCbzhkR3dXaWR0Ujdsazl4SDhrSF9YZURER2hDc3pVbzhmOWlJYTRiNWl1TTBrSGVqUFJpLVJveDF6ckdMYlJ3RHdWWVYyUjRZeU9CMzF0elRWcUJYN0hDQ2xiN3JPWURGUVhGa2kyT0k0WUx2TWNYNHJYTzRWdEtReXNNZmFsRHBwUg?oc=5",
+      "description": "X Mile（クロスマイル）の求人サービス「クロスワーク」に不正アクセス、個人情報漏洩の恐れ 職歴・応募先・推薦文も対象、転職詐欺や脅迫に注意|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
       "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-01T07:45:43.000Z"
+      "publishedAt": "2026-12-02T11:00:33.000Z"
     },
     {
-      "title": "「ReFa（リファ）」「SIXPAD（シックスパッド）」」のMTG、佐川急便へのサイバー攻撃で個人情報漏洩の恐れ―11月に異なる4件の情報漏洩関連事案を公表 - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYmZvRERMTU1kdC1KckFNazVrclhsbmlRYmVJSld1SlA4YUhPb0g1UTlSYnhRaVhna0VPQ1ZvNVlxdThMeTc3Qy0wZkRrVmhQSmM5eFZ3MGt5UXVRQmhVNFNHRENGbnl5a180UGtFYjd1RzZRZ0tJSXZhbjczdF9zM2hOMEFuMU0zV0NwWllVYWJ2d1FmZ1dV?oc=5",
-      "description": "「ReFa（リファ）」「SIXPAD（シックスパッド）」」のMTG、佐川急便へのサイバー攻撃で個人情報漏洩の恐れ―11月に異なる4件の情報漏洩関連事案を公表&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "title": "CBTソリューションズにサイバー攻撃、約121万件のログインID・パスワード改ざん 世界遺産検定など9サービスに影響、マイページの不正閲覧も確認|情報漏洩のニュース-セキュリティ対策Lab - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVjRmQld5WDVYdHVQRUNjd2xHOGtrSmh6ZHg5eDFJVk9DTWtqZFBINUJGdlpxMjVPUkJfTkxna1V1NFNQd3VsR0xaeUlCQjVMWGZMcmtTVTRzc2xDTEYyZ0ZTa2QyMEZzSi1QNWgxYjIyMjMtQ1NEbVRlVmRTR2YwbVBMb1FIRkFNMHJjRU5Zc3JCX2JHaTA2R0JDNzRpX244UFE?oc=5",
+      "description": "CBTソリューションズにサイバー攻撃、約121万件のログインID・パスワード改ざん 世界遺産検定など9サービスに影響、マイページの不正閲覧も確認|情報漏洩のニュース-セキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
       "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-01T07:30:24.000Z"
+      "publishedAt": "2026-12-02T10:30:55.000Z"
     },
     {
-      "title": "四国中央テレビ「コスモスネットワーク」、IIJへのサイバー攻撃でメールアドレス・パスワード漏洩の恐れ 利用者に変更を要請 - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONElXdDZxWWZySFBxRmhfNW16Q1ZBZVZHT1I3YVhrVnJ1TklPQTRZVDVhRXlnT016TUxpbVMySlpaUEJnUFR3TUszNEtxRHVCekVCQUJZTy0wRGt1c0pISW1PaVRVMTJzTkVFNnVIeFlPOWxiMjUzeVpEWmZvbHotZFJPVlA2eFJDODZfZXROQTl2alI4S0NZUUNRcw?oc=5",
-      "description": "四国中央テレビ「コスモスネットワーク」、IIJへのサイバー攻撃でメールアドレス・パスワード漏洩の恐れ 利用者に変更を要請&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "title": "NTTデータのローン申込システムにサイバー攻撃、京都銀行の顧客10,638名の個人情報漏洩 26名の本人確認書類画像も流出、他の金融機関でもサービス停止|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQekQ4Yi1SYWhfbXNPQlZMbU5zNURaOW1PZURYeHlVWmNEaUhrXzdwdU53NS1yZHVQd0RKTFo3bFhWd05mZWtTY3NLTERCcXZFRGdXWVNHUHNvYmxaVGVuUWFPOHFWMy1CVHc0MWRjMTVVeGF3dWFsUVJiUGtEaS1HS2lYc3BnbUpGODhFTlBONE9fX0FzMTlDMmFNTTRldw?oc=5",
+      "description": "NTTデータのロ��ン申込システムにサイバー攻撃、京都銀行の顧客10,638名の個人情報漏洩 26名の本人確認書類画像も流出、他の金融機関でもサービス停止|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
       "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-01T07:15:28.000Z"
+      "publishedAt": "2026-12-02T09:28:28.000Z"
+    },
+    {
+      "title": "辻調理師専門学校、IDCフロンティアへのランサムウェア攻撃で受講生211名の顔写真データが消失 バックアップも被害 - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNWFBM1A5SkM3OGstVFlGTGE5N0dpRXcxbDZHXzJlbkhpRTdEOTdGdDIwNXV6X2t2VDByRWFxdDRlaDd5aDBfenlrMldiNVFTdXduMlZZQ283cHlhbW9RVmxEcUJ1aTl4TlYtTTRuNmtfSzVqa2FpejQydDJYTUJnUG80WFJMWGg3QXBlLTNFb0E2VU9aSHEyUE1lLV8xU3hDRnRxcWoxR3JVMEU?oc=5",
+      "description": "辻調理師専門学校、IDCフロンティアへのランサムウェア攻撃で受講生211名の顔写真データが消失 バックアップも被害&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "source": "合同会社ロケットボーイズ",
+      "publishedAt": "2026-12-02T06:00:28.000Z"
     },
     {
       "title": "今すぐランサムウェアからバックアップを守るべき対策、ガートナーが提言 - ZDNET Japan",
@@ -63,13 +70,6 @@
       "description": "東北地方整備局の業務委託先にランサムウェア攻撃 363人分の個人情報が漏えいした可能性&nbsp;&nbsp;日テレNEWS NNN",
       "source": "日テレNEWS NNN",
       "publishedAt": "2026-12-01T05:50:00.000Z"
-    },
-    {
-      "title": "ベトナムにおけるランサムウェア攻撃は、過去2年間で8倍に増加した。 - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZE1Mb1B5NE5QeDFLXzBCNUVNZzZOa0t0WHVtY3JRaHNnZUJPenJ0RDdqSEdRSW4ydURkSTZyUmpILXBYVmhobTNGdnVMUHNIcFFTZGRoYk1DS3QteTREWEZTdm1YN1RlRzZhNGF3MDFyUUMzNmw3emJYNTk2WUptWjJfbzl1Q2hocDFGRVpjRUJQZ3NGMUE?oc=5",
-      "description": "ベトナムにおけるランサムウェア攻撃は、過去2年間で8倍に増加した。&nbsp;&nbsp;Vietnam.vn",
-      "source": "Vietnam.vn",
-      "publishedAt": "2026-12-01T04:38:46.000Z"
     }
   ]
 }

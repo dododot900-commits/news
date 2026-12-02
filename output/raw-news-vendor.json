@@ -2,32 +2,46 @@
   "topic": "vendor",
   "articles": [
     {
+      "title": "エヌビディア、エージェントセキュリティ連合に参画 AIセキュリティは付加機能からアーキテクチャ基盤へ - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5yX0JOeGlzNUpDdTZ6UER1dldGS09ZZGd1VkZvRmRRM19zQ1RGVU9EZGZfU0dDN0FxdHduYnY5Z3J0dGh0UU5KNW1BVHZtR1JUVDRQSDkzdktVNG01QzVMVkY0czdfNk5TbE44ZUEtdkdzTHNW?oc=5",
+      "description": "エヌビディア、エージェントセキュリティ連合に参画 AIセキュリティは���加機能からアーキテクチャ基盤へ&nbsp;&nbsp;BigGo ファイナンス",
+      "source": "BigGo ファイナンス",
+      "publishedAt": "2026-12-02T16:25:00.000Z"
+    },
+    {
+      "title": "Cloudflare、AIエージェント向けKitesurfブラウザーエンジンをオープンソース化 - news.lavx.hu",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRmFiTUpZVDJPejFLenI3UUkxaW1kcnZsUkxRMTdiSTBydmt3Zk5pOVNHM1NMY08xZzNWNGhWYnZIMjhaM0tyVDljbVI5WlMyNFpvMm02UzN5Vi1Kb19XSlNZM3hlOGphWUNiUkY1V2RIa25td3lqMG5uWUdLZWZtZGhBckFKSzViN2lxa2k5TENqNjJ5VjFXTEc5Yw?oc=5",
+      "description": "Cloudflare、AIエージェント向けKitesurfブラウザーエンジンをオープンソース化&nbsp;&nbsp;news.lavx.hu",
+      "source": "news.lavx.hu",
+      "publishedAt": "2026-12-02T15:27:02.000Z"
+    },
+    {
+      "title": "NVIDIA と米国のテクノロジ リーダー、エージェントの高速化と安全性の向上を実現 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sdDVmdU1fMEl0NXVnSUpPckJTSlh2SUJlUWl1WVpReHo0clNjQlJEMXU3VGhoMWI3RThUaTVIYXQwaVo1QVdiWXJFUEVMSmlLUnNvRjhob3FGYjZlZUtqZTktU0VSZHllX184UlRTQW43UQ?oc=5",
+      "description": "NVIDIA と米国のテクノロジ リーダー、エージェントの高速化と安全性の向上を実現&nbsp;&nbsp;Infoseek",
+      "source": "Infoseek",
+      "publishedAt": "2026-12-02T13:40:02.000Z"
+    },
+    {
+      "title": "Comix.to は生き残れるのか?カギを握るのは Cloudflare - Korben",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wYzNLUFFzV3RKYlBRRzVtbGI3ejNLYndrSDFxd3pveXZ3MEVQRkdlZERaR0hoZktZdTI5ZTFnZm0xUVp5STNiTG9XTEJVSklCOU9JQnJHV3BjTGRxeXFOLTdJY2NnNFZ0em9DdA?oc=5",
+      "description": "Comix.to は生き残れるのか?カギを握るのは Cloudflare&nbsp;&nbsp;Korben",
+      "source": "Korben",
+      "publishedAt": "2026-12-02T09:32:00.000Z"
+    },
+    {
+      "title": "Okta、AIエージェントのセキュリティ標準「Blueprint Alliance」を提唱──AWSやCrowdStrikeらと業界横断で統制へ - EnterpriseZine",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wQ0dNU0pkZUtHZnc5Q0hDcXV1YlFmdXhyYkJNODM1cnhpMWpoeVhiQTJfVlA1MjMxU1U4S3hHX05pRm9Ra1dXMWpDMVVERER2ZmpqcGFuU0YwUQ?oc=5",
+      "description": "Okta、AIエージェントのセキュリティ標準「Blueprint Alliance」を提唱──AWSやCrowdStrikeらと業界横断で統制へ&nbsp;&nbsp;EnterpriseZine",
+      "source": "EnterpriseZine",
+      "publishedAt": "2026-12-02T01:00:00.000Z"
+    },
+    {
       "title": "Cloudflareは、Anthropicの格子研究にもかかわらずポスト量子暗号は安全であると述べている - news.lavx.hu",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVEUtTlotMlI3ZnhCR1FtTEZFN3RoaHVvOXBseS1NWjRkTlBPVXBfMkNtaFVrSGY5anNlRVhLTE9vY2tjb0hLbmFsVmdjcTFyUWFWcEQwRzJVNFh0c3ZMYzlnbHpQSU5kNWxVeXNidG0xa1hzOHEyTV9vWGNjYUs4V290bURiTUNMRDcxRHhOaVBZOTlpX3Y3TnM0LW0xemlZQW8xbS1BaHF5TzRuMkg5bWYtZEUwcjZENU5uNFpRVnlpS1g0UlhMTnlVRDVFUHJzVTJlVTFR?oc=5",
       "description": "Cloudflareは、Anthropicの格子研究にもかかわらずポスト量子暗号は安全であると述べている&nbsp;&nbsp;news.lavx.hu",
       "source": "news.lavx.hu",
       "publishedAt": "2026-12-01T04:24:48.000Z"
-    },
-    {
-      "title": "Cloudflare がオープンウェイトの Clairic および Clairic-flash 抽出モデルをリリース - news.lavx.hu",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZEg4UzNadjlGTjExTDNXT2c5bTlXZU9SZmpBTWVNVkZwVkgyVnB0WFFoMFdtMXZRcmo5OFhDUEFEQmFrMnlxQ3hFa0E0SlBndmFwQzJpN3hKMUZueS1ocmE2N3NVRUs3UnlnYjVJTXVEYVdKdDZmRE01RzY4Yjc4RUc0eWZ1VmV4el9BR3RZQVZFSHBaM2NuOVRuZzQtbWMxZHk2VV9XVkFSUjZzUUh5TXNhWQ?oc=5",
-      "description": "Cloudflare がオープンウェイトの Clairic および Clairic-flash 抽出モデルをリリース&nbsp;&nbsp;news.lavx.hu",
-      "source": "news.lavx.hu",
-      "publishedAt": "2026-12-01T04:05:30.000Z"
-    },
-    {
-      "title": "Google、Gmailの「別のアドレスから送信」を2027年1月停止 独自ドメイン運用に影響 - 디지��투데이",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUjBYd1NtY1hkSHpJVU5GUkNHanVUV2tGZXJpLWFhaE9jUjhRaTdPemNyV2tpVXFfNzJnZlNZZVh0azZUX0VLdGZudlZTZTNKT05fRHRuUnRtbnMxZE9uNVVGSU5HTFhkN3Ayd3V0Mk9JQU1uYTBVX2lDVDU2bTVGa2NyeUVJNlFiUkE1ajlkSkFwMjJ6UXJ2SHFfTlF2QjZEX3JwRU9rdzB1UXpzZHFuTk9xZTd6REg3Z2Nia2pRUWZ5cmNnSlB2VjJTRQ?oc=5",
-      "description": "Google、Gmailの「別のアドレスから送信」を2027年1月停止 独自ドメイン運用に影響&nbsp;&nbsp;디지털투데이",
-      "source": "디지털투데이",
-      "publishedAt": "2026-12-01T01:54:29.000Z"
-    },
-    {
-      "title": "CrowdStrike vs Security Copilot vs Purple AI のトリアージ - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObE55ZmdmckZ4QzVvcHZFTENjSUV3N0V3bUg5R01GRnlBV3VnS1lJQkRKcmNxc2lRbHZIWFM4a0NNN3l4YV9sc08yWTVxd1JkMTVzZXAxNTg1WDBhR21vV0tGTS1ZTldSYjM0WW5pVUlFcEV1c1VXTnRYbkJLWURDYXBselE?oc=5",
-      "description": "CrowdStrike vs Security Copilot vs Purple AI のトリアージ&nbsp;&nbsp;OrcaRouter",
-      "source": "OrcaRouter",
-      "publishedAt": "2026-11-30T01:54:43.000Z"
     },
     {
       "title": "CrowdStrikeがZscalerを約439億ドル（約6兆9,800億円）で買収へ-EDR・ゼロトラスト・AIセキュリティの統合で加速するセキュリティ業界再編 - 合同会社ロケットボーイズ",
@@ -37,13 +51,6 @@
       "publishedAt": "2026-11-29T20:00:43.000Z"
     },
     {
-      "title": "PoCがSYSTEM権限に到達、CrowdStrikeがFalconFlankのゼロデイを調査 - eSecurity Planet",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZTUtVi1BY1Z5M3Eya1Q3VHNhb0FvQnFvalBJNk1YWjAxa0R2ckFDOEU3eW8tTHpHWVBPdDRBRWR4ODNhbmdDWEMzX0FSX3h4OGlnbGRDXzFUdXMwa1N1WTRxVjlrMlFwa3BaVWlxRjgzR0x6STRjcW43dUc3N3lUZy04Y3F0VXNE?oc=5",
-      "description": "PoCがSYSTEM権限に到達、CrowdStrikeがFalconFlankのゼロデイを調査&nbsp;&nbsp;eSecurity Planet",
-      "source": "eSecurity Planet",
-      "publishedAt": "2026-11-26T23:39:50.000Z"
-    },
-    {
       "title": "サイバーセキュリティ総研、無料ウェビナー「AI時代の脅威に備える！ - ニコニコニュース",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPcXVvTW9RYWVtSXBoM0JRQkpFaXd3Qml1Z3kwV2NGTkdoY25NM2JQQmZfNmlUNzVpelVPcWhDcmQxOE5CdGZnOXEwY09ZLUFBZTM1TFdaMjEweExkZERYR01RLS1HeVVJ?oc=5",
       "description": "サイバーセキュリティ総研、無料ウェビナー「AI時代の脅威に備える！&nbsp;&nbsp;ニコニコニュース",
@@ -51,11 +58,18 @@
       "publishedAt": "2026-11-26T16:30:21.000Z"
     },
     {
-      "title": "2026年～2031年のZscaler Tokenized Stock (Reality)（RZS）の価格予測 - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ucTFtOXE5Q3Y1Zm45eDMxeDAxenFzVUdpVHktQjF3akZNa1Uzc1R5RldBTVFCOW1uQ1pmUmpfdy1xLWV0bzRfMVlTZEtPQ215dmF5WWdpS0RGN3ZYLXRnZ1c1YW1vd0d5UmZHLQ?oc=5",
-      "description": "2026年～2031年のZscaler Tokenized Stock (Reality)（RZS）の価格予測&nbsp;&nbsp;Bybit",
-      "source": "Bybit",
-      "publishedAt": "2026-11-26T15:00:36.000Z"
+      "title": "海外ベンダーイベント参加レポート2026（前編）｜5つの年次カンファレンスで見えたセキュリティトレンド - CTC - 伊藤忠テクノソリューションズ",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS2ZpN1BPLU14Sl9ibUdmTFY4dTdwTzJQQ0NWZHRycHkwbjBZdHVNOHdCLV92X0hXM1pqQW5YSTN1cl9BaUFEdDhoeVZsbzNYcHNuZUxJZl9LeG1tMlBlOERWNE9JOXJ1ekF3ZDB1MXM4eGtzY0xoS2MtRnBrRkhXNl9n?oc=5",
+      "description": "海外ベンダーイベント参加レポート2026（前編）｜5つの年次カンファレンスで見えたセキュリティトレンド&nbsp;&nbsp;CTC - 伊藤忠テクノソリューションズ",
+      "source": "CTC - 伊藤忠テクノソリューションズ",
+      "publishedAt": "2026-11-19T08:00:00.000Z"
+    },
+    {
+      "title": "Cato Networks、AIエージェントによる有害な操作を実行前に阻止するAgentSenseを発表 - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUjJ1czQ3NmtTd0ZJbXhlT0hYLWh1QVlxckd2Wkw1Zld6S1Uyd2p6X2dvb0poVGpkMHR2ZDBrR3h5WkhFeFQ4MXAtT3h1dE9DWmxwTW1QOUt3Z0pMWkFoVnctQ2xZWGZxZEF5dUc3dGR1aTdmSTFySEM0UUs1TVBxdA?oc=5",
+      "description": "Cato Networks、AIエージェントによる有害な操作を実行前に阻止するAgentSenseを発表&nbsp;&nbsp;Unite.AI",
+      "source": "Unite.AI",
+      "publishedAt": "2026-11-17T08:00:00.000Z"
     },
     {
       "title": "EDR製品比較おすすめ10選 選び方ポイント・導入メリット - BOXIL",
@@ -79,13 +93,6 @@
       "publishedAt": "2026-10-21T04:06:51.000Z"
     },
     {
-      "title": "キヤノンMJグループが網屋の「Verona」を活用した中小企業向けSASEサービスを提供開始 - ニュースメディアVOIX",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvcnZGMDhMUHdXYk1Vc01US3RtRXh3OHpkNms5Ulp2N0xxZ2pxemRXam9OcEVFN3pMbmZrUVE3eHVlVUgxR0NzTWl1TFZXYXJGSjVxUjVTYjRkTnQtU3RYbG5QSjc0Uzg?oc=5",
-      "description": "キヤノンMJグループが網屋の「Verona」を活用した中小企業向けSASEサービスを提供開始&nbsp;&nbsp;ニュースメディアVOIX",
-      "source": "ニュースメディアVOIX",
-      "publishedAt": "2026-10-20T07:00:00.000Z"
-    },
-    {
       "title": "網屋がキヤノンMJの中小企業向けSASEにVeronaを提供 - ニュースメディアVOIX",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HbEVQMUpYdHA4dDZ5NnNFX0dtbkpNRTF2ajVFRnRNbkZaWGVIc00yODh0eUxLZzJQYTVENkFIcks1Vmw5Y3ZiYjFuTFN4R1VjRWNR?oc=5",
       "description": "網屋がキヤノンMJの中小企業向けSASEにVeronaを提供&nbsp;&nbsp;ニュースメディアVOIX",
@@ -100,32 +107,25 @@
       "publishedAt": "2026-10-14T07:00:00.000Z"
     },
     {
-      "title": "IonQによるElisity買収、量子コンピューティングを超えてサイバーセキュリティへの賭けを拡大 - remio",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZWJBVXA4SDVtSjdnVTYxd3BzaHVLWnhtM1ZmZUJxM2FHU3c4MlJHRWU1ampZVkZSOS1ZMXUwN0MxR3VMeFdWTThCYXNrRjAtdUY4emk1ZU02S1d6UHk0cG56bUQzbXB0aTRQMllBMV93THJySEh1NHJtQ1FRS1Y2d0x0Yjc1TGZxc2R5dE5ncy1takdySGhZbzJTTkNtSlZZOG5vZ1MtVmxSWS1KcEE?oc=5",
-      "description": "IonQによるElisity買収、量子コンピューティングを超えてサイバーセキュリティへの賭けを拡大&nbsp;&nbsp;remio",
-      "source": "remio",
-      "publishedAt": "2026-10-13T07:00:00.000Z"
+      "title": "NTTPCと網屋、中堅・中小企業向け��ルマネージド型SASEの提供に向けて連携強化 - ビジネスネットワーク",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83QVBmZVJOendKQ0g0Ni02TEpZa0hLQmp5ZTdCNXBrU0RVODFNMC0tRC1KcExCY05NVWVscGk2YTh2Q1NVU3ExSmxwRzhfaG5ndi1V?oc=5",
+      "description": "NTTPCと網屋、中堅・中小企業向けフルマネージド型SASEの提供に向けて連携強化&nbsp;&nbsp;ビジネスネットワーク",
+      "source": "ビジネスネットワーク",
+      "publishedAt": "2026-10-14T07:00:00.000Z"
     },
     {
-      "title": "マクニカはCato NetworksよりTop Distributor 2025、Japanを受賞しました。 - 株式会社マクニカ",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRlJ4WnR6YjFlNnFLcWFXd2l1dFFxUG0tNXhScE1mMGI2ZUJSYVRKUkQtOHBlaTNNeDZJN044X2lsTENNQVFSSVJyYVo1REJGRTl6NzRhM2FFaFg1cWhJSkhuc3QwX3VxV1d6eVkxaVlGRmw1TE9NTEY1ZlB0cDNhRk13OUhxWUVBYmZzRm1vWFFVcDdqU1ZKZ0NMVmhzNUhr?oc=5",
-      "description": "マクニカはCato NetworksよりTop Distributor 2025、Japanを受賞しました。&nbsp;&nbsp;株式会社マクニカ",
+      "title": "国内最大のネットワークとセキュリティの祭典、Interop26に出展しました。 - 株式会社マクニカ",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUWlHMlpIaTB1ZmE4ankwcDlCaktXQU14OE5KT0Z1T0RZTE9CcUZLclZSU19IaVhYOVhBOWRBY1BOaVRjMVNkSFhjbXlUakV0b00wR0o4cUx6RjJ6NlptaGhseF9VTHFhcEVVcllKcUR4YVJyRkVsTGZ0aTdQZW1HVDRBTzVoX0R1ak1iZlRJQnh1UQ?oc=5",
+      "description": "国内最大のネットワークとセキュリティの祭典、Interop26に出展しました。&nbsp;&nbsp;株式会社マクニカ",
       "source": "株式会社マクニカ",
-      "publishedAt": "2026-08-13T12:49:19.000Z"
+      "publishedAt": "2026-09-07T11:50:23.000Z"
     },
     {
-      "title": "Cato Networks APJ Partner Summit 2026にて「Rising Star Partner 2026, Japan」および「Marketing Excellence Award 2025, Japan」を受賞 - ソフトバンク",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BWFBoV0VvWFlSbDJ6NmdyWjNPWm83eWJXbkRsdy1lbjMxalZJaFVRSy1jX3pCUHVfNGk4anotLWtkaGRzU0JSUVhpZ2ZSaDRSOER0R1pPLTVaZXZMQmpj?oc=5",
-      "description": "Cato Networks APJ Partner Summit 2026にて「Rising Star Partner 2026, Japan」および「Marketing Excellence Award 2025, Japan」を受賞&nbsp;&nbsp;ソフトバンク",
-      "source": "ソフトバンク",
-      "publishedAt": "2026-07-28T07:00:00.000Z"
-    },
-    {
-      "title": "次は“シャドーAIエージェント”が標的？ Cato Networks幹部が語る、次世代脅威への対抗策 (1/2) - ASCII.jp",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tS0dCV05SR2kzemZDNG9VbFdjRlQtdDJWcU9QRmg1ZnIteUlVZ01nSzhUek52N3JkS3F3X2s0bjFhSzdvTjR0OFhPdXV4YlZUNnFqdg?oc=5",
-      "description": "次は“シャドーAIエージェント”が標的？ Cato Networks幹部が語る、次世代脅威への対抗策 (1/2)&nbsp;&nbsp;ASCII.jp",
-      "source": "ASCII.jp",
-      "publishedAt": "2026-07-13T07:00:00.000Z"
+      "title": "いま本当に使えるSaaS 100選【情シス・セキュリティ編】 エントリー69～72はZscalerやCato SASE Cloud【Tier付け】 - 週刊アスキー",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45TXh0TWxIN2FhNHRwOUhqODNqT21GQU5rUmRyZUc3dWlvNTBYNVpWRGp3a3RDd3RvcWd5VDZ0V0lBLTBoRVN4UDNmU3p0RkZQT2RNR0hWMzNDXzNGZmJPZw?oc=5",
+      "description": "いま本当に使えるSaaS 100選【情シス・セキュリティ編】 エントリー69～72はZscalerやCato SASE Cloud【Tier付け】&nbsp;&nbsp;週刊アスキー",
+      "source": "週刊アスキー",
+      "publishedAt": "2026-08-26T07:00:00.000Z"
     }
   ]
 }

@@ -2,6 +2,20 @@
   "topic": "network",
   "articles": [
     {
+      "title": "11〜12月のNAS・ネットワーク機器新製品まとめ 家庭の2.5GbE化ならバッファロー「LSW-2G5」 - インターネットコム",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XQXVhVS00MUdUZUN5ZndyS0t5VDNBVjJBUWtDamZzZVZGLVZZaHpVTzJKcDBjQXVScFJLcVp2MzhjVDhpQ3VYWlMzTmdWVGZTZkFUMDdzOVRDcUJQYmlpdUdWOVBDTi0wcTlhSUdvUdIBdEFVX3lxTE5fQTNGN0oxOUVJUi13UGNmcXM5YUM3SmQzUHdyRmpxODhZWmNJQXBnbVlzOTZyYXJXWE5nR1pReGItOFUyMlBLLUZwLUoyMEk5S0RQNDdEdGV1cGlqb0tMdnY2UnpVZzBQQXZnZ1hOS3gzSHpo?oc=5",
+      "description": "11〜12月のNAS・ネットワーク機器新製品まとめ 家庭の2.5GbE化ならバッファロー「LSW-2G5」&nbsp;&nbsp;インターネットコム",
+      "source": "インターネットコム",
+      "publishedAt": "2026-12-02T05:00:00.000Z"
+    },
+    {
+      "title": "Zscaler’s CEO Says “Firewalls Go Away.” Palo Alto Reported Its Biggest Hardware Growth Ever. Who’s Right? - TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNmQ3dUlfRzBvYllBZDZfQlpQb0RLNWphOUVWbTBESXQyV1pQR0NhaUNranJoS1VEWjR6NklhTEstbkpZRWVrSXNLOGlSZzZLejhaNWwzenNUTXBUZHZlR2F4QmlKc1k3bWZZLUZ6T1g5Qjl0Ni00dXUxOWdCaDZfZUJBaFNwOWtWcnRDeE11WlM1TmRnNGRwTWE2OGlWeklQQm9SakVGN3N4QUN6aUpMNWoxM2hHaWZtVGVBOXBzOEhLRy1WOXpSQ0JxTXY?oc=5",
+      "description": "Zscaler’s CEO Says “Firewalls Go Away.” Palo Alto Reported Its Biggest Hardware Growth Ever. Who’s Right?&nbsp;&nbsp;TIKR.com",
+      "source": "TIKR.com",
+      "publishedAt": "2026-12-02T02:03:45.000Z"
+    },
+    {
       "title": "アルファネット、AIとホワイトハッカーによる「AI ネットワーク脆弱性診断サービス」を提供開始 - ニコニコニュース",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tX3ZoQkx4Ulp3bjNyRFR3ZUZjNHEzejQtOVdwZ3MtQmFzU3ZzcVEwVk95OXd5SWV4U2xmWkd0bEVZamo2NHRsdVBmQjhYTEF4QjBSemRuZDVPZTRST1VYZWNKZFI1NDFCSG13NnNBWEtLTkNWTHc?oc=5",
       "description": "アルファネット、AIとホワイトハッカーによる「AI ネットワーク脆弱性診断サービス」を提供開始&nbsp;&nbsp;ニコニコニュース",
@@ -23,13 +37,6 @@
       "publishedAt": "2026-11-27T01:00:00.000Z"
     },
     {
-      "title": "中国、Palo Alto Networks製品のサイバーセキュリティ審査を開始 - eSecurity Planet",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmtLTUZQRUozcGh4X1JERjRpMXdGWG0tSW1oSC1FUF9mVi13R3RwaVd0WDFFT0R2T0RBalNNbXlRTy1BTm51cGFObXRWeGMzRzdtQ0VjRVpiUVNpUTA3X01lNTNMUUZFekpSS2JaWjVmRHdzUlh1a2w5QzVKZ3lOMmQxN21fbFFKMGhnY3JsMXk3VWl2b29mb2psWXIxcFdLalY1RzVR?oc=5",
-      "description": "中国、Palo Alto Networks製品のサイバーセキュリティ審査を開始&nbsp;&nbsp;eSecurity Planet",
-      "source": "eSecurity Planet",
-      "publishedAt": "2026-11-26T08:00:00.000Z"
-    },
-    {
       "title": "Palo Alto Networks、PAN-OSとIdiraに重大脆弱性 NGINX2Root・Java4Shellが影響 - 合同会社ロケットボーイズ",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ3lZNzZOUmdrdS1XTVdmVkMzbjFGeUNKM2I5M3B3WTRJaW90cVhtR1A0M3dySDRBWWpfZE5QZ3Z4TV9vSE9sdFZxTnU0MnNHeFByVUhfYkJvUHROSEhnUUh3RUZsdmFXUzdHMllOR3B2R2FzeS1MODFHVkZSSlhRU2dvaDBINXBwcUQtckVVTDBVRjNRZXhsdVo4eFdDdw?oc=5",
       "description": "Palo Alto Networks、PAN-OSとIdiraに重大脆弱性 NGINX2Root・Java4Shellが影響&nbsp;&nbsp;合同会社ロケットボーイズ",
@@ -44,11 +51,11 @@
       "publishedAt": "2026-11-20T08:00:00.000Z"
     },
     {
-      "title": "AI時代の「時間との戦い」に挑むテクマトリックス Palo Alto Networks製品を自社で使い倒した知見で販売パートナーを支援 - ITmedia",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MU0xGUVQ2c2hHMmlXSG5hZ1h3VHhNSE5ld2k5aTV6NVV1OUMwdFQ5bFU2aDhYMzFsajBhTmlwSzd6RnBsMS0yTnhhOGpDdEYtX2Y1MXhXVEVEaWt5S3FqSFNuOExSVElDYWJGemQ5akZPQQ?oc=5",
-      "description": "AI時代の「時間との戦い」に挑むテクマトリックス Palo Alto Networks製品を自社で使い倒した知見で販売パートナーを支援&nbsp;&nbsp;ITmedia",
-      "source": "ITmedia",
-      "publishedAt": "2026-11-13T08:00:00.000Z"
+      "title": "Palo Alto’s CEO Says AI Security “Could Be Bigger Than What We Do Today.” Here’s the Math - TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNjJ4LUxOeFBNZFU4TFYwZm0ta3dMRFNid0dwWEZwUkpTNW5nTWFHaGdVOElWa0ZvLWNRNE15TVM4SWdMYjZ5MTRjUlo1bnE5dmU3Q1g5VG9PNHRKeFI1TDlQcVlieC1XRWR2UGZ6bVM5WmVJVHFGcW1UTjRmbG1xOGM4OVlCcWhXTUYxOGpONEVKQ3I4UndHMG1iVzNrQ3J1a2pya1NxOG1WRUdaazkwRzh3RQ?oc=5",
+      "description": "Palo Alto’s CEO Says AI Security “Could Be Bigger Than What We Do Today.” Here’s the Math&nbsp;&nbsp;TIKR.com",
+      "source": "TIKR.com",
+      "publishedAt": "2026-11-19T23:46:28.000Z"
     },
     {
       "title": "Web アプリケーション ファイアウォール [WAF] 市場規模、シェア、2026 ～ 2034 年 - Fortune Business Insights",
@@ -56,13 +63,6 @@
       "description": "Web アプリケーション ファイアウォール [WAF] 市場規模、シェア、2026 ～ 2034 年&nbsp;&nbsp;Fortune Business Insights",
       "source": "Fortune Business Insights",
       "publishedAt": "2026-11-09T08:00:00.000Z"
-    },
-    {
-      "title": "Genians「企業内部ネットワークのPHP機器96%、『PHP2Shell』脆弱性に露出」 - BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhQWRVcWFvQ1JoaE5HcGdDb0poTzI5blNPV2JVNU5IVHN3cmxMTWlfYU1CQTNMYjZza1h1M1pMYmhNaWUzMUR4YWhSTE5wa0dFRWNzNHAtbEtQbWhGS0RtOTAyeTdzbE91Y1JySXZzODBidmtw?oc=5",
-      "description": "Genians「企業内部ネットワークのPHP機器96%、『PHP2Shell』脆弱性に露出」&nbsp;&nbsp;BigGo ファイナンス",
-      "source": "BigGo ファイナンス",
-      "publishedAt": "2026-10-29T07:00:00.000Z"
     },
     {
       "title": "SD-WANの次は、次世代LAN？ キャンパスNaaSが告げる「ネットワークは所有しない」時代 - ITmedia",

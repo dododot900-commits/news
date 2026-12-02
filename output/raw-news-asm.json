@@ -2,60 +2,67 @@
   "topic": "asm",
   "articles": [
     {
-      "title": "GMOイエラエ、「ネットde診断 ASM」にAIの脆弱性対策支援機能 対策に着手する順番の目安を提示 - ドローントリビューン",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IS1RDSlU0NXpYa1lTQ1RzUnlBNFZlN3MzWUtKQzNuQjVSeVUyS2M2MG1Dc251RGFrUlJoY21sMDJ6U3ZlY3JzWUhNc2NSdzlr?oc=5",
-      "description": "GMOイエラエ、「ネットde診断 ASM」にAIの脆弱性対策支援機能 対策に着手する順番の目安を提示&nbsp;&nbsp;ドローントリビューン",
-      "source": "ドローントリビューン",
-      "publishedAt": "2026-12-01T09:04:16.000Z"
-    },
-    {
-      "title": "GMOサイバーセキュリティ byイエラエ、AIを活用した脆弱性対策支援機能を「ネット de 診断 ASM」に追加 - Infoseek",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92VWtKcGJPR0JyUk4zVGhwX1ppeHM4TVdWVVRERHlGMWI4SVpmbWg3M2NrXzZZZ3NVT21tZlNGUDJzeGg3aGUyTFdJMHZENkRrcXhHNWJhSVhRWEZ2ODV5OGJ4VWpqZUc0eDRrMmpBNjY4Zw?oc=5",
-      "description": "GMOサイバーセキュリティ byイエラエ、AIを活用した脆弱性対策支援機能を「ネット de 診断 ASM」に追加&nbsp;&nbsp;Infoseek",
-      "source": "Infoseek",
-      "publishedAt": "2026-12-01T08:15:26.000Z"
-    },
-    {
-      "title": "アルファネット、AIとホワイトハッカーによる「AI ネットワーク脆弱性診断サービス」を提供開始 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tX3ZoQkx4Ulp3bjNyRFR3ZUZjNHEzejQtOVdwZ3MtQmFzU3ZzcVEwVk95OXd5SWV4U2xmWkd0bEVZamo2NHRsdVBmQjhYTEF4QjBSemRuZDVPZTRST1VYZWNKZFI1NDFCSG13NnNBWEtLTkNWTHc?oc=5",
-      "description": "アルファネット、AIとホワイトハッカーによる「AI ネットワーク脆弱性診断サービス」を提供開始&nbsp;&nbsp;ニコニコニュース",
+      "title": "株式会社ジーグラビティ/セキュアエッジ株式会社 「開発セキュリティ伴走サービス」の提供に向けて、協業を開始 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iWUJ6RE1LT2hyVFI5bmJVRlNudFVxSFFZQnhDSVZYX09mOEx5QjJOSnVOWU5lY1B6bmtlZ3hocWNNZXFETEdUZC1ILWRfcWlBVHBHMHV4NHJ5cFhzRk8yWldfelJWc19KNm9oWEhPMGtnSk10WGkwcWwtQQ?oc=5",
+      "description": "株式会社ジーグラビティ/セキュアエッジ株式会社 「開発セキュリティ伴走サービス」の提供に向けて、協業を開始&nbsp;&nbsp;ニコニコニュース",
       "source": "ニコニコニュース",
-      "publishedAt": "2026-12-01T05:45:24.000Z"
+      "publishedAt": "2026-12-02T14:00:28.000Z"
     },
     {
-      "title": "AI攻撃対策・脆弱性対応 実践講座 - ビジネス+IT",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9WeDZqZUg5NVFxWVdJdXpGc080VmVZemswWEx0VGtoVGpLWDFkQkVPcEtWaTVKNl9uZ09qSThQNWpBNmRQQW8ydTZsRGo?oc=5",
-      "description": "AI攻撃対策・脆弱性対応 実践講座&nbsp;&nbsp;ビジネス+IT",
-      "source": "ビジネス+IT",
-      "publishedAt": "2026-12-01T03:48:13.000Z"
+      "title": "システムを止めずに最短1週間で脆弱性を診断、SHIFTがAI活用の新サービス - ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YZjVlNVd0aWlJa0dYQ0xVSnFhM1o3M2trWFVpWEM0aWVfaFVlMXJBNGMtb0ZRbkUwQ2oxRHN6ZmNTLUJpWWtlUnJEV29UeUx3b18xVWtFcG9kYVJlODJfOG01SWNGdVIwR0lMOTdSZHhvUE9vZE9ha0U5aWPSAXxBVV95cUxOWGY1ZTVXdGlpSWtHWENMVUpxYTNaNzNra1hVaVhDNGllX2hVZTFyQTRjLW9GUW5FMENqMURzemZjUy1CaVlrZVJyRFdvVHlMd29fMVVrRXBvZGFSZTgyXzhtNUljRnVSMEdJTDk3UmR4b1BPb2RPYWtFOWlj?oc=5",
+      "description": "システムを止めずに最短1週間で脆弱性を診断、SHIFTがAI活用の新サービス&nbsp;&nbsp;ｄメニューニュース",
+      "source": "ｄメニューニュース",
+      "publishedAt": "2026-12-02T09:30:00.000Z"
     },
     {
-      "title": "ラモ・テクノロジーがプリザンター内製化、市民開発を支援する脆弱性診断サービスを12月16日より提供開始 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZ2FaWkpOeEdmMkFVZi1XSjNJbHRaMHVFNGZhS3VrMmxXb1pRaTRCeXZqdUEyY3MzNXdiUmxsRHJRd01td3I2RHcxbTBJaGlGQ1drODJrWkxtNENBXzV2a3Bna3ctbU1vZlJCaWM3WFIwS1pBSGp2YWhpVQ?oc=5",
-      "description": "ラモ・テクノロジーがプリザンター内製化、市民開発を支援する脆弱性診断サービスを12月16日より提供開始&nbsp;&nbsp;ニコニコニュース",
-      "source": "ニコニコニュース",
-      "publishedAt": "2026-12-01T03:15:24.000Z"
+      "title": "システムを止めずに最短1週間で脆弱性を診断、SHIFTがAI活用の新サービス - マイナビニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxOHAwR1pzVktZejJsV0gxZVBLTXBydmlic2VLT21ndWdjbWpqcjhiUGp4ZDlrSEM1N3ZzeG45UW0weXRjT3kyWmJVd2ROUklBXzlCNURrVmtIYlF2eWN6LWRXOTZkUGpI?oc=5",
+      "description": "システムを止めずに最短1週間で脆弱性���診断、SHIFTがAI活用の新サービス&nbsp;&nbsp;マイナビニュース",
+      "source": "マイナビニュース",
+      "publishedAt": "2026-12-02T09:30:00.000Z"
     },
     {
-      "title": "リワイア、点検サービスReEdge Patrolの提供開始 - Dellows News",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBFNmNwZTFRd1BsdWpVcWNERjF2OXp0U3NPaVNWak8zMmJMZDA3aVViZGVsSVpDRzBCRVpqWWlRZnptem1XcFN3?oc=5",
-      "description": "リワイア、点検サービスReEdge Patrolの提供開始&nbsp;&nbsp;Dellows News",
-      "source": "Dellows News",
-      "publishedAt": "2026-12-01T02:00:03.000Z"
+      "title": "SHIFT、AI活用の脆弱性診断パッケージを提供開始 - ニュースメディアVOIX",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSQVllR05KRXBmVGJ1dDI5WHhBTzFrcjV1bTAzTVhCSVBiejBYQlBzYVFOdmlMY3VranFiUmp2M2VqRWVZN01xUHpqUy1Zczk0c3lz?oc=5",
+      "description": "SHIFT、AI活用の脆弱性診断パッケージを提供開始&nbsp;&nbsp;ニュースメディアVOIX",
+      "source": "ニュースメディアVOIX",
+      "publishedAt": "2026-12-02T08:05:22.000Z"
     },
     {
-      "title": "攻撃対象領域管理（ASM）市場、2035年に100億米ドル規模へ拡大予測｜サイバー攻撃の高度化とデジタル資産の可視化需要が成長を後押し - Newscast.jp",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GUVdFajl4Rlo1UEJfWXkwRUs0N01weS05dUVlaHRKNnJoMHpUaW9CSTJXb0FuSE1UNnpoQWl5QVhSQ2s0bFBvekR4THR4MVU?oc=5",
-      "description": "攻撃対象領域管理（ASM）市場、2035年に100億米ドル規模へ拡大予測｜サイバー攻撃の高度化とデジタル資産の可視化需要が成長を後押し&nbsp;&nbsp;Newscast.jp",
-      "source": "Newscast.jp",
+      "title": "パーソルクロステクノロジー、脆弱性の把握から対策・運用までを支援する「脆弱性対策・運用サービス」を提供 - クラウド Watch",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpWTBDNlF6MGYxS3ZqakJJQWRmanFlc3F4MjhVbGlBb2h5Znlwc3NTT1hQTjY5VG01MWdmWDZYMk1QeXVRNFduMi11SmFWbGVwOFpKYm0yS0FvOHIyV0FYRU1SblJJVDA?oc=5",
+      "description": "パーソルクロステクノロジー、脆弱性の把握から対策・運用までを支援する「脆弱性対策・運用サービス」を提供&nbsp;&nbsp;クラウド Watch",
+      "source": "クラウド Watch",
+      "publishedAt": "2026-12-02T07:39:00.000Z"
+    },
+    {
+      "title": "SHIFT、AI脆弱性診断を起点とした新たなセキュリティ対策パッケージを提供開始 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SVDdmcng0Z3c1c2tZSHpVanlPelZLR1NDcnZ5MDdISE1WT2hudnBWX05IV2IyRkkxalRycXVhZjIyRVE2Q2t1dzlCN2dGRlNEbGNESk5lVUhnVnd4Z0IyU1JBMlZCMnVhRkE?oc=5",
+      "description": "SHIFT、AI脆弱性診断を起点とした新たなセキュリティ対策パッケージを提供開始&nbsp;&nbsp;PR TIMES",
+      "source": "PR TIMES",
+      "publishedAt": "2026-12-02T06:33:50.000Z"
+    },
+    {
+      "title": "攻撃対象領域管理（ASM）市場、2035年に100億米ドル規模へ拡大予測｜サイバー攻撃の高度化とデジタル資産の可視化需要が成長を後押し - アットプレス",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GVThfamVDTnd5Xy1kRnRhdmJyX3l3REh0aXB4MVV1aG5GcXlMRzRveHVRVXdhanJicFIyMHdpT1AxMTlneGJ4b3R1blJVd28?oc=5",
+      "description": "攻撃対象領域管理（ASM）市場、2035年に100億米ドル規模へ拡大予測｜サイバー攻撃の高度化とデジタル資産の可視化需要が成長を後押し&nbsp;&nbsp;アットプレス",
+      "source": "アットプレス",
       "publishedAt": "2026-11-24T02:30:00.000Z"
     },
     {
-      "title": "CSE、日本企業に最適化された進化系EASMプラットフォーム「RiskSensor（リスクセンサー）」を2026年11月17日より販売開始 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JaFVYU2Eta3hGNzFIYTZUZUgxUlZxdFJ4VlR3cDdyeU1hQ0dFV1BUdDRUd0RfUE04Nzd3SXl0aUVnM2ZHUUV2WHFWcHprazVWdU9mYjdQbEZfQmFnV0NsdjI5b0Z3dEFPN0E?oc=5",
-      "description": "CSE、日本企業に最適化された進化系EASMプラットフォーム「RiskSensor（リスクセンサー）」を2026年11月17日より販売開始&nbsp;&nbsp;PR TIMES",
-      "source": "PR TIMES",
-      "publishedAt": "2026-11-17T08:00:00.000Z"
+      "title": "PHPに再度「致命的」な脆弱性、日本時間19日夜に修正版 先月分は悪用確認も - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1MTdURHIwWlF6WnM5MjBOQVlKa0h0UDJkYkR6NWNtSXFrams4UDF5b0dYbWplLWY0WENjNHFlZjZBTW5jNHgzLWJFdTZtNVRCNUtZ?oc=5",
+      "description": "PHPに再度「致命的」な脆弱性、日本時間19日夜に修正版 先月分は悪用確認も&nbsp;&nbsp;ビジネス+IT",
+      "source": "ビジネス+IT",
+      "publishedAt": "2026-11-19T08:00:00.000Z"
+    },
+    {
+      "title": "統合セキュリティプラットフォーム「Securify」、 Japan IT Week／Japan DX & AX Week【関西】2026 に出展 - ZDNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93WUhMZW9JdUJJRnh1VExHV05WamJOQ2NQZFZMOHllSWNxTnpKcWI2TGwwWEdjTzNMWFpqcFp4dlpfXzVYbUFBWExWdGhvaGV2ZHRB?oc=5",
+      "description": "統合セキュリティプラットフォーム「Securify」、 Japan IT Week／Japan DX & AX Week【関西】2026 に出展&nbsp;&nbsp;ZDNET Japan",
+      "source": "ZDNET Japan",
+      "publishedAt": "2026-11-11T08:00:00.000Z"
     },
     {
       "title": "統合セキュリティプラットフォーム「Securify」、Japan IT Week／Japan DX & AX Week【関西】2026 に出展 - PR TIMES",
@@ -86,13 +93,6 @@
       "publishedAt": "2026-10-23T07:00:00.000Z"
     },
     {
-      "title": "Securify、「ITreview Grid Award 2026 Fall」の脆弱性診断ツール/サービス総合部門で最高位の「Leader」を11期連続受賞 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nM3NlZFNFakl3S05sUW0tTEZUcFNqbmhHQmQ4MHllbGIwLVpIMTdYdUUtX2RZRWRJUUZHU3dVcUp6a1VuRnp2TjlYY0hwTGxRWEJBSFVsc1lCazNMbkZnZUw5YVZqTEUwZ3c?oc=5",
-      "description": "Securify、「ITreview Grid Award 2026 Fall」の脆弱性診断ツール/サービス総合部門で最高位の「Leader」を11期連続受賞&nbsp;&nbsp;PR TIMES",
-      "source": "PR TIMES",
-      "publishedAt": "2026-10-14T07:00:00.000Z"
-    },
-    {
       "title": "Tenable、エクスポージャー管理「Tenable One」でAIセキュリティ＆運用自動化が可能に - EnterpriseZine",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oOC1tVnVtbGE1NzJ6NWNPRlpOemx2U2ZRajhnSWJ0NGRHZ2VuTXpMdE1VVlJWOUFGenZneFI1bHJsTk96N0xPZUoydHpCYlNuUkl3OHpR?oc=5",
       "description": "Tenable、エクスポージャー管理「Tenable One」でAIセキュリティ＆運用自動化が可能に&nbsp;&nbsp;EnterpriseZine",
@@ -102,7 +102,7 @@
     {
       "title": "「プロテクティブDNS」ベンダーのInfoblox、外部攻撃対象領域管理（EASM）領域に参入 - INTERNET Watch",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kNlF5QTQ3YmZpdEEyVUUwbFp4LWcyaHRhZUo4Vk9WeWZhZ2JROVMta0RsQmhUbmdwOWtxb0xhRHdySlBKMFZJWmg0SzB0M25xUDFJOHlKWVEydFBnZkVZdTFzUXowaktTemJr?oc=5",
-      "description": "「プロテクティブDNS」ベンダーのInfoblox、外部攻撃対象領域管理（EASM）領���に参入&nbsp;&nbsp;INTERNET Watch",
+      "description": "「プロテクティブDNS」ベンダーのInfoblox、外部攻撃対象領域管理（EASM）領域に参入&nbsp;&nbsp;INTERNET Watch",
       "source": "INTERNET Watch",
       "publishedAt": "2026-07-31T07:00:00.000Z"
     }
