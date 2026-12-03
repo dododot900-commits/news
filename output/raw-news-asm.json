@@ -2,23 +2,30 @@
   "topic": "asm",
   "articles": [
     {
-      "title": "株式会社ジーグラビティ/セキュアエッジ株式会社 「開発セキュリティ伴走サービス」の提供に向けて、協業を開始 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iWUJ6RE1LT2hyVFI5bmJVRlNudFVxSFFZQnhDSVZYX09mOEx5QjJOSnVOWU5lY1B6bmtlZ3hocWNNZXFETEdUZC1ILWRfcWlBVHBHMHV4NHJ5cFhzRk8yWldfelJWc19KNm9oWEhPMGtnSk10WGkwcWwtQQ?oc=5",
-      "description": "株式会社ジーグラビティ/セキュアエッジ株式会社 「開発セキュリティ伴走サービス」の提供に向けて、協業を開始&nbsp;&nbsp;ニコニコニュース",
-      "source": "ニコニコニュース",
-      "publishedAt": "2026-12-02T14:00:28.000Z"
+      "title": "『対応すべき脆弱性が急増する今、パッチ未適用のまま見落とされた1台が情報漏えいの入口に』というテーマのウェビナーを開催 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9OVjZ6M2RpMC1vemdoV0NfUUJpa0cxVHh1S3BwS0Vfek9YU09IM1FOVmk3blVmX1JEM2FPRTRlbUhKcHpfejAwOGsycElYb3VZczFfMEpRNkNNQ0pVSm9NT3hRcVl0WU4tSzJoODVRTjJaQQ?oc=5",
+      "description": "『対応すべき脆弱性が急増する今、パッチ未適用のまま見落とされた1台が情報漏えいの入口に』というテーマのウェビナーを開催&nbsp;&nbsp;Infoseek",
+      "source": "Infoseek",
+      "publishedAt": "2026-12-03T18:10:02.000Z"
     },
     {
-      "title": "システムを止めずに最短1週間で脆弱性を診断、SHIFTがAI活用の新サービス - ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YZjVlNVd0aWlJa0dYQ0xVSnFhM1o3M2trWFVpWEM0aWVfaFVlMXJBNGMtb0ZRbkUwQ2oxRHN6ZmNTLUJpWWtlUnJEV29UeUx3b18xVWtFcG9kYVJlODJfOG01SWNGdVIwR0lMOTdSZHhvUE9vZE9ha0U5aWPSAXxBVV95cUxOWGY1ZTVXdGlpSWtHWENMVUpxYTNaNzNra1hVaVhDNGllX2hVZTFyQTRjLW9GUW5FMENqMURzemZjUy1CaVlrZVJyRFdvVHlMd29fMVVrRXBvZGFSZTgyXzhtNUljRnVSMEdJTDk3UmR4b1BPb2RPYWtFOWlj?oc=5",
-      "description": "システムを止めずに最短1週間で脆弱性を診断、SHIFTがAI活用の新サービス&nbsp;&nbsp;ｄメニューニュース",
-      "source": "ｄメニューニュース",
-      "publishedAt": "2026-12-02T09:30:00.000Z"
+      "title": "産業制御システム「CODESYS Control」に9件の脆弱性、CVSS 9.8の認証不要RCE（CVE-2026-127148） PLCの侵害や設備停止の恐れ|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbzE4TlFIb2xoX1NOVTRoam1HdUZzQ2NKQzJEY1FPMkZUbE5MTWpBc19BZTE5eXRSOWttNnZZVERhdGZabUNDVklPb0luSm90YjVhZkVpV2l4QjY1am8wM2JBVlNxTGd5cU5CZEFQNFhhQXRhRmh1Z0tiSkZoTDB2N3NQa3dzMVU2TTBHOGJZc0l4OEJZQTFYQU04dGFQMzR2VHBZ?oc=5",
+      "description": "産業制御システム「CODESYS Control」に9件の脆弱性、CVSS 9.8の認証不要RCE（CVE-2026-127148） PLCの侵害や設備停止の恐れ|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "source": "合同会社ロケットボーイズ",
+      "publishedAt": "2026-12-03T00:30:44.000Z"
+    },
+    {
+      "title": "自治体向け脆弱性管理サービス「Patroller」を公開 脆弱性の公表から、該当する資産と担当事業者の特定までをつなぐ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZcE1BVEV3QURjX1d6UEN3S3VTMWVCT3BwWTJqX19BNW5hamFuNFZNOExJY1c0ZUl1eUVkLW5IZElJZHdKcFZSNm9tWkFKeUM0eUhvRkZNNDR4Wm5BcU9EM3BxY2haTFlEamc?oc=5",
+      "description": "自治体向け脆弱性管理サービス「Patroller」を公開 脆弱性の公表から、該当する資産と担当事業者の特定までをつなぐ&nbsp;&nbsp;PR TIMES",
+      "source": "PR TIMES",
+      "publishedAt": "2026-12-02T23:30:01.000Z"
     },
     {
       "title": "システムを止めずに最短1週間で脆弱性を診断、SHIFTがAI活用の新サービス - マイナビニュース",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxOHAwR1pzVktZejJsV0gxZVBLTXBydmlic2VLT21ndWdjbWpqcjhiUGp4ZDlrSEM1N3ZzeG45UW0weXRjT3kyWmJVd2ROUklBXzlCNURrVmtIYlF2eWN6LWRXOTZkUGpI?oc=5",
-      "description": "システムを止めずに最短1週間で脆弱性���診断、SHIFTがAI活用の新サービス&nbsp;&nbsp;マイナビニュース",
+      "description": "システムを止めずに最短1週間で脆弱性を診断、SHIFTがAI活用の新サービス&nbsp;&nbsp;マイナビニュース",
       "source": "マイナビニュース",
       "publishedAt": "2026-12-02T09:30:00.000Z"
     },
@@ -30,13 +37,6 @@
       "publishedAt": "2026-12-02T08:05:22.000Z"
     },
     {
-      "title": "パーソルクロステクノロジー、脆弱性の把握から対策・運用までを支援する「脆弱性対策・運用サービス」を提供 - クラウド Watch",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpWTBDNlF6MGYxS3ZqakJJQWRmanFlc3F4MjhVbGlBb2h5Znlwc3NTT1hQTjY5VG01MWdmWDZYMk1QeXVRNFduMi11SmFWbGVwOFpKYm0yS0FvOHIyV0FYRU1SblJJVDA?oc=5",
-      "description": "パーソルクロステクノロジー、脆弱性の把握から対策・運用までを支援する「脆弱性対策・運用サービス」を提供&nbsp;&nbsp;クラウド Watch",
-      "source": "クラウド Watch",
-      "publishedAt": "2026-12-02T07:39:00.000Z"
-    },
-    {
       "title": "SHIFT、AI脆弱性診断を起点とした新たなセキュリティ対策パッケージを提供開始 - PR TIMES",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SVDdmcng0Z3c1c2tZSHpVanlPelZLR1NDcnZ5MDdISE1WT2hudnBWX05IV2IyRkkxalRycXVhZjIyRVE2Q2t1dzlCN2dGRlNEbGNESk5lVUhnVnd4Z0IyU1JBMlZCMnVhRkE?oc=5",
       "description": "SHIFT、AI脆弱性診断を起点とした新たなセキュリティ対策パッケージを提供開始&nbsp;&nbsp;PR TIMES",
@@ -44,7 +44,7 @@
       "publishedAt": "2026-12-02T06:33:50.000Z"
     },
     {
-      "title": "攻撃対象領域管理（ASM）市場、2035年に100億米ドル規模へ拡大予測｜サイバー攻撃の高度化とデジタル資産の可視化需要が成長を後押し - アットプレス",
+      "title": "攻撃対象領域管理（ASM）市場、2035年に100億米ドル規模へ拡大予測｜サイバー攻撃の高度化とデ���タル資産の可視化需要が成長を後押し - アットプレス",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GVThfamVDTnd5Xy1kRnRhdmJyX3l3REh0aXB4MVV1aG5GcXlMRzRveHVRVXdhanJicFIyMHdpT1AxMTlneGJ4b3R1blJVd28?oc=5",
       "description": "攻撃対象領域管理（ASM）市場、2035年に100億米ドル規模へ拡大予測｜サイバー攻撃の高度化とデジタル資産の可視化需要が成長を後押し&nbsp;&nbsp;アットプレス",
       "source": "アットプレス",
@@ -56,20 +56,6 @@
       "description": "PHPに再度「致命的」な脆弱性、日本時間19日夜に修正版 先月分は悪用確認も&nbsp;&nbsp;ビジネス+IT",
       "source": "ビジネス+IT",
       "publishedAt": "2026-11-19T08:00:00.000Z"
-    },
-    {
-      "title": "統合セキュリティプラットフォーム「Securify」、 Japan IT Week／Japan DX & AX Week【関西】2026 に出展 - ZDNET Japan",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93WUhMZW9JdUJJRnh1VExHV05WamJOQ2NQZFZMOHllSWNxTnpKcWI2TGwwWEdjTzNMWFpqcFp4dlpfXzVYbUFBWExWdGhvaGV2ZHRB?oc=5",
-      "description": "統合セキュリティプラットフォーム「Securify」、 Japan IT Week／Japan DX & AX Week【関西】2026 に出展&nbsp;&nbsp;ZDNET Japan",
-      "source": "ZDNET Japan",
-      "publishedAt": "2026-11-11T08:00:00.000Z"
-    },
-    {
-      "title": "統合セキュリティプラットフォーム「Securify」、Japan IT Week／Japan DX & AX Week【関西】2026 に出展 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UbDIxeEQ2dDVONTFzUDloTGVibk1PakZpQ2g4U0YybkQweENoa041TUxuUWxGb0hKYkFQdDZfQURHYnc2bTI0c2hoVkRMbW0ySkFLajY4Q1gwVVdiZGF4WVZXblI4aWV6b3c?oc=5",
-      "description": "統合セキュリティプラットフォーム「Securify」、Japan IT Week／Japan DX & AX Week【関西】2026 に出展&nbsp;&nbsp;PR TIMES",
-      "source": "PR TIMES",
-      "publishedAt": "2026-11-11T08:00:00.000Z"
     },
     {
       "title": "アタックサーフェスマネジメント（ASM）とは何かを図解、専門家の製品選定のキモとは - ビジネス+IT",
@@ -91,6 +77,20 @@
       "description": "政府・関係機関による不正アクセスへの注意喚起を受け、Securify「外部公開システム 点検プラン」の無償提供を開始&nbsp;&nbsp;PR TIMES",
       "source": "PR TIMES",
       "publishedAt": "2026-10-23T07:00:00.000Z"
+    },
+    {
+      "title": "Securify、「ITreview Grid Award 2026 Fall」の脆弱性診断ツール/サービス総合部門で最高位の「Leader」を11期連続受賞 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nM3NlZFNFakl3S05sUW0tTEZUcFNqbmhHQmQ4MHllbGIwLVpIMTdYdUUtX2RZRWRJUUZHU3dVcUp6a1VuRnp2TjlYY0hwTGxRWEJBSFVsc1lCazNMbkZnZUw5YVZqTEUwZ3c?oc=5",
+      "description": "Securify、「ITreview Grid Award 2026 Fall」の脆弱性診断ツール/サービス総合部門で最高位の「Leader」を11期連続受賞&nbsp;&nbsp;PR TIMES",
+      "source": "PR TIMES",
+      "publishedAt": "2026-10-14T07:00:00.000Z"
+    },
+    {
+      "title": "スリーシェイクのSecurifyが「ITreview Grid Award 2026 Fall」で脆弱性診断部門のLeaderを11期連続受賞 - ニュースメディアVOIX",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zYjlGRjZmdnZpMHRvQ1l2eTFMOXZiOExvS2lwTC1DQm1mSUZFWTlpZzRGMFduUDRNYnA3NDlPcExDYlRfeXNsdEZfcnI5M3NTRGZodDhZbUZJTzh1R294MDRDbldDNnBsZVNTcw?oc=5",
+      "description": "スリーシェイクのSecurifyが「ITreview Grid Award 2026 Fall」で脆弱性診断部門のLeaderを11期連続受賞&nbsp;&nbsp;ニュースメディアVOIX",
+      "source": "ニュースメディアVOIX",
+      "publishedAt": "2026-10-14T07:00:00.000Z"
     },
     {
       "title": "Tenable、エクスポージャー管理「Tenable One」でAIセキュリティ＆運用自動化が可能に - EnterpriseZine",
