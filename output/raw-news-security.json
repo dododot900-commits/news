@@ -2,74 +2,74 @@
   "topic": "security",
   "articles": [
     {
-      "title": "北國銀行の来店予約システムに不正アクセス、延べ10,368名の個人情報漏洩 口座番号や手続き内容も流出 - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaVJhYkRNeHI0VnFVLUh0ODFKUEIwSTB0ZTRlY3BJalRuNWpETUZxWE9VMlJETEZ6blQzcXVLcUU1STdLYjktWUZHNHc1Q2czc2pxU0g4bldjU20xMkdfcTJoUHFLWV9PWFhhZDB3QktGY1ZBd1MtUHJSMTVxbE5ySkxNOXVOY2tGX0JxLW9SMUpLeVRrS1V2UkdIbmRYei1RdlAzWHNR?oc=5",
-      "description": "北國銀行の来店予約システムに不正アクセス、延べ10,368名の個人情報漏洩 口座番号や手続き内容も流出&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "title": "楽天証券、不正アクセスで第3報。原因はWAFの設定不備とデータの管理不備 金銭的被害発生の際には補償を検討 - INTERNET Watch",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Xekt2aTF6aS1vV3NFcUo4Rk5XMVRXRFFPUk5tNk9nR3pZcVVyV3dMNGtJME5oa2c4UVdLcVhzajAxc0RyUDY0Y1c3SUgzOEtEMVVGZHo2a2xpMlI4S3M0Q0lqUU0xaGVjR3Jj?oc=5",
+      "description": "楽天証券、不正アクセスで第3報。原因はWAFの設定不備とデータの管理不備 金銭的被害発生の際には補償を検討&nbsp;&nbsp;INTERNET Watch",
+      "source": "INTERNET Watch",
+      "publishedAt": "2026-12-04T10:05:14.000Z"
+    },
+    {
+      "title": "Linuxカーネルに21年前からの脆弱性、IPv6でファイアウォール回避 - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUVFSUV9odWFKVGVBdmpnT0lGRVZfeEE0b0JXalBxakIwOGZvZE9mU2w1NVpFS3dYbko4YUo4ZU41czRTWnU4NHpGRnpYQkp5cUs4RUptZTU1ekZCNnZpZ1hMcGdWTU1UaHI5eC1WSUlpWEl2cnZzM0lkM2tWaE1uVWRwaWo4TllX?oc=5",
+      "description": "Linuxカーネルに21年前からの脆弱性、IPv6でファイアウォール回避&nbsp;&nbsp;Pasquale Pillitteri",
+      "source": "Pasquale Pillitteri",
+      "publishedAt": "2026-12-04T09:13:20.000Z"
+    },
+    {
+      "title": "アララ メッセージ、SQLインジェクションによるサイバー攻撃で8,203万5,384件のメールアドレス漏洩が確定 369社に影響、旧サービスを終了へ|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOemFMeHk3YjFYUjZzTnlXSzB0eERJRUptOHh5WU5OLXVQWi05VDBtYklaRlZHR3VmODJNdlpuZzd6eWJoRDJtTUZsTmxfcnpoQXV2SHo2aU5ja3BpVXlpeUVjR0o1N0h2MzdwM0ZobXQ1RXNpY1pydlh3SElGTHJpZURjcUJQNmY1M1huakFBbkNCNTFzX3JyLXNNc1I3TnlOZ1paYngyd1B0b0Z0Mnc4MA?oc=5",
+      "description": "アララ メッセージ、SQLインジェクションによるサイバー攻撃で8,203万5,384件のメールアドレス漏洩が確定 369社に影響、旧サービスを終了へ|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
       "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-03T20:30:38.000Z"
+      "publishedAt": "2026-12-04T08:47:24.000Z"
     },
     {
-      "title": "徳島県那賀町、職員が同僚45人のID・パスワードを推測し不正ログイン 約3年4か月にわたり給与明細など96文書を閲覧・ダウンロード|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcjJsblBnWHV6NVh3Y1BIZllabG85RWhXRlZVTk5oN2JCWFFHYTl6eTE1RkkyQzgwbDNnaVdOd0lfVGZNeE8yZEdCQldsbFpjeEIxTGVQN0VVbGVKWURtU0pWSFBuUmU0SlB4UktFd3QwZTctcTcwc25XeGtxdXAxMVI0cGVYYTZVdFJrd2VFM1ZpNG5MZ1dxakpHQnQ?oc=5",
-      "description": "徳島県那賀町、職員が同僚45人のID・パスワードを推測し不正ログイン 約3年4か月にわたり給与明細など96文書を閲覧・ダウンロード|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "title": "ポイ活サイト「フルーツメール」に不正アクセス、会員IDや保有ポイント数など漏洩の恐れ 利用者にパスワード変更を呼びかけ - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMi1kLVBaRFRlaE1zTzVCa0hiS2ZwZS1GZjVJMU03cDJDUnNDdHYwLTcwSk9Oc3o4by1WYUJJTGZKbnN2ZGc3bi1rWFo5Rmc4ZlRlWGpYeXpRMkpwYTlvZXhsbUxMTjdKZXpFeVlvQW1JMkxwWVowdGZYcVpxV3ZISlNZR3RlcnJ2ZkhDQXBB?oc=5",
+      "description": "ポイ活サイト「フルーツメール」に不正アクセス、会員IDや保有ポイント数など漏洩の恐れ 利用者にパスワード変更を呼びかけ&nbsp;&nbsp;合同会社ロケットボーイズ",
       "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-03T20:00:17.000Z"
+      "publishedAt": "2026-12-04T08:45:05.000Z"
     },
     {
-      "title": "Aikido Security、評価額40億ドルで3億7,000万ドルのシリーズC資金調達を実施 自律型サイバーセキュリティ防御を加速 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrYUg3ZlBYeHAtUGphZTl3MkxXVTBmOGdxMWFvZ2paYjRCSTgtS2R5d0x5VGp5WFUwTUpHdm1peDh5N0N2ZW81ell4RUE3R0ZndktTdHFGdjBhTXJNRHlRaWxORGUxM3JDaVVXMlkzb3lLNURsMUx2QXh4WQ?oc=5",
-      "description": "Aikido Security、評価額40億ドルで3億7,000万ドルのシリーズC資金調達を実施 自律型サイバーセキュリティ防御を加速&nbsp;&nbsp;ニコニコニュース",
-      "source": "ニコニコニュース",
-      "publishedAt": "2026-12-03T18:48:40.000Z"
-    },
-    {
-      "title": "インテュイットとOpenAI、AIセキュリティツール「NightFalcon」を公開しオープンソース化 - BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwZlJqZ0xZNjk3UnFpWGJnN1JORFhkRW9JS2VKX0xuRXNpUVN5Si1wT0lZRGNyczBEcURQbzBDMGFHN0FfT2lBS3dmZzJmOG5lT1B0dTVYeDI1bWNMN21MZkZreXY5TDhtVFVSTnZEazRiWlZ1?oc=5",
-      "description": "インテュイットとOpenAI、AIセキュリティツール「NightFalcon」を公開しオープンソース化&nbsp;&nbsp;BigGo ファイナンス",
-      "source": "BigGo ファイナンス",
-      "publishedAt": "2026-12-03T15:35:00.000Z"
-    },
-    {
-      "title": "Catoの調査、Microsoft 365 Copilotに修正済みの情報漏えい脆弱性を3件発見 - Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yc3FyLUlEUGlESWx2b2pJUjhubVVqYzlFMDFOU0w4amRNOE0wd3R4bkxzWlk0bU15RFhDcURpaEI0UUhHV0REcmRQNDM4Z0JkUUpSbUxmd3ZKZTJtMlVjYVFDOTJRNHJtcHZ0YUtoZWN0WXNGeXcyN2thNGZrTVU?oc=5",
-      "description": "Catoの調査、Microsoft 365 Copilotに修正済みの情報漏えい脆弱性を3件発見&nbsp;&nbsp;Unite.AI",
-      "source": "Unite.AI",
-      "publishedAt": "2026-12-03T13:30:00.000Z"
-    },
-    {
-      "title": "占いサービス運営会社cocoloni（ココロニ）にサイバー攻撃、携帯キャリアの利用者識別IDや購入履歴が流出 2026年1月にも情報漏洩を公表|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ0dhMHhGMGwwYzJRRUZNTEhad3I1OEpCeDdkcWo5LXJ1ZWNFRWNPcVhZZzVUX0t4MklpRzJJYjB1ckNJTlJPNW5qYmtzTF82ZEg3TXJWckRHdXprUjVEWENjT2t5elMwRkxyemFUVWRPbzZ2OHR5Wk85RFAybVFvQnZJUEFtNU1rQWtaMTF5REZkVFJiS3FQdjVrYm9acVhqYWJ2ag?oc=5",
-      "description": "占いサービス運営会社cocoloni（ココロニ）にサイバー攻撃、携帯キャリアの利用者識別IDや購入履歴が流出 2026年1月にも情報漏洩を公表|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "title": "京王電鉄、ランサムウェア被害などで通期業績予想を下方修正 営業収益30億円・営業利益20億円減、京王プレッソインの宿泊収入に影響|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSG84eHpCc3p3OXk0bVZHZEpUaUxVU19ackwtOTc2dlQtQzZJU0tJeV9aN2V6VklpUU55SG1OdVlkNEd3Rjk3ZG9UZXRrZjl0OVpXMFBtaEFrS25KWmVmZi04a2JZcGtOYnRHSWFUZEExYkNKbmJUMmdLOFFHZjZwaHZHOEc2bDdBLTVabktiTWJwV1lSSGNmUXQxbldoRTlvVWc?oc=5",
+      "description": "京王電鉄、ランサムウェア被害などで通期業績予想を下方修正 営業収益30億円・営業利益20億円減、京王プレッソインの宿泊収入に影響|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
       "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-03T11:00:04.000Z"
+      "publishedAt": "2026-12-04T08:31:35.000Z"
     },
     {
-      "title": "サイバーセキュリティ総研、セキュリティ人材向けのLINE公式アカウント「セキュリティギルド」を開始。副業・フリーランス・正社員の希望に合わせてセキュリティ業務の求人情報を提供 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pLVRZaC1QbWh6dXZETkptdHZ3UGpCVWVGdWkwb1pnVl9pQVFoV2VONldEWFY5ZEdEemtyU2xEdDFLeVBic0EybUwtQ3A5U2lHRVRoc1ZQWmw3QlZ1QlVsWFk5ZVZyemFsYXc?oc=5",
-      "description": "サイバーセキュリティ総研、セキュリティ人材向けのLINE公式アカウント「セキュリティギルド」を開始。副業・フリーランス・正社員の希望に合わせてセキュリティ業務の求人情報を提供&nbsp;&nbsp;PR TIMES",
-      "source": "PR TIMES",
-      "publishedAt": "2026-12-03T10:40:01.000Z"
+      "title": "東京大学の共同研究課題管理システムに不正アクセス、2,001名の個人情報や認証情報が漏洩した恐れ - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTk1ZazV6b3BCT3ZINDFMSjhXWU9kX1B1RW1wNUpjU0NIdFoyVkhXVnJhSGlEMF9aamt2RmZubjUtck13OEZmc1BfVHJ3ZDh3eWpfNzMyam9sR3VYWk9hV0ZsQUxCcTVWRzZCLTNNMGZFT2c4VERUQ096OG4wbWdQNHBLcENSVmR2UVFZVU5IczZna0h6d050REVtRWVsOGU0MzVRek1nOEptTE0?oc=5",
+      "description": "東京大学の共同研究課題管理システムに不正アクセス、2,001名の個人情報や認証情報が漏洩した恐れ&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "source": "合同会社ロケットボーイズ",
+      "publishedAt": "2026-12-04T08:30:41.000Z"
     },
     {
-      "title": "英国、ランサムウェア犯罪者への身代金支払いに罰金 病院・学校・発電所を対象に - BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mNko1NjBLT0I0bE8xd0dkQmg4NmRTNmc2ZVBCS2l4RlhzUmdiNGNyaXBfVHhzRUd4SHhmcnhYTDFwcUNDTlZFWDdBS2NmUy1oWmhGdm1QZ1ZOdUdaYzN4LWpEYXR5bk44TDFtQnZZcEFXRlJp?oc=5",
-      "description": "英国、ランサムウェア犯罪者への身代金支払いに罰金 病院・学校・発電所を対象に&nbsp;&nbsp;BigGo ファイナンス",
-      "source": "BigGo ファイナンス",
-      "publishedAt": "2026-12-03T10:36:00.000Z"
+      "title": "TP-Link製Deco BE68にOSコマンドインジェクションの脆弱性をJVNが公表 - サイバーセキュリティ.com",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oNS16cGpyOVhDbG1ERnpGQ0FtczlCX2hVQ01IUWdwSWFTdUJXcjY4LXhZUW03SnZVdGtSY2pmY3VxRXR6NnVZSVREUjBPUXlpOVE?oc=5",
+      "description": "TP-Link製Deco BE68にOSコマンドインジェクションの脆弱性をJVNが公表&nbsp;&nbsp;サイバーセキュリティ.com",
+      "source": "サイバーセキュリティ.com",
+      "publishedAt": "2026-12-04T07:34:02.000Z"
     },
     {
-      "title": "ランサムウェア被害は減るどころか過去最多 不正アクセスが相次ぐ影で1063件を記録：AIを悪用する新興勢力も台頭 - ITmedia",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0weERjbktIM2N5cEQ1dG5LaU90SVBOVkwtNmQzWEJRZnQ0WHk3em4wWEIwcGtRMWxtZUw2am9fS1BJZVphcHowdUJsbzBzWjlCdjEwZmxkZ3dmLUJVZUZIaEJHdGt1Q3ZOajA5anJOOUltUQ?oc=5",
-      "description": "ランサムウェア被害は減るどころか過去最多 不正アクセスが相次ぐ影で1063件を記録：AIを悪用する新興勢力も台頭&nbsp;&nbsp;ITmedia",
-      "source": "ITmedia",
-      "publishedAt": "2026-12-03T03:45:00.000Z"
+      "title": "ビジネスエンジニアリング（B-EN-G）にランサムウェア攻撃 会計・販売管理クラウドなど顧客4社向けのサービスが停止 - 株式会社アクト",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1OWFF4YmhiVk9FRkxGV2g2OERmWVRoVldfNTAtSC0xWG04aWtkUVlQV1JuN0h4ZmxtY29VTTUzNUJQdVY1bWJFZA?oc=5",
+      "description": "ビジネスエンジニアリング（B-EN-G）にランサムウェア攻撃 会計・販売管理クラウドなど顧客4社向けのサービスが停止&nbsp;&nbsp;株式会社アクト",
+      "source": "株式会社アクト",
+      "publishedAt": "2026-12-04T06:33:10.000Z"
     },
     {
-      "title": "今すぐランサムウェアからバックアップを守るべき対策、ガートナーが提言 - ZDNET Japan",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBybmx5MkpwLWdBQXlTYTlaNmpLTk8yRWJoQWRnOVUxRi1SVG9feHlOcm4xaGFocnFmV3BDbFU1R3pFMWxZOFdmbjJBMVRqYjVLNnAw?oc=5",
-      "description": "今すぐランサムウェアからバックアッ��を守るべき対策、ガートナーが提言&nbsp;&nbsp;ZDNET Japan",
-      "source": "ZDNET Japan",
-      "publishedAt": "2026-12-01T07:05:00.000Z"
+      "title": "オートバックスのECサイト「オートスタイル」にサイバー攻撃、最大38,510名の会員情報と延べ117,170件の配送先情報漏洩の恐れ 約32,700件の顧客宛てに不正通知|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdW4xYmdWNUJJSWo2UmtiQ3pxSW1sUW1QekdYRmpCaXhFZzNzMnJFR3BDM1BOMFBWTmNQaHFWVHVfLVNnZEEzdnhPdTVZa280UENQSlp4dElPZDZGblBhS3J1Zmd6b242allldXFiRFJhNU5JaEZTMDBUbDVuMFY2ZnJVVHNETU55bmNSWWpOWQ?oc=5",
+      "description": "オートバックスのECサイト「オートスタイル」にサイバー攻撃、最大38,510名の会員情報と延べ117,170件の配送先情報漏洩の恐れ 約32,700件の顧客宛てに不正通知|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "source": "合同会社ロケットボーイズ",
+      "publishedAt": "2026-12-04T06:13:00.000Z"
+    },
+    {
+      "title": "ビジネスエンジニアリング、会計クラウドなどにランサム攻撃 顧客4社が利用不能 - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZM3JBSFZNX0YwNm9kSmhxZnBFZGhaQUY0aThRb2Jvei1Ua0FJV0ltMHdsU1lLNlRnQkFhTU1QdWdoWUtSSV83YkRRZ1lVa202dDRj?oc=5",
+      "description": "ビジネスエンジニアリング、会計クラウドなどにランサム攻撃 顧客4社が利用不能&nbsp;&nbsp;ビジネス+IT",
+      "source": "ビ��ネス+IT",
+      "publishedAt": "2026-12-04T01:55:00.000Z"
     }
   ]
 }

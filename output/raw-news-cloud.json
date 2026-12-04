@@ -2,25 +2,32 @@
   "topic": "cloud",
   "articles": [
     {
-      "title": "大規模障害の直後に公開 「Windows Server 2028」が狙う“脱クラウド依存”：露呈したクラウドサービスの弱点 - TechTargetジャパン",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rUkpTbnRaemVBdk5ydzRIZjdCLThlNWlPYlIxVkI4Qi1ocTEtUEVIbUo2X21FbnQxY0Q1YkZUSk9DU21iUkdGLU5kbFJyVkR4b1pvTHhJX1M5QmdoYkMwWnBwYU9mUjJHbFJqNlNwSk0?oc=5",
-      "description": "大規模障害の直後に公開 「Windows Server 2028」が狙う“脱クラウド依存”：露呈したクラウドサービスの弱点&nbsp;&nbsp;TechTargetジャパン",
-      "source": "TechTargetジャパン",
-      "publishedAt": "2026-12-03T20:00:00.000Z"
+      "title": "クラウド・インフラストラクチャーのサステナビリティー・レポート - IBM",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KY2ZFcWdIaTJlM2I3UVY3R0xiRlNqUHVOc21lVEVYOW9vYTBYa2JOSDFuRGZpb2VZVl91b2NzUTJLbHRNaUVoYkZWOHZuM1AxeUVhMXBScHFHMXhkTlJRRzAwVWNJdkVNaDNHN282TQ?oc=5",
+      "description": "クラウド・インフラストラクチャーのサステナビリティー・レポート&nbsp;&nbsp;IBM",
+      "source": "IBM",
+      "publishedAt": "2026-12-04T08:02:48.000Z"
     },
     {
-      "title": "アマゾン - Pixelwerks、Pixelwerks Oneのクラウドインフラプロバイ - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdTRTMVhtdVExeTdYVlpBSFY5VjM1S3hlNGE3YzZNaEpTZjZxNzFGZVp3WHFSS2xob0NTMU0tZ3Y5bXpiM0RqQTdvbEY0bGhXalhvRFJoZ0s3MEhiQlRfVUZiU2dsNWlHX0lGX3ZUaGdQYVgyQXVfMUdwSDNxSjdkWXRzUGFWaVBwbjFTZXpZcmFEa0t6TU1XaWlWbU0zWnA4bXpacTA3d0VoaHFmdGVTaEtXdlhlaHRSQTJjWmxGRGRsX2s?oc=5",
-      "description": "アマゾン - Pixelwerks、Pixelwerks Oneのクラウドインフラプロバイ&nbsp;&nbsp;Moomoo",
-      "source": "Moomoo",
-      "publishedAt": "2026-12-03T19:39:35.000Z"
+      "title": "Akamai、フォトロンによる全国約1,400自治体のインフラ近代化を適切なコストで実現できるよう支援 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHY180SmIxZVVqZENYbWtIdEtxaEladzlvM19jQzM5ZlhIRDk2M0hJZDNuSktXbzNUOUlYdUZMd25VcG1kSnFvT1pBWEY3cUU0bVJyeExBcDBILXJlOExibHhqN3Jpck5CUlVJRUFURVZVZw?oc=5",
+      "description": "Akamai、フォトロンによる全国約1,400自治体のインフラ近代化を適切なコストで実現できるよう支援&nbsp;&nbsp;Infoseek",
+      "source": "Infoseek",
+      "publishedAt": "2026-12-04T03:45:36.000Z"
     },
     {
-      "title": "ControlMonkey、クラウドインフラとデータの復旧を調整 - Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50YVVWVjItQy1Qb2xCa2Q2M1FWdkVxRm1vWGczMTd0UWdud3k3WTIwMlZreFY1YWtQeEpFbG8teUVGVjB4OGsxRkJoSmFmRlZaTnVWa3BiY0xwT1VHN3AxY1FKd243bzZ1LThCbm9fTVlucjVjSkE?oc=5",
-      "description": "ControlMonkey、クラウドインフラとデー��の復旧を調整&nbsp;&nbsp;Unite.AI",
-      "source": "Unite.AI",
-      "publishedAt": "2026-12-03T14:00:00.000Z"
+      "title": "デジタル庁が「さくらのクラウド」採用--国産ガバメントクラウド活用が本格始動 - ZDNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5odERiUE5YSWhBb0pBZHg3bXE2UFE5dUhHanVQZlgyV1I0V3o2T2p6Z3R5OHczZThlNG5fNDdGS1BXalowRDQwNmVLV2hTNTdFd2dR?oc=5",
+      "description": "デジタル庁が「さくらのクラウド」採用--国産ガバメントクラウド活用が本格始動&nbsp;&nbsp;ZDNET Japan",
+      "source": "ZDNET Japan",
+      "publishedAt": "2026-12-04T03:28:00.000Z"
+    },
+    {
+      "title": "AWS、エージェント型AIを支えるデータ基盤を拡充 基調講演でAuroraの新機能やDuckDB連携、AWS Contextを解説 - クラウド Watch",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOTTVRc09ucUdNWVNXaG1TYVFybmdWV0tMTlVlc0RaTTFFQVJlT05ZLVBRdUxTMHRKOUJyNnVEbUhmRHpYdWhBeXJ5LVMxaGhJVU5yZVQ3eHhHX3JuV3BlbnVGOHZfRE4y?oc=5",
+      "description": "AWS、エージェント��AIを支えるデータ基盤を拡充 基調講演でAuroraの新機能やDuckDB連携、AWS Contextを解説&nbsp;&nbsp;クラウド Watch",
+      "source": "クラウド Watch",
+      "publishedAt": "2026-12-03T15:00:00.000Z"
     },
     {
       "title": "Managed Service for Apache Spark 4.0 の新機能 - Google Cloud",
@@ -30,25 +37,11 @@
       "publishedAt": "2026-12-03T05:15:31.000Z"
     },
     {
-      "title": "アプリごとの「OAuth再実装」は不要に AWSが外部認証を統合する新機能「AWS IAM Credential Broker」が登場 - ITmedia",
+      "title": "アプリごとの「OAuth再実装」は不要に AWSが外部認証を��合する新機能「AWS IAM Credential Broker」が登場 - ITmedia",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NYWhUWkRnS2RXeUtMUnBlVml3SVZ4LXQ1Wm5heVZabXA5enFXdEhlSXYwa3B4bjVXNHFBWV9oN1lWYjJ4ZlpSS1pLTmUtN0IwS09BYlJSSHpScTlFRXFFWndycmktQmZlaUdDUktzSFNNdw?oc=5",
       "description": "アプリごとの「OAuth再実装」は不要に AWSが外部認証を統合する新機能「AWS IAM Credential Broker」が登場&nbsp;&nbsp;ITmedia",
       "source": "ITmedia",
       "publishedAt": "2026-12-01T22:45:00.000Z"
-    },
-    {
-      "title": "S&J、SCS評価制度への対応状況を可視化する新機能をMy SOC 365に追加 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1NcHB0c0ljUGdsZFYzSHNEQjZxTExfanR3T2Nranh0cU9ma3J1XzIxOTdQWk9WZjJrUUJsanlEU0x6WHlGRHlWOFNJd1huOGtXbllFODZfYnpKOEg1YXlXWFBmbW5rSmRISmtHZnFuSU05UEh0RThsTw?oc=5",
-      "description": "S&J、SCS評価制度への対応状況を可視化する新機能をMy SOC 365に追加&nbsp;&nbsp;ニコニコニュース",
-      "source": "ニコニコニュース",
-      "publishedAt": "2026-12-01T08:21:41.000Z"
-    },
-    {
-      "title": "さくらインターネット、AWSやAzureなど他クラウドをバックアッ��可能な新ストレージ「Object Storage Suite」（OS2）発表 - Publickey",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OQUFFUnFEOFNTYjdfNXJvc2tiSW5HVHUyZkk2eEpFWDVxM05TTTJySDZjNUNTcnhCVFdGeHlJUTJDSGVnR3pJRWUyWE5adEl5TEswOGdRMjJNZlJlUHR4RUlNS1QzTFVQdlU0MTZTRmloTml1NkVPbEt3?oc=5",
-      "description": "さくらインターネット、AWSやAzureなど他クラウドをバックアップ可能な新ストレージ「Object Storage Suite」（OS2）発表&nbsp;&nbsp;Publickey",
-      "source": "Publickey",
-      "publishedAt": "2026-11-26T13:49:24.000Z"
     },
     {
       "title": "日本のサイバーセキュリティ強化と、 AI の導入や人材育成を加速する新たな取り組みを発表 | Google Cloud 公式ブログ - Google Cloud",
@@ -70,6 +63,13 @@
       "description": "マイクロソフトの大規模障害、全面復旧と発表 「深くおわびします」&nbsp;&nbsp;朝日新聞",
       "source": "朝日新聞",
       "publishedAt": "2026-11-14T08:00:00.000Z"
+    },
+    {
+      "title": "Google の Agentic Data Cloud にエージェントを大規模に強化する新機能が登場 - Google Cloud",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcWNkcGRtU3RVRmxaRHJUaWRPay0yODNvYi01THljTXIwMmVXbG01MG5Fc0FnS05zUmk4MGtBemxRYmtwSWNKcjBHQWZvdXFfNVhRNmVIYWNFTXc1VGlhSjB5MzhTYlVnYldGQU8yR2pPek93b2lWNDhnYXNnV3JUNFlNbmRzZFJlZldGckdXVWNFTUVlTnhaMkVrQQ?oc=5",
+      "description": "Google の Agentic Data Cloud にエージェントを大規模に強化する新機能が登場&nbsp;&nbsp;Google Cloud",
+      "source": "Google Cloud",
+      "publishedAt": "2026-11-13T08:00:00.000Z"
     }
   ]
 }
