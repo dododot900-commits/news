@@ -2,11 +2,11 @@
   "topic": "network",
   "articles": [
     {
-      "title": "Zyxel製ネットワークスイッチ「GS1200v3」5機種に6件の脆弱性、CVE-2026-109102はCVSS 8.8 LAN内から認証不要でデバッグ機能を有効化される恐れ|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeWNRUFNRQXdtaWxkeEZWTGlocE13X3JoZGd4b3hRRVI4OVhwOXR3UDZTYTJCZm1Tay1UbGZvQUZ6aXRqNXZNZktVNXBWQU85V0pRQlZIMDVvbmFEeEJ0Y1VmQ2k1YjE4Mzk0TnpJcmhJSzZrd3F6Z3R4cXJVemE2YUdtckY0Ym9BUUhOZTQydnkxYkFoanlYbkp2d0VJUl9E?oc=5",
-      "description": "Zyxel製ネットワークスイッチ「GS1200v3」5機種に6件の脆弱性、CVE-2026-109102はCVSS 8.8 LAN内から認証不要でデバッグ機能を有効化される恐れ|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
-      "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-04T04:00:30.000Z"
+      "title": "グレートファイアウォール（金盾）とは？中国のネット検閲の仕組みと使えないサービス - サイバーセキュリティ.com",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YZkxrNkFaVjI5cV82THdOcnlGLUY5aUlCY3k4RDdpWDRCbU5wajZleFF5N2NOc0hscHNwUXNfWUxYOGdQRkVmTzhGUEhoRFlZTEE?oc=5",
+      "description": "グレートファイアウォール（金盾）とは？中国のネット検閲の仕組みと使えないサービス&nbsp;&nbsp;サイバーセキュリティ.com",
+      "source": "サイバーセキュリティ.com",
+      "publishedAt": "2026-12-03T08:00:00.000Z"
     },
     {
       "title": "11〜12月のNAS・ネットワーク機器新製品まとめ 家庭の2.5GbE化ならバッファロー「LSW-2G5」 - インターネットコム",
@@ -23,13 +23,6 @@
       "publishedAt": "2026-12-02T02:08:01.000Z"
     },
     {
-      "title": "アルファネット、AIとホワイトハッカーによる「AI ネットワーク脆弱性診断サービス」を提供開始 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ocFpFRk1ZazkzX3U0S01TVzlUVEppZVQ5VFlJVmIzaXdmbXE4eDNEVE5JaEVyV2tMSzRoWXZHcmkwTmNhTzZ6NHZkWVRxd3B5eENSNA?oc=5",
-      "description": "アルファネット、AIとホワイトハッカーによる「AI ネットワーク脆弱性診断サービス」を提供開始&nbsp;&nbsp;ニコニコニュース",
-      "source": "ニコニコニュース",
-      "publishedAt": "2026-12-01T05:45:24.000Z"
-    },
-    {
       "title": "人材不足とAIの脅威に全方位の防御を――ＪＢＣＣグループ×Palo Alto Networksが実現する「全体最適」の次世代セキュリティ運用 - ITmedia",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kNXhLMk85NFljZzNyejgtQnFncUVWMy15cFVzdDNSWU1Ha3Y2T29zN1NXOEZJZTc2YnZCbXVHdVc0bmRlVGxnblJMTGltbmtocHIxcllTS2NSaUpFQVRTeTJUMGVndEVDaTdQRHQyVU16UQ?oc=5",
       "description": "人材不足とAIの脅威に全方位の防御を――ＪＢＣＣグループ×Palo Alto Networksが実現する「全体最適」の次世代セキュリティ運用&nbsp;&nbsp;ITmedia",
@@ -44,18 +37,18 @@
       "publishedAt": "2026-11-26T00:00:00.000Z"
     },
     {
-      "title": "Palo Alto Networks、PAN-OSとIdiraに重大脆弱性 NGINX2Root・Java4Shellが影響 - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ3lZNzZOUmdrdS1XTVdmVkMzbjFGeUNKM2I5M3B3WTRJaW90cVhtR1A0M3dySDRBWWpfZE5QZ3Z4TV9vSE9sdFZxTnU0MnNHeFByVUhfYkJvUHROSEhnUUh3RUZsdmFXUzdHMllOR3B2R2FzeS1MODFHVkZSSlhRU2dvaDBINXBwcUQtckVVTDBVRjNRZXhsdVo4eFdDdw?oc=5",
-      "description": "Palo Alto Networks、PAN-OSとIdiraに重大脆弱性 NGINX2Root・Java4Shellが影響&nbsp;&nbsp;合同会社ロケットボーイズ",
-      "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-11-24T08:00:00.000Z"
+      "title": "Check Point対Palo Alto Networks：主要NGFWを比較 - eSecurity Planet",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNblpBVWtUV0w0YjljTmxnRUI1aFhxSWNlWUVTNU9fbGxoN1B0SHZ3bzB0OUxobzVnWHc3WTl0bVU2Z3hzZDk4VWl5QnY3MFctM3ZUNzFvTGdubXRNcE00NXZPR01QZzc3bmg2T0hkQ2pLUk5CdFo4a3VCb1ZNbkRGQnJmaWFVQndK?oc=5",
+      "description": "Check Point対Palo Alto Networks：主要NGFWを比較&nbsp;&nbsp;eSecurity Planet",
+      "source": "eSecurity Planet",
+      "publishedAt": "2026-11-25T08:00:00.000Z"
     },
     {
       "title": "グローバルネットワークセキュリティ ファイアウォール市場調査データ2026：販売量、平均価格、成長トレンド - Newscast.jp",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QYURrb1BNYTljTjNsc2tVTUFiYXdKa3A4VC02cmhLUnBUZ1FGU0FzQXJQbGZsZG1EVk9fekFlNnFMem5kY29TbWRvZ00zM1U?oc=5",
       "description": "グローバルネットワークセキュリティ ファイアウォール市場調査データ2026：販売量、平均価格、成長トレンド&nbsp;&nbsp;Newscast.jp",
       "source": "Newscast.jp",
-      "publishedAt": "2026-11-23T06:30:00.000Z"
+      "publishedAt": "2026-11-23T08:00:00.000Z"
     },
     {
       "title": "Palo Alto Networks Fell Nearly 30% From Its Highs. Now It Has to Deliver 33% Growth - TIKR.com",
@@ -65,11 +58,18 @@
       "publishedAt": "2026-11-18T10:02:45.000Z"
     },
     {
-      "title": "Webアプリケーションファイアウォール市場規模、2025年58億2,000万米ドルから2032年103億4,000万米ドルへ――年平均8.55％成長 - Newscast.jp",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9paE5KQzU5bVB0X3pzSGRoeDlzQjNjVWJTV2NTWm9XQ2NOWm4ydTRGM2JzeTI1U1JSb2xQeDNCS1c1QTE4bGUyYTY5dlpQZ2M?oc=5",
-      "description": "Webアプリケーションファイアウォール市場規模、2025年58億2,000万米ドルから2032年103億4,000万米ドルへ――年平均8.55％成長&nbsp;&nbsp;Newscast.jp",
-      "source": "Newscast.jp",
-      "publishedAt": "2026-11-11T08:00:00.000Z"
+      "title": "Genians「企業内部ネットワークのPHP機器96%、『PHP2Shell』脆弱性に露出」 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhQWRVcWFvQ1JoaE5HcGdDb0poTzI5blNPV2JVNU5IVHN3cmxMTWlfYU1CQTNMYjZza1h1M1pMYmhNaWUzMUR4YWhSTE5wa0dFRWNzNHAtbEtQbWhGS0RtOTAyeTdzbE91Y1JySXZzODBidmtw?oc=5",
+      "description": "Genians「企業内部ネットワークのPHP機器96%、『PHP2Shell』脆弱性に露出」&nbsp;&nbsp;BigGo ファイナンス",
+      "source": "BigGo ファイナンス",
+      "publishedAt": "2026-10-29T07:00:00.000Z"
+    },
+    {
+      "title": "KDDI、企業システムやネットワークのセキュリティリスク診断を効率化する「AI脆弱性管理ソリューション」を提供 - クラウド Watch",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aSEY0OWM1UjgwWmM3dkpYUUZhckpRNkRsaTdsakFmS3RhdEc0VDJNSVJKcXB1bjZaQ1NKSkJjNlgxZm9FUEQ0LWJhbVUtc3o0alFKellvNmRrU1prazcxWFp5WjRibUE?oc=5",
+      "description": "KDDI、企業システムやネットワークのセキュリティリスク診断を効率化する「AI脆弱性管理ソリューション」を提供&nbsp;&nbsp;クラウド Watch",
+      "source": "クラウド Watch",
+      "publishedAt": "2026-10-29T07:00:00.000Z"
     }
   ]
 }

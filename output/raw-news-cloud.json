@@ -2,25 +2,25 @@
   "topic": "cloud",
   "articles": [
     {
+      "title": "AWSが「AIエージェントをクラウドの顧客」と宣言 — モデル・チップ・ガバナンスを束ねるエージェント時代のインフラ戦略 - フリーランスジョブ",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVeFJsZzRQOWlpVkdVUlI2S0JSNXdOSm85ckIwNk9YNTRXM2NzSmRxZzZuT3FlVm9uNHY0NVVaWUFyS0pmOE0yUjJlUnJSNTNKd3lLNUEwblU0TlF1TjVMbXlKX0hmNVczNWVocVp3?oc=5",
+      "description": "AWSが「AIエージェントをクラウドの顧客」と宣言 — モデル・チップ・ガバナ���スを束ねるエージェント時代のインフラ戦略&nbsp;&nbsp;フリーランスジョブ",
+      "source": "フリーランスジョブ",
+      "publishedAt": "2026-12-05T23:34:46.000Z"
+    },
+    {
+      "title": "DigitalOcean CEOパディ・スリニバサン氏：クラウドは人間のために作られた。エージェントには再構築が必要だ - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCMnYza054WVNEUWVUMFptdXVDRDUtV2tzWWp4NXZvQUl5QzNiTFVrN1RwZWhvZXozYVdFRDZhTW1zSkt4S1VkVFdDRHA2LWNET3NlRXpSUEl0dw?oc=5",
+      "description": "DigitalOcean CEOパディ・スリニバサン氏：クラウドは人間のために作られた。エージェントには再構築が必要だ&nbsp;&nbsp;BigGo ファイナンス",
+      "source": "BigGo ファイナンス",
+      "publishedAt": "2026-12-05T06:08:00.000Z"
+    },
+    {
       "title": "データセンター・クラウド基盤事業｜現地立ち上げ責任者＜東京＞ | 採用情報 - さくらインターネット",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iWWRGeW1oVDZ5UWZFTm9nN0htOTFmaTRjY3RoUGI5VW1hQ2lrSUdMbTIxLVZ3ZWMzU1IxenlKcF9JN1pUclhRRlA5a3N3cU84X1FOeUd6ejF3MHFj?oc=5",
       "description": "データセンター・クラウド基盤事業｜現地立ち上げ責任者＜東京＞ | 採用情報&nbsp;&nbsp;さくらインターネット",
       "source": "さくらインターネット",
       "publishedAt": "2026-12-04T16:39:30.000Z"
-    },
-    {
-      "title": "クラウドサービス事業｜現地立ち上げ責任者＜東京＞ | 採用情報 - さくらインターネット",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80T0lmWklJSzdDYjdYM182NGJpS3U3VEtSUGF1UnB0dHU5UFo3eG1ia1dTU1FudV9YNDBCY3NvOGE2MG82UloyWEFtcERwaU5NaDBRQktQeGxMWWdI?oc=5",
-      "description": "クラウドサービス事業｜現地立ち上げ責任者＜東京＞ | 採用情報&nbsp;&nbsp;さくらインターネット",
-      "source": "さくらインターネット",
-      "publishedAt": "2026-12-04T16:39:30.000Z"
-    },
-    {
-      "title": "クラウド・インフラストラクチャーのサステナビリティー・レポート - IBM",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KY2ZFcWdIaTJlM2I3UVY3R0xiRlNqUHVOc21lVEVYOW9vYTBYa2JOSDFuRGZpb2VZVl91b2NzUTJLbHRNaUVoYkZWOHZuM1AxeUVhMXBScHFHMXhkTlJRRzAwVWNJdkVNaDNHN282TQ?oc=5",
-      "description": "クラウド・インフラストラクチャーのサステナビリティー・レポート&nbsp;&nbsp;IBM",
-      "source": "IBM",
-      "publishedAt": "2026-12-04T08:02:48.000Z"
     },
     {
       "title": "AWS、エージェント型AIを支えるデータ基盤を拡充 基調講演でAuroraの新機能やDuckDB連携、AWS Contextを解説 - クラウド Watch",
@@ -30,6 +30,13 @@
       "publishedAt": "2026-12-03T15:00:00.000Z"
     },
     {
+      "title": "Managed Service for Apache Spark 4.0 の新機能 - Google Cloud",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLXRLRkJuRi1kNkNuSHJSaGRER0Nra3h2SVBCU1RKTnViekdGaWFYYUNYN2xXQVVTV2J5Ymt5enlJdkNXYkd5MnVma0pJQkZjallKUHZIN3FFYklCTTJNR2hIb2xLWmpsTUhWeFNFWkNtcGtIcDFBdkN4cTZNeVJRYW1GVXFmSS1EU2NnanNLNU10RWFrdnhVR2JLWkdsYXFEUVNyYlFrZW9qZw?oc=5",
+      "description": "Managed Service for Apache Spark 4.0 の新機能&nbsp;&nbsp;Google Cloud",
+      "source": "Google Cloud",
+      "publishedAt": "2026-12-03T05:15:31.000Z"
+    },
+    {
       "title": "アプリごとの「OAuth再実装」は不要に AWSが外部認証を統合する新機能「AWS IAM Credential Broker」が登場 - ITmedia",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NYWhUWkRnS2RXeUtMUnBlVml3SVZ4LXQ1Wm5heVZabXA5enFXdEhlSXYwa3B4bjVXNHFBWV9oN1lWYjJ4ZlpSS1pLTmUtN0IwS09BYlJSSHpScTlFRXFFWndycmktQmZlaUdDUktzSFNNdw?oc=5",
       "description": "アプリごとの「OAuth再実装」は不要に AWSが外部認証を統合する新機能「AWS IAM Credential Broker」が登場&nbsp;&nbsp;ITmedia",
@@ -37,18 +44,11 @@
       "publishedAt": "2026-12-01T22:45:00.000Z"
     },
     {
-      "title": "S&J、SCS評価制度への対応状況を可視化する新機能をMy SOC 365に追加 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fX0lrc2szaXgzZGViQVZCNkkweUgyVW1UT2pVRDJUR2NyZHhraTVJWVh3a2QzMW1Za2RfY2hpZHQxM2h2UXRfbHRYMXFhMEJGakpNLQ?oc=5",
-      "description": "S&J、SCS評価制度への対応状況を可視化する新機能をMy SOC 365に追加&nbsp;&nbsp;ニコニコニュース",
-      "source": "ニコニコニュース",
-      "publishedAt": "2026-12-01T08:21:41.000Z"
-    },
-    {
-      "title": "さくらインターネット、AWSやAzureなど他クラウドをバックアップ可能な新ストレージ「Object Storage Suite」（OS2）発表 - Publickey",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OQUFFUnFEOFNTYjdfNXJvc2tiSW5HVHUyZkk2eEpFWDVxM05TTTJySDZjNUNTcnhCVFdGeHlJUTJDSGVnR3pJRWUyWE5adEl5TEswOGdRMjJNZlJlUHR4RUlNS1QzTFVQdlU0MTZTRmloTml1NkVPbEt3?oc=5",
-      "description": "さくらインターネット、AWSやAzureなど他クラウドをバックアップ可能な新ストレージ「Object Storage Suite」（OS2）発表&nbsp;&nbsp;Publickey",
-      "source": "Publickey",
-      "publishedAt": "2026-11-26T13:49:24.000Z"
+      "title": "AWS Continuum の新機能: AI エージェントとソフトウェアを開発からランタイムまでマシンスピードで保護 - Amazon Web Services (AWS)",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON3FpZmFESUpzbzFRaFpTd21Ebnh4SE1BSlBPakU5S1l3Y0I0a0ZQang3MDZvenZDWWF0V19NZ2l1U2c1ME96QnNaZldJMFdNX0dNN3NhN2g1cGxiaGNTTU9seWJZdzlKYUI0dHNKdVNkV2lxMFA0d0NkbnhYZ3hEV3NfMFAzMzV3?oc=5",
+      "description": "AWS Continuum の新機能: AI エージェントとソフトウェアを開発からランタイムまでマシンスピードで保護&nbsp;&nbsp;Amazon Web Services (AWS)",
+      "source": "Amazon Web Services (AWS)",
+      "publishedAt": "2026-12-01T22:36:02.000Z"
     },
     {
       "title": "日本のサイバーセキュリティ強化と、 AI の導入や人材育成を加速する新たな取り組みを発表 | Google Cloud 公式ブログ - Google Cloud",
