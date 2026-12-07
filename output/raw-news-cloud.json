@@ -2,30 +2,37 @@
   "topic": "cloud",
   "articles": [
     {
-      "title": "AWSが「AIエージェントをクラウドの顧客」と宣言 — モデル・チップ・ガバナンスを束ねるエージェント時代のインフラ戦略 - フリーランスジョブ",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVeFJsZzRQOWlpVkdVUlI2S0JSNXdOSm85ckIwNk9YNTRXM2NzSmRxZzZuT3FlVm9uNHY0NVVaWUFyS0pmOE0yUjJlUnJSNTNKd3lLNUEwblU0TlF1TjVMbXlKX0hmNVczNWVocVp3?oc=5",
-      "description": "AWSが「AIエージェントをクラウドの顧客」と宣言 — モデル・チップ・ガバナ���スを束ねるエージェント時代のインフラ戦略&nbsp;&nbsp;フリーランスジョブ",
-      "source": "フリーランスジョブ",
-      "publishedAt": "2026-12-05T23:34:46.000Z"
+      "title": "AIエージェント時代もインフラの本命は「AWS」 CPU、セキュリティ、オープンモデル【西田宗千佳のイマトミライ】 - Impress Watch",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54c1B4VnpKS3VrbURaYXFucXZuZUl6NFpiVnlxWDFka19ETVNJWmRwclVzUFc4T3VNUEd4QWVLUFBjd3pVUkdFUnlyZVpzTlVkanVHeEhuX0poc1duOUR2d0kzc1g3bW10bFBRM1hUWmxPUQ?oc=5",
+      "description": "AIエージェント時代もインフラの本命は「AWS」 CPU、セキュリティ、オープンモデル【西田宗千佳のイマトミライ】&nbsp;&nbsp;Impress Watch",
+      "source": "Impress Watch",
+      "publishedAt": "2026-12-06T23:20:00.000Z"
     },
     {
-      "title": "DigitalOcean CEOパディ・スリニバサン氏：クラウドは人間のために作られた。エージェントには再構築が必要だ - BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCMnYza054WVNEUWVUMFptdXVDRDUtV2tzWWp4NXZvQUl5QzNiTFVrN1RwZWhvZXozYVdFRDZhTW1zSkt4S1VkVFdDRHA2LWNET3NlRXpSUEl0dw?oc=5",
-      "description": "DigitalOcean CEOパディ・スリニバサン氏：クラウドは人間のために作られた。エージェントには再構築が必要だ&nbsp;&nbsp;BigGo ファイナンス",
-      "source": "BigGo ファイナンス",
-      "publishedAt": "2026-12-05T06:08:00.000Z"
+      "title": "Stayway、静岡県島田市へ「補助金クラウド for Gov」を提供。地域企業へ補助金制度を迅速かつ的確に届ける支援体制を構築 - Stayway",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB6TWFoWVg5UTR3YTFHNWQ1MXQ0aWFZSEZiTFlFdHZRanNMSi04MEh2RG52UDhRejQ1ckN4RDFFY21aNUxjbVpR?oc=5",
+      "description": "Stayway、静岡県島田市へ「補助金クラウド for Gov」を提供。地域企業へ補助金制度を迅速かつ的確に届ける支援体制を構築&nbsp;&nbsp;Stayway",
+      "source": "Stayway",
+      "publishedAt": "2026-12-06T23:07:37.000Z"
     },
     {
-      "title": "データセンター・クラウド基盤事業｜現地立ち上げ責任者＜東京＞ | 採用情報 - さくらインターネット",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iWWRGeW1oVDZ5UWZFTm9nN0htOTFmaTRjY3RoUGI5VW1hQ2lrSUdMbTIxLVZ3ZWMzU1IxenlKcF9JN1pUclhRRlA5a3N3cU84X1FOeUd6ejF3MHFj?oc=5",
-      "description": "データセンター・クラウド基盤事業｜現地立ち上げ責任者＜東京＞ | 採用情報&nbsp;&nbsp;さくらインターネット",
-      "source": "さくらインターネット",
-      "publishedAt": "2026-12-04T16:39:30.000Z"
+      "title": "顧客の「野心」を支えるインフラとサステナビリティをAWSが解説、Trainium4の詳細やAdaptive Volumes、量子化の精度を高めるCPTCなど - クラウド Watch",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3ZFJTZUczbVg4WEQtSko1aE94WXEwVEdaVnZNRElsQWVpSHFQSVJ4TmxzMXlDYzFjOFp4TEx4bzBiaGhxTlNJelVXdlFVMGF0bDRSTGFGeE4wSXVCVXRfNVJ4Q21WTHlG?oc=5",
+      "description": "顧客の「野心」を支えるインフラとサステナビリティをAWSが解説、Trainium4の詳細やAdaptive Volumes、量子化の精度を高めるCPTCなど&nbsp;&nbsp;クラウド Watch",
+      "source": "クラウド Watch",
+      "publishedAt": "2026-12-06T21:00:00.000Z"
+    },
+    {
+      "title": "AIプロジェクトが本番前で止まる理由――Clouderaがデータのある場所にクラウドを持ち込む「Anywhere Cloud」を発表 - ThinkIT",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA2TlBRLWV0OHBxYkVneG90aTVoQi11MmhhMHVndGMyRHo1RTNOYngyUWV2UGpTQkRqUFZSUWg0UXIwVTF4YXpfUnZxaw?oc=5",
+      "description": "AIプロジェクトが本番前で止まる理由――Clouderaがデータのある場所にクラウドを持ち込む「Anywhere Cloud」を発表&nbsp;&nbsp;ThinkIT",
+      "source": "ThinkIT",
+      "publishedAt": "2026-12-05T06:38:44.000Z"
     },
     {
       "title": "AWS、エージェント型AIを支えるデータ基盤を拡充 基調講演でAuroraの新機能やDuckDB連携、AWS Contextを解説 - クラウド Watch",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOTTVRc09ucUdNWVNXaG1TYVFybmdWV0tMTlVlc0RaTTFFQVJlT05ZLVBRdUxTMHRKOUJyNnVEbUhmRHpYdWhBeXJ5LVMxaGhJVU5yZVQ3eHhHX3JuV3BlbnVGOHZfRE4y?oc=5",
-      "description": "AWS、エージェント型AIを支えるデータ基盤を拡充 基調講演でAuroraの新機能やDuckDB連携、AWS Contextを解説&nbsp;&nbsp;クラウド Watch",
+      "description": "AWS、エージェント��AIを支えるデータ基盤を拡充 基調講演でAuroraの新機能やDuckDB連携、AWS Contextを解説&nbsp;&nbsp;クラウド Watch",
       "source": "クラウド Watch",
       "publishedAt": "2026-12-03T15:00:00.000Z"
     },
@@ -44,11 +51,11 @@
       "publishedAt": "2026-12-01T22:45:00.000Z"
     },
     {
-      "title": "AWS Continuum の新機能: AI エージェントとソフトウェアを開発からランタイムまでマシンスピードで保護 - Amazon Web Services (AWS)",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON3FpZmFESUpzbzFRaFpTd21Ebnh4SE1BSlBPakU5S1l3Y0I0a0ZQang3MDZvenZDWWF0V19NZ2l1U2c1ME96QnNaZldJMFdNX0dNN3NhN2g1cGxiaGNTTU9seWJZdzlKYUI0dHNKdVNkV2lxMFA0d0NkbnhYZ3hEV3NfMFAzMzV3?oc=5",
-      "description": "AWS Continuum の新機能: AI エージェントとソフトウェアを開発からランタイムまでマシンスピードで保護&nbsp;&nbsp;Amazon Web Services (AWS)",
-      "source": "Amazon Web Services (AWS)",
-      "publishedAt": "2026-12-01T22:36:02.000Z"
+      "title": "さくらインターネット、AWSやAzureなど他クラウドをバックアップ可能な新ストレージ「Object Storage Suite」（OS2）発表 - Publickey",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OQUFFUnFEOFNTYjdfNXJvc2tiSW5HVHUyZkk2eEpFWDVxM05TTTJySDZjNUNTcnhCVFdGeHlJUTJDSGVnR3pJRWUyWE5adEl5TEswOGdRMjJNZlJlUHR4RUlNS1QzTFVQdlU0MTZTRmloTml1NkVPbEt3?oc=5",
+      "description": "さくらインターネット、AWSやAzureなど他クラウドをバックアップ可能な新ストレージ「Object Storage Suite」（OS2）発��&nbsp;&nbsp;Publickey",
+      "source": "Publickey",
+      "publishedAt": "2026-11-27T08:00:00.000Z"
     },
     {
       "title": "日本のサイバーセキュリティ強化と、 AI の導入や人材育成を加速する新たな取り組みを発表 | Google Cloud 公式ブログ - Google Cloud",
@@ -63,13 +70,6 @@
       "description": "TSMC、従業員データ流出にクラウドサービス事業者が関与と発表&nbsp;&nbsp;Mezha.net",
       "source": "Mezha.net",
       "publishedAt": "2026-11-15T08:00:00.000Z"
-    },
-    {
-      "title": "マイクロソフトの大規模障害、全面復旧と発表 「深くおわびします」 - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PSFlHRS03bGpJbW0taWR6c0FnTW5ON3gxSXpLNTVJTlBLWXp0MTBMaXZjWXJMLTR3SzVjanVYTURHV2JkdGR6MktOQUxCMG43VENmLWtreU9LRlZaNWR6S2xJWGpFTVU?oc=5",
-      "description": "マイクロソフトの大規模障害、全面復旧と発表 「深くおわびします」&nbsp;&nbsp;朝日新聞",
-      "source": "朝日新聞",
-      "publishedAt": "2026-11-14T08:00:00.000Z"
     }
   ]
 }
