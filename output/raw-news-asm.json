@@ -2,46 +2,46 @@
   "topic": "asm",
   "articles": [
     {
-      "title": "IBM i 7.6 TR3／7.5 TR9の脆弱性管理、Premium Package for iのUnderstandなど「IBM i 最新情報」を日本IBM茂木映典氏が解説｜IBM i Advantage 2026レポート - アイマガジン",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZcUw4SDc3eTcyTDZZcTd2c1EyVGRGbXlCbV9ZZDd5ZUZYYVJ5TWFKby1mZjFiazBHVDhuOFVIMkpueFQzWUwwUlIyU1hVNkJLRy1zdEYxWFp4Y1dndFhtSzI4S1l1VDNnUDZna1ZyTnlwZw?oc=5",
-      "description": "IBM i 7.6 TR3／7.5 TR9の脆弱性管理、Premium Package for iのUnderstandなど「IBM i 最新情報」を日本IBM茂木映典氏が解説｜IBM i Advantage 2026レポート&nbsp;&nbsp;アイマガジン",
-      "source": "アイマガジン",
-      "publishedAt": "2026-12-07T01:30:00.000Z"
-    },
-    {
-      "title": "Linuxカーネルに約21年間潜在した重大脆弱性「CVE-2026-139281」、IPv6経由でファイアウォールを回避される恐れ CVSS 9.1、RHELやUbuntuなどに影響|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV1l3NlB3dGdDSkJmdjRTWFdDY3NPWGxtU2xtNnVIWmFfZ2YwX29BNEtOS3NIYVNLYXNPRnkwaENzQ2Vyc0RId3ZsN1VQVWJWRlhLZGROcE9sVmozSW1YVXJHeTNtVklKVWdEYjZ1NWVGZGlGNWZCSEpSSk5CbTdIUGEyUEgwY1lWRXJFR2RmdUN3Nko3NEJWNnJFSGFjZlRLRHhv?oc=5",
-      "description": "Linuxカーネルに約21年間潜在した重大脆弱性「CVE-2026-139281」、IPv6経由でファイアウォールを回避される恐れ CVSS 9.1、RHELやUbuntuなどに影響|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "title": "3COINSなどの公式通販サイト「PAL CLOSET」にサイバー攻撃、約960万件の会員情報が漏洩 脆弱性の悪用でパスワードや会員トークンも流出|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS2VaRXBMUXRwWW1FemI3NE1lWHUtYnpNbGR6U3Iyb3lId3ZTUmVIcGs2d0NEdzhWeXkxUzNJQmJ5SEVEdVJSUUk2cG5zU2NTRXZKVUtnY1RtSzNOZnZtMEJiODh6S1NfdVNQMVFXbzZRY2hvbzdMMm9XNTk1WFNfZGVMcXpFUDUtQmlyZ2dUVVFoQmI2Q25n?oc=5",
+      "description": "3COINSなどの公式通販サイト「PAL CLOSET」にサイバー攻撃、約960万件の会員情報が漏洩 脆弱性の悪用でパスワードや会員トークンも流出|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
       "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-06T23:00:39.000Z"
+      "publishedAt": "2026-12-08T05:56:08.000Z"
     },
     {
-      "title": "Acronis BackupのcPanel・Plesk向けプラグインに脆弱性「CVE-2026-87887」、サイバー攻撃への悪用を確認、CISA KEVに追加|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU3dJcW9vdWY1ZnJHUUFnbEhXSW5WQmdRcjhPb2VndnIzcFF5M3o3Ui1id2lBUEdnUTlYdnkzWkt0YW56RTFOZzBoSDVvdGhfXzFEcGRIbkJLLUszVzVmTTlobVdtRGdRbldST1hBRlJ2RE9vZjhvT0lJb0tWRUNpd1k2Z1pUM1pDaUpjWHo3WXAtdldhclcwYnpwU0RZZnJjOGFkWmRQeHo?oc=5",
-      "description": "Acronis BackupのcPanel・Plesk向けプラグインに脆弱性「CVE-2026-87887」、サイバー攻撃への悪用を確認、CISA KEVに追加|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "title": "攻撃者より先に自社の弱点を発見 ASM・脆弱性診断SaaS 4選【今こそ導入すべきセキュリティSaaS 20選】 - ASCII.jp",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xSm9jemlnMGRUOXRmQ1NVWEluNEF2QzhxcXFULW9sRlo0Q2NlekVBalhMTjJEUXQ0UU82VXpNZ1FZNUZLaExvdjB0anpRelN5ZmlqSw?oc=5",
+      "description": "攻撃者より先に自社の弱点を発見 ASM・脆弱性診断SaaS 4選【今こそ導入すべきセキュリティSaaS 20選】&nbsp;&nbsp;ASCII.jp",
+      "source": "ASCII.jp",
+      "publishedAt": "2026-12-08T03:00:00.000Z"
+    },
+    {
+      "title": "Ping IdentityのID管理基盤「PingIDM」に重大な脆弱性2件、サイバー攻撃に悪用報告も 修正版への更新だけでは対策が完了しない場合|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLTVlQS1lcjFWZXRTMlhEMWF0MEk1WWR5Zkd5RHh1bnlIRGFoYWQtTWItRVNxNUREZlR0RjlXSTRSa2VlOW5PV2k4V3J3Q0cxdVAyWlNSX1p4WUx3MWQ4RUNlVHNKbnZJMWNoT1hUbWQ4Vl9jeFpwcVBIV3Bsd2tSckNoY3A1QWUwYVltenNRNnVlNXBpSkRmQVVJSUdKQQ?oc=5",
+      "description": "Ping IdentityのID管理基盤「PingIDM」に重大な脆弱性2件、サイバー攻撃に悪用報告も 修正版への更新だけでは対策が完了しない場合|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
       "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-06T22:15:16.000Z"
+      "publishedAt": "2026-12-08T00:30:58.000Z"
     },
     {
-      "title": "サイバーセキュリティ×AXのSky Net、ANRI・a16z Scout Fund等から資金調達。開発・保守・改修をすべてAIが実行する「Genisys」を提供開始 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sc2doTzJEZE5SU1dEUWFjWnNQVnBVazBUZnBXZ1ZuU2xiakJyQXZ3cW9ZdWRpMVJpeHUwZ3U3Z0d3RnVBakcwQzlhQlZWNVJMYW5XT1l4QThlUjM0QnlyTGpqZW14ZmlVT0E?oc=5",
-      "description": "サイバーセキュリティ×AXのSky Net、ANRI・a16z Scout Fund等から資金調達。開発・保守・改修をすべてAIが実行する「Genisys」を提供開始&nbsp;&nbsp;PR TIMES",
+      "title": "Webアプリケーション脆弱性検査ツールのクラウド市場において、エーアイセキュリティラボがベンダーシェア1位を獲得 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84MGg0Tk9hWllOWGxmOTliVVhhcHBBSDN3M1hXQV8wTlE3c0JKSnZleXFRaWtPWTItNU9FaXpXRnZtZWZIbmVvVjRjOUF3R21JWFJFaUhKTDFYSDYzemZLNFhwZ1dsM0ZUU2c?oc=5",
+      "description": "Webアプリケーション脆弱性検査ツールのクラウド市場において、エーアイセキュリティラボがベンダーシェア1位を獲得&nbsp;&nbsp;PR TIMES",
       "source": "PR TIMES",
-      "publishedAt": "2026-12-04T01:30:01.000Z"
+      "publishedAt": "2026-12-07T23:00:02.000Z"
     },
     {
-      "title": "【新サービス】「見えないリスクを、見える安心へ。」セキュリティ診断サービス「Mistral Guard」を提供開始へ - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aZW9WbTlqSmlRcEI3ZjdkTl8yblBNV3pBOHFUYklIRHRhNWVqekI2SVpNUk5UWlpFMWhSdnpUaWdNcGtWRlN2dkZyejZqb0poM0NXamQzRTU0czQ?oc=5",
-      "description": "【新サービス】「見えないリスクを、見える安心へ。」セキュリティ診断サービス「Mistral Guard」を提供開始へ&nbsp;&nbsp;朝日新聞",
-      "source": "朝日新聞",
-      "publishedAt": "2026-12-03T18:03:14.000Z"
+      "title": "DAIJOBU株式会社、生成AI・AIエージェント全般に対応した「AIガバナンス・セキュリティ構築支援サービス」を提供開始 - ニコニコニュー���",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TX0RRT1dQcklnTXZXLWRJb0pVVWZOTlZFRzFCOThpazMyc29yd1RPaVdibkp4dzBGM2Vic2N1Qm9xZURyWHhlVW5FTlJfNmxSdm5hYzJmanNlZXdDLVVxV3o5bDRrZw?oc=5",
+      "description": "DAIJOBU株式会社、生成AI・AIエージェント全般に対応した「AIガバナンス・セキュリティ構築支援サービス」を提供開始&nbsp;&nbsp;ニコニコニュース",
+      "source": "ニコニコニュース",
+      "publishedAt": "2026-12-07T02:30:16.000Z"
     },
     {
-      "title": "システムを止めずに最短1週間で脆弱性を診断、SHIFTがAI活用の新サービス - マイナビニュース",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxOHAwR1pzVktZejJsV0gxZVBLTXBydmlic2VLT21ndWdjbWpqcjhiUGp4ZDlrSEM1N3ZzeG45UW0weXRjT3kyWmJVd2ROUklBXzlCNURrVmtIYlF2eWN6LWRXOTZkUGpI?oc=5",
-      "description": "システムを止めずに最短1週間で脆弱性を診断、SHIFTがAI活用の新サービス&nbsp;&nbsp;マイナビニュース",
-      "source": "マイナビニュース",
-      "publishedAt": "2026-12-02T09:30:00.000Z"
+      "title": "脆弱性の把握から対策の実行・運用までを担う「脆弱性対策・運用サービス」を提供開始 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNcjhOMjRlOUpabWZFRXNTODlHOW9KLXVXUVZDSXlwSlhwdVJMS3BQNG1uYzJRa3VuSnlTWEItZDlDZ3lwdFQ2VXA1VHRTcXVsdHF2TUZTdExDb2JNUTZqT1VGdktIM21qLVJTMjhBMHNJdw?oc=5",
+      "description": "脆弱性の把握から対策の実行・運用までを担う「脆弱性対策・運用サービス」を提供開始&nbsp;&nbsp;Infoseek",
+      "source": "Infoseek",
+      "publishedAt": "2026-12-04T16:10:00.000Z"
     },
     {
       "title": "攻撃対象領域管理（ASM）市場、2035年に100億米ドル規模へ拡大予測｜サイバー攻撃の高度化とデジタル資産の可視化需要が成長を後押し - Newscast.jp",
@@ -58,7 +58,7 @@
       "publishedAt": "2026-11-19T08:00:00.000Z"
     },
     {
-      "title": "PHPに再度「致命的」な脆弱性、日本時間19日夜に修正版 先月分は悪用確認も - ビジネス+IT",
+      "title": "PHPに再度「致命的」な脆弱性、日本時間19日夜に修正版 先月分は���用確認も - ビジネス+IT",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1MTdURHIwWlF6WnM5MjBOQVlKa0h0UDJkYkR6NWNtSXFrams4UDF5b0dYbWplLWY0WENjNHFlZjZBTW5jNHgzLWJFdTZtNVRCNUtZ?oc=5",
       "description": "PHPに再度「致命的」な脆弱性、日本時間19日夜に修正版 先月分は悪用確認も&nbsp;&nbsp;ビジネス+IT",
       "source": "ビジネス+IT",
@@ -86,18 +86,18 @@
       "publishedAt": "2026-11-06T08:00:00.000Z"
     },
     {
-      "title": "攻撃対象領域管理（ASM）市場、2035年に100億米ドル規模へ拡大予測｜サイバー攻撃の高度化とデジタル資産の可視化需要が成長を後押し - cinemacafe.net",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vRmZyOTEwNzNYUEZwX3U5Z0l4VGdnYjBxc3ZDVGpibExfV2Y4clJOeDdPZlRpWWZIWkNyVjJDc0NhUWxsVlIySmdoQjJXSWF2cnkzbTdRc2lIa21aWFZJWHZCcW95andvRXhDOENodHFvN1U?oc=5",
-      "description": "攻撃対象領域管理（ASM）市場、2035年に100億米ドル規模へ拡大予測｜サイバー攻撃の高度化とデジタル資産の可視化需��が成長を後押し&nbsp;&nbsp;cinemacafe.net",
-      "source": "cinemacafe.net",
-      "publishedAt": "2026-11-04T08:00:00.000Z"
-    },
-    {
       "title": "KELA、日立ソリューションズとサイバーセキュリティ協業契約を締結 - Infoseek",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SbHZaVHJmdnIzQkhMTXBhaERQUmVJNG1Yc21EdEwtM3hoOGFUZUxpSVdoQ1hHcktvZFdUR2NsUnpTUWpDVkE3Z19rR1hSTWljSlg3SEk0RXlMY2Q0Y19LbA?oc=5",
       "description": "KELA、日立ソリューションズとサイバーセキュリティ協業契約を締結&nbsp;&nbsp;Infoseek",
       "source": "Infoseek",
       "publishedAt": "2026-11-04T08:00:00.000Z"
+    },
+    {
+      "title": "TrendAI、損保ジャパンのサイバー保険契約者向けにIT資産管理・脆弱性管理サービス提供 - INTERNET Watch",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DZkpBaldTZFJCTV9QOC1jVTNralNXSlhxVHVTLTUzeE5Jd0FheXRpeksxSGV6Ulk3b3RGcjhpVGViRXFHNnBkQlpmMWdDM3JIX3VCWmc0YkgwR094WTdCLTNtb0Qzcm4yODg4?oc=5",
+      "description": "TrendAI、損保ジャパンのサイバー保険契約者向けにIT資産管理・脆弱性管理サービス提供&nbsp;&nbsp;INTERNET Watch",
+      "source": "INTERNET Watch",
+      "publishedAt": "2026-10-30T07:00:00.000Z"
     },
     {
       "title": "政府・関係機関による不正アクセスへの注意喚起を受け、Securify「外部公開システム 点検プラン」の無償提供を開始 - PR TIMES",
