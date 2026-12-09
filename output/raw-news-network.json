@@ -2,10 +2,24 @@
   "topic": "network",
   "articles": [
     {
+      "title": "GlobalProtectを妨害可能なPAN-OSのバグにPalo Alto Networksがパッチを適用 - eSecurity Planet",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRS1JNXlqZE0xN3RxSWFTTkR4aW1oVnBGWHV1anh6elRKa09ZOFJWbXJnMEktYktPZ3J6QjZjdDR3Z0d6R01JY0R0cm10WFFTOTZwNS1NdlYxV0s2VHlXTzBta05XanpYQ0IxeFBNZjRVbVpIX1A0S1lKNmhqNzJQMXpfb2xIX3RSUFlyWDJkckJ5Y0xkWVRqQ2NKV3FWNE5VSmxmWTNxRFhVUUEwbDFKTU5tTklGUQ?oc=5",
+      "description": "GlobalProtectを妨害可能なPAN-OSのバグにPalo Alto Networksがパッチを適用&nbsp;&nbsp;eSecurity Planet",
+      "source": "eSecurity Planet",
+      "publishedAt": "2026-12-08T06:05:24.000Z"
+    },
+    {
       "title": "グレートファイアウォール（金盾）とは？中国のネット検閲の仕組みと使えないサービス - サイバーセキュリティ.com",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YZkxrNkFaVjI5cV82THdOcnlGLUY5aUlCY3k4RDdpWDRCbU5wajZleFF5N2NOc0hscHNwUXNfWUxYOGdQRkVmTzhGUEhoRFlZTEE?oc=5",
       "description": "グレートファイアウォール（金盾）とは？中国のネット検閲の仕組みと使えないサービス&nbsp;&nbsp;サイバーセキュリティ.com",
       "source": "サイバーセキュリティ.com",
+      "publishedAt": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "title": "Check Point対Palo Alto Networks：主要NGFWを比較 - eSecurity Planet",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNblpBVWtUV0w0YjljTmxnRUI1aFhxSWNlWUVTNU9fbGxoN1B0SHZ3bzB0OUxobzVnWHc3WTl0bVU2Z3hzZDk4VWl5QnY3MFctM3ZUNzFvTGdubXRNcE00NXZPR01QZzc3bmg2T0hkQ2pLUk5CdFo4a3VCb1ZNbkRGQnJmaWFVQndK?oc=5",
+      "description": "Check Point対Palo Alto Networks：主要NGFWを比較&nbsp;&nbsp;eSecurity Planet",
+      "source": "eSecurity Planet",
       "publishedAt": "2026-12-03T08:00:00.000Z"
     },
     {
@@ -16,9 +30,16 @@
       "publishedAt": "2026-12-02T02:08:01.000Z"
     },
     {
+      "title": "アルファネット、AIとホワイトハッカーによる「AI ネットワーク脆弱性診断サービス」を提供開始 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zVE1hS1lzVWxVbWVjX0FOMi1ZNjVhQ21JZlRtSWw1bVlGNHh2cllNdGZlNGI2QVU1emhQd0VfOGNHVkdLU0JrZWhlaGhqTkZCb3pldWxJdHpyOS14WHFUSTRGTlRCTmJOb2c?oc=5",
+      "description": "アル��ァネット、AIとホワイトハッカーによる「AI ネットワーク脆弱性診断サービス」を提供開始&nbsp;&nbsp;PR TIMES",
+      "source": "PR TIMES",
+      "publishedAt": "2026-12-01T01:00:02.000Z"
+    },
+    {
       "title": "人材不足とAIの脅威に全方位の防御を――ＪＢＣＣグループ×Palo Alto Networksが実現する「全体最適」の次世代セキュリティ運用 - ITmedia",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kNXhLMk85NFljZzNyejgtQnFncUVWMy15cFVzdDNSWU1Ha3Y2T29zN1NXOEZJZTc2YnZCbXVHdVc0bmRlVGxnblJMTGltbmtocHIxcllTS2NSaUpFQVRTeTJUMGVndEVDaTdQRHQyVU16UQ?oc=5",
-      "description": "人材不足とAIの脅威に全方位の防御を――ＪＢＣＣグループ×Palo Alto Networksが実現する「全体最適」の次世代セキュリティ運用&nbsp;&nbsp;ITmedia",
+      "description": "人材不足とAIの脅威に全方位の防御を――ＪＢＣＣグループ×Palo Alto Networksが実現���る「全体最適」の次世代セキュリティ運用&nbsp;&nbsp;ITmedia",
       "source": "ITmedia",
       "publishedAt": "2026-11-27T01:00:00.000Z"
     },
@@ -30,25 +51,11 @@
       "publishedAt": "2026-11-23T08:00:00.000Z"
     },
     {
-      "title": "Palo Alto’s CEO Says AI Security “Could Be Bigger Than What We Do Today.” Here’s the Math - TIKR.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNjJ4LUxOeFBNZFU4TFYwZm0ta3dMRFNid0dwWEZwUkpTNW5nTWFHaGdVOElWa0ZvLWNRNE15TVM4SWdMYjZ5MTRjUlo1bnE5dmU3Q1g5VG9PNHRKeFI1TDlQcVlieC1XRWR2UGZ6bVM5WmVJVHFGcW1UTjRmbG1xOGM4OVlCcWhXTUYxOGpONEVKQ3I4UndHMG1iVzNrQ3J1a2pya1NxOG1WRUdaazkwRzh3RQ?oc=5",
-      "description": "Palo Alto’s CEO Says AI Security “Could Be Bigger Than What We Do Today.” Here’s the Math&nbsp;&nbsp;TIKR.com",
-      "source": "TIKR.com",
-      "publishedAt": "2026-11-19T08:00:00.000Z"
-    },
-    {
-      "title": "Palo Alto Networks Fell Nearly 30% From Its Highs. Now It Has to Deliver 33% Growth - TIKR.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQXJ6WnlyUUtpOUwyMk5EOXNSUnFUdC05N1dvLXRpSEVNQkxGY01WZ2RQSkVrdTY3QzlDNVQxUkV0c01seldYbnZKVVdlT3prdkE4OWJYQUNPMUxEbmJjSHFPRjkwYmRxX0ZISnZ3QmFUSmZqaTR5NWtXc0kwUEs0VFBKTFA2N0x4alJxUTdmYW1YMXhaVDY4OC1HUW1paW96OFBDMjF2TkY4Vmhxamc?oc=5",
-      "description": "Palo Alto Networks Fell Nearly 30% From Its Highs. Now It Has to Deliver 33% Growth&nbsp;&nbsp;TIKR.com",
-      "source": "TIKR.com",
-      "publishedAt": "2026-11-18T10:02:45.000Z"
-    },
-    {
-      "title": "Webアプリケーションファイアウォール市場規模、2025年58億2,000万米ドルから2032年103億4,000万米ドルへ――年平均8.55％成長 - アットプレス",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUc3RvMFJpYndKZ1lGZ094SGdLN1BubnQycktocFRqc0puUFo5a0xqMFk1bWdaQ3NCU1ZabjJYMWVPdDh6eGRkNjQta29LVVE?oc=5",
-      "description": "Webアプリケーションファイアウォール市場規模、2025年58億2,000万米ドルから2032年103億4,000万米ドルへ――年平均8.55％成長&nbsp;&nbsp;アットプレス",
-      "source": "アットプレス",
-      "publishedAt": "2026-11-11T08:00:00.000Z"
+      "title": "Web アプリケーション ファイアウォール [WAF] 市場規模、シェア、2026 ～ 2034 年 - Fortune Business Insights",
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNQk5nSE5oRkY2WWw1d2JpVkhGV29LRGlCc3Q5SWhuVENidVBZeUJlQWRBU1hzYWZ2cExVbnZZVUtocko4QThEbng4ZTZydlJ6WDd2R3c5WG56QjdlLThzME5lcUZtdE5iWkZwLU9OUTMzZGljbXN2by14ZmpFdm1MNWFMV1JkSVNVTTM1UjVjNWxISjYwMU5JR0NmR3hiRVZQcHY2czZ2dzV2ZDdaZzVQdk96aHNJX3BETTNEZWVGODBuVkNRN1FJdWlDZTZ4WGRfSTZZajdDd1FmejZOM1Ztc2U4eTdPaDBHcm5NZFBxaDdtZ1pQLTJhQTVoTUIxYXdwc1BpaEg2aWw1a0xscldRcm1RX2JYb0lkdmlfUFZkSUJfSF8wZjgtZDRHb2lKalZscXVyaXRuUW9PNWFYVE1scGtwSjlDVzlIQ2tfUlEyUXd1d3ZTSlV0Q0ViQQ?oc=5",
+      "description": "Web アプリケーション ファイアウォール [WAF] 市場規模、シェア、2026 ～ 2034 年&nbsp;&nbsp;Fortune Business Insights",
+      "source": "Fortune Business Insights",
+      "publishedAt": "2026-11-23T08:00:00.000Z"
     },
     {
       "title": "Genians「企業内部ネットワークのPHP機器96%、『PHP2Shell』脆弱性に露出」 - BigGo ファイナンス",
@@ -60,16 +67,9 @@
     {
       "title": "KDDI、企業システムやネットワークのセキュリティリスク診断を効率化する「AI脆弱性管理ソリューション」を提供 - クラウド Watch",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aSEY0OWM1UjgwWmM3dkpYUUZhckpRNkRsaTdsakFmS3RhdEc0VDJNSVJKcXB1bjZaQ1NKSkJjNlgxZm9FUEQ0LWJhbVUtc3o0alFKellvNmRrU1prazcxWFp5WjRibUE?oc=5",
-      "description": "KDDI、企業システムやネットワークのセキュリティリス��診断を効率化する「AI脆弱性管理ソリューション」を提供&nbsp;&nbsp;クラウド Watch",
+      "description": "KDDI、企業システムやネットワークのセキュリティリスク診断を効率化する「AI脆弱性管理ソリューション」を提供&nbsp;&nbsp;クラウド Watch",
       "source": "クラウド Watch",
       "publishedAt": "2026-10-29T07:00:00.000Z"
-    },
-    {
-      "title": "リスク診断・対処を効率化、AI脆弱性管理ソリューションを提供開始 - 株式会社KDDI総合研究所",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsVWV1MjhNSU1jNU9ZalRFUUNvS3BvWkFJQ0RQODROZGltRXM0cDlMS0hxQlRmUWxWOVBuZWl0czRtbl9Ga0pqUG1fX0tiWXJ5WjVQdEJuZUZmcWxlU2VtUEhINmJNLXpE?oc=5",
-      "description": "リスク診断・対処を効率化、AI脆弱性管理ソリューションを提供開始&nbsp;&nbsp;株式会社KDDI総合研究所",
-      "source": "株式会社KDDI総合研究所",
-      "publishedAt": "2026-10-28T07:00:00.000Z"
     }
   ]
 }
