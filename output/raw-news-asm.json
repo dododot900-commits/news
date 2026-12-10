@@ -2,53 +2,25 @@
   "topic": "asm",
   "articles": [
     {
-      "title": "週刊CSIRTブリーフィング：Node.jsの更新予告、TeamViewerにCVSS 10.0、Microsoft月例更新とLinuxの重大脆弱性 年末年始のシステム停止も検討【2026年12月第2週】|セキュリティ対策Lab - 合同会社ロケット���ーイズ",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNX3ZveEVwSTh5a1hPaDQ3VU92S0gyNU5QajFMWXFfZmFfWUNlakE2NnFwM1JXdFk3NkNDQXpic0g4TkFrMWgwM0Y0SmpmVlUteUNoODJxTmhSRnJNREM5LWRUb0stbEtoSmxYT3c3Q3otakpTRnJyYkJKM1M0Z1ptTQ?oc=5",
-      "description": "週刊CSIRTブリーフィング：Node.jsの更新予告、TeamViewerにCVSS 10.0、Microsoft月例更新とLinuxの重大脆弱性 年末年始のシステム停止も検討【2026年12月第2週】|セキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
-      "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-08T22:25:06.000Z"
+      "title": "モンスターラボ、AIを活用した脆弱性診断サービス「AIセキュリティ診断」の提供を開始 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoRmh4dTZjWUVzWG53X1U4NWFYSDlUUmNJSXVtb0lUdkx2NXFVOExFRk5RXzhla1BucGJMVVd6UUtCUjVNeER4RnlNVnNLdVdpZmJFN3I1TGpOWURQampXVEtEaEpnM3ZL?oc=5",
+      "description": "モンスターラボ、AIを活用した脆弱性診断サービス「AIセキュリティ診断」の提供を開始&nbsp;&nbsp;ニコニコニュース",
+      "source": "ニコニコニュース",
+      "publishedAt": "2026-12-10T08:30:10.000Z"
     },
     {
-      "title": "Microsoft、12月の月例パッチで1,300件超の脆弱性に対応 Exchange Serverの実悪用ゼロデイは未修正、Azureの認証情報流出にも注意|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUXR5WV94dE5tUXM3U3JGcko3V0tDc3hnWkYybFRXdHo1Z29EOGtXaWp0MmhsdE1LZmZKSHFkbHIzVXJMSkgxTURuUnc0Z09TXzRHT2ZSc2VBMDMzZGphX2xMTEwyY3VLOVB0dW1jaXRHTFJQd2FSY2ZSVVNtMXFtVHB5UkdaS1R2bFF3R2FQRzU1SnBm?oc=5",
-      "description": "Microsoft、12月の月例パッチで1,300件超の脆弱性に対応 Exchange Serverの実悪用ゼロデイは未修正、Azureの認証情報流出にも注意|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
-      "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-08T22:05:33.000Z"
+      "title": "TOPPAN、AI活用で開発からインシデント対応まで支援するセキュリティサービスを提供開始 - マイナビニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QX1BnNEp6ZEhjXzJzaWFqWWVnczluR2o5OVYwTnhfdDUxb0JFYnVwUkJvM0lveEVzTUY2bjJncjZnNGdLT0M3QTBERUdkd3QxWE5INWdpaXZHM2lWd3pfWFdqelhBenV2?oc=5",
+      "description": "TOPPAN、AI活用で開発からインシデント対応まで支援するセキュリティサービスを提供開始&nbsp;&nbsp;マイナビニュース",
+      "source": "マイナビニュース",
+      "publishedAt": "2026-12-10T03:00:00.000Z"
     },
     {
-      "title": "ROUTE06、「レガシーシステム診断サービス」の提供を開始。設計書とソースコードを突き合わせ、既存システムのリスクを可視化 - Infoseek",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFByNldCRWxfcnVpU0VDZkhlUmJDQU52LVhVWVdka3lSbHNhVExzQ3lSR1E5M1RmZ09hZGRaamRMdUZwUkhMU0pfSEZTMTA3aEZQSDRtTEdDeWswQTZkMTE1emZoVG9wVTNOWEFVLU1ncUxWZw?oc=5",
-      "description": "ROUTE06、「レガシーシステム診断サービス」の提供を開始。設計書とソースコードを突き合わせ、既存システムのリスクを可視化&nbsp;&nbsp;Infoseek",
-      "source": "Infoseek",
-      "publishedAt": "2026-12-08T15:10:02.000Z"
-    },
-    {
-      "title": "AI攻撃で脆弱性公開が倍増、パッチ適用は「数分単位」の時代に - 財経新聞",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1UbTlsNlM3cmlGUktSaXNpdzBpQlVEUUs1QXhOX05FMkhpSEl5MmVuSVhFcHMySDJOVnFtbzhHV0Yyd0YtaXVCZmljVmxNZWl3THhWU0tHV2ptdmFIS3VaZXplZ9IBaEFVX3lxTE10SXR5dlBPMmVOVEVwWW5EMEp2Zk42eGJrZmhaOVpkZEFDT2ZJYnJSczlsUENXMWxzZU1uOFd2Slh4Q0lTRFZOYW1oMkhSTndabHk5N1pLaHg3czRxMUlsYjJVTm5ZVlZU?oc=5",
-      "description": "AI攻撃で脆弱性公開が倍増、パッチ適用は「数分単位」の時代に&nbsp;&nbsp;財経新聞",
-      "source": "財経新聞",
-      "publishedAt": "2026-12-08T15:02:10.000Z"
-    },
-    {
-      "title": "パーソルワークスイッチコンサルティング、AI活用で監査・リスク管理を支援する新サービスを発表｜Infoseekニュース - Infoseek",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaN3lWNE9zVXBCbVhCd0JHeXQ5MjZDNWZNMWtxb0k0SGVxSmMtdVN5cnhjdHpXWEJTNXhndjVwVkRZZ0VsRFNQZDVVbXB0dUVJeTFiRVFaYzZaNDA4Z2xoYw?oc=5",
-      "description": "パ��ソルワークスイッチコンサルティング、AI活用で監査・リスク管理を支援する新サービスを発表｜Infoseekニュース&nbsp;&nbsp;Infoseek",
-      "source": "Infoseek",
-      "publishedAt": "2026-12-08T10:00:00.000Z"
-    },
-    {
-      "title": "3COINSなどの公式通販サイト「PAL CLOSET」にサイバー攻撃、約960万件の会員情報が漏洩 脆弱性の悪用でパスワードや会員トークンも流出|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS2VaRXBMUXRwWW1FemI3NE1lWHUtYnpNbGR6U3Iyb3lId3ZTUmVIcGs2d0NEdzhWeXkxUzNJQmJ5SEVEdVJSUUk2cG5zU2NTRXZKVUtnY1RtSzNOZnZtMEJiODh6S1NfdVNQMVFXbzZRY2hvbzdMMm9XNTk1WFNfZGVMcXpFUDUtQmlyZ2dUVVFoQmI2Q25n?oc=5",
-      "description": "3COINSなどの公式通販サイト「PAL CLOSET」にサイバー攻撃、約960万件の会員情報が漏洩 脆弱性の悪用でパスワードや会員トークンも流出|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
-      "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-08T05:56:08.000Z"
-    },
-    {
-      "title": "Security Report、GitHubの依存パッケージ脆弱性検査を無償提供開始���マージ前の混入防止とAIによる修正を支援 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5UVBDbHNtai1GQTJzUnNwWGVmMFJaNHFDdGJQYzNtODFNQjNNeFEwUHJHaTdjeXZNbGhsWTU5SWJmOHJtZl9LN3pmb0ZSTEd4c0VxQjdvOUhvajRNRU50N09SVld2RDZWTHc?oc=5",
-      "description": "Security Report、GitHubの依存パッケージ脆弱性検査を無償提供開始。マージ前の混入防止とAIによる修正を支援&nbsp;&nbsp;PR TIMES",
-      "source": "PR TIMES",
-      "publishedAt": "2026-12-08T02:00:02.000Z"
+      "title": "モンラボは急伸、ＡＩ活用の企業向け脆弱性診断「ＡＩセキリティ診断」の提供開始 - ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jR2hoUG1hS3JsM25KV19mWnZTdHF4RlNWdnlaZlQzeVFHRkdRaE1xdHA2QW5ZdEhTb19tYjRRNzJnS0ZRNWxObVpxZ3RsV0lzVjdSTjZzaDR4T19ETnpJ?oc=5",
+      "description": "モンラボは急伸、ＡＩ活用の企業向け脆弱性診断「ＡＩセキリティ診断」の提供開始&nbsp;&nbsp;ライブドアニュース",
+      "source": "ライブドアニュース",
+      "publishedAt": "2026-12-10T02:15:19.000Z"
     },
     {
       "title": "攻撃対象領域管理（ASM）市場、2035年に100億米ドル規模へ拡大予測｜サイバー攻撃の高度化とデジタル資産の可視化需要が成長を後押し - Newscast.jp",
@@ -58,17 +30,24 @@
       "publishedAt": "2026-11-24T02:30:00.000Z"
     },
     {
+      "title": "CSE、日本企業に最適化された進化系EASMプラットフォーム「RiskSensor（リスクセンサー）」を2026年11月17日より販売開始 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kRUpCMk5zTnZUMzdhUTZwRk1MU2lJdVBEbnVUUVJCa2NFUEttMG1aRDR2MmZJeUF0MTU1dEJDQzhVeUhmZGxvd3lmNFBwZWFYZ0JMUXVDcDM1dGxoWVFqY0ZuNDZia0EwNGZWU2luQnJHQQ?oc=5",
+      "description": "CSE、日本企業に最適化された進化系EASMプラットフォーム「RiskSensor（リスクセンサー）」を2026年11月17日より販売開始&nbsp;&nbsp;Infoseek",
+      "source": "Infoseek",
+      "publishedAt": "2026-11-19T08:00:00.000Z"
+    },
+    {
+      "title": "PHPに再度「致命的」な脆弱性、日本時間19日夜に修正版 先月分は悪用確認も - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1MTdURHIwWlF6WnM5MjBOQVlKa0h0UDJkYkR6NWNtSXFrams4UDF5b0dYbWplLWY0WENjNHFlZjZBTW5jNHgzLWJFdTZtNVRCNUtZ?oc=5",
+      "description": "PHPに再度「致命的」な脆弱性、日本時間19日夜に修正版 先月分は悪用確認も&nbsp;&nbsp;ビジネス+IT",
+      "source": "ビジネス+IT",
+      "publishedAt": "2026-11-19T08:00:00.000Z"
+    },
+    {
       "title": "統合セキュリティプラットフォーム「Securify」、 Japan IT Week／Japan DX & AX Week【関西】2026 に出展 - ZDNET Japan",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93WUhMZW9JdUJJRnh1VExHV05WamJOQ2NQZFZMOHllSWNxTnpKcWI2TGwwWEdjTzNMWFpqcFp4dlpfXzVYbUFBWExWdGhvaGV2ZHRB?oc=5",
       "description": "統合セキュリティプラットフォーム「Securify」、 Japan IT Week／Japan DX & AX Week【関西】2026 に出展&nbsp;&nbsp;ZDNET Japan",
       "source": "ZDNET Japan",
-      "publishedAt": "2026-11-11T08:00:00.000Z"
-    },
-    {
-      "title": "統合セキュリティプラットフォーム「Securify」、Japan IT Week／Japan DX & AX Week【関西】2026 に出展 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UbDIxeEQ2dDVONTFzUDloTGVibk1PakZpQ2g4U0YybkQweENoa041TUxuUWxGb0hKYkFQdDZfQURHYnc2bTI0c2hoVkRMbW0ySkFLajY4Q1gwVVdiZGF4WVZXblI4aWV6b3c?oc=5",
-      "description": "統合セキュリティプラットフォーム「Securify」、Japan IT Week／Japan DX & AX Week【関西】2026 に出展&nbsp;&nbsp;PR TIMES",
-      "source": "PR TIMES",
       "publishedAt": "2026-11-11T08:00:00.000Z"
     },
     {
@@ -77,6 +56,13 @@
       "description": "アタックサーフェスマネジメント（ASM）とは何かを図解、専門家の製品選定のキモとは&nbsp;&nbsp;ビジネス+IT",
       "source": "ビジネス+IT",
       "publishedAt": "2026-11-06T08:00:00.000Z"
+    },
+    {
+      "title": "KELA、日立ソリューションズとサイバーセキュリティ協業契約を締結｜Infoseekニュース - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SbHZaVHJmdnIzQkhMTXBhaERQUmVJNG1Yc21EdEwtM3hoOGFUZUxpSVdoQ1hHcktvZFdUR2NsUnpTUWpDVkE3Z19rR1hSTWljSlg3SEk0RXlMY2Q0Y19LbA?oc=5",
+      "description": "KELA、日立ソリューションズとサイバーセキュリティ協業契約を締結｜Infoseekニュース&nbsp;&nbsp;Infoseek",
+      "source": "Infoseek",
+      "publishedAt": "2026-11-04T08:00:00.000Z"
     },
     {
       "title": "TrendAI、損保ジャパンのサイバー保険契約者向けにIT資産管理・脆弱性管理サービス提供 - INTERNET Watch",
@@ -100,11 +86,25 @@
       "publishedAt": "2026-10-23T07:00:00.000Z"
     },
     {
-      "title": "Securify、「ITreview Grid Award 2026 Fall」の脆弱性診断ツール/サービス総合部門で最高位の「Leader」を11期連続受賞 - PR TIMES",
+      "title": "Securify���「ITreview Grid Award 2026 Fall」の脆弱性診断ツール/サービス総合部門で最高位の「Leader」を11期連続受賞 - PR TIMES",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nM3NlZFNFakl3S05sUW0tTEZUcFNqbmhHQmQ4MHllbGIwLVpIMTdYdUUtX2RZRWRJUUZHU3dVcUp6a1VuRnp2TjlYY0hwTGxRWEJBSFVsc1lCazNMbkZnZUw5YVZqTEUwZ3c?oc=5",
       "description": "Securify、「ITreview Grid Award 2026 Fall」の脆弱性診断ツール/サービス総合部門で最高位の「Leader」を11期連続受賞&nbsp;&nbsp;PR TIMES",
       "source": "PR TIMES",
       "publishedAt": "2026-10-14T07:00:00.000Z"
+    },
+    {
+      "title": "Tenable Network Security Japan、「Claude Mythos 5」をエクスポージャー管理に活用 - 週刊BCN＋",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CellRYmJxVGhxRjE4djRqRnFYMFIxNF8zclNfR0lWVmJQN29xaVhVc0tWSURrNTR0MU1rRHNUbXBVX2JmWV9oNGJodmJ3NEJNNEZCWTJtaVVEWFNmMkZsMUxoNzA1VVFkd1hweVEwaUhMbFpC?oc=5",
+      "description": "Tenable Network Security Japan、「Claude Mythos 5」をエクスポージャー管理に活用&nbsp;&nbsp;週刊BCN＋",
+      "source": "週刊BCN＋",
+      "publishedAt": "2026-09-30T07:00:00.000Z"
+    },
+    {
+      "title": "統合セキュリティプラットフォーム「Securify」、Japan IT Week 2026 秋の「情報セキュリティ EXPO」に出展 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kcTNEUGV0b0doX2xpSi1qZkY4bDh1WkdjdW1QVWFpX295R3RXcDdlNHVsbEFFdkJKNkJQa1RVS1JYemlZWjh2Z01yaWZiUmFSaVlLU25HR2NxbXMyb20zMVRPZElRZ1p2SlE?oc=5",
+      "description": "統合セキュリティプラットフォーム「Securify」、Japan IT Week 2026 秋の「情報セキュリティ EXPO」に出展&nbsp;&nbsp;PR TIMES",
+      "source": "PR TIMES",
+      "publishedAt": "2026-09-18T07:00:00.000Z"
     }
   ]
 }

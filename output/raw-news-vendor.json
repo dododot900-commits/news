@@ -2,6 +2,34 @@
   "topic": "vendor",
   "articles": [
     {
+      "title": "Cloudflareが人間とAIエージェントの双方に向けた統合CLI「Cloudflare CLI(cf) 1.0」を正式リリース - GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBSm1rVHAtVGhaMHNRd3g5WlFZWlIwTVQtNldTZDBvZVdHWm13dzV5UW1rWk5PSU92ZVc1TU04V1d5a05aOVV2YVcxdU1qSVd4enMzSEpVdDZuc0c0U3U4eUk1Zw?oc=5",
+      "description": "Cloudflareが人間とAIエージェントの双方に向けた統合CLI「Cloudflare CLI(cf) 1.0」を正式リリース&nbsp;&nbsp;GIGAZINE",
+      "source": "GIGAZINE",
+      "publishedAt": "2026-12-10T02:59:00.000Z"
+    },
+    {
+      "title": "AIがビジネスの世界に参入し、CloudflareとNebiusがアプリケーションのセキュリティとスピードをターゲットに - VOI.ID",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Dd0JYaDU4MC1ObE10RmxCbUw0R1ZsUzFHM3VFbjF5YURJZUpYeC1TZjVJNzNBcXRrNXVWSTFLXzFlai04Yl9oNUR3?oc=5",
+      "description": "AIがビジネスの世界に参入し、CloudflareとNebiusがアプリケーションのセキュリティとスピードをターゲットに&nbsp;&nbsp;VOI.ID",
+      "source": "VOI.ID",
+      "publishedAt": "2026-12-09T16:53:53.000Z"
+    },
+    {
+      "title": "CloudflareがAIにハッキングされたとするバイラルツイート、裏付けなし - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQVZpbDV3eFJ3U2Ryc0xiRW40QmpnWUMtWXl2VExTTHVrNWRtOTJtRWJ4SUxkVHhFdWRjNkFpVkIzcDVZV1B1U3V5RVZfSDBibGRQZlBFQnJwWWlxMERhU0hJTmRBMy1XX0hWb0NXZnJDekF4ck5vTWNOSGVEWVdNNU5ZQnI0MG9VTU5SejhMWGpaTFJVU0E?oc=5",
+      "description": "CloudflareがAIにハッキングされたとするバイラルツイート、裏付けなし&nbsp;&nbsp;Pasquale Pillitteri",
+      "source": "Pasquale Pillitteri",
+      "publishedAt": "2026-12-09T09:25:30.000Z"
+    },
+    {
+      "title": "Agent Skills Gone Wrong: Spot the Risks Before your Agents Do - Zscaler",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOEp2UDFBQU1naUNfVUhUV1NtbTQ1S0dZTTR5U2FxTzFTT0pTY2hrTklreWlpdkt0ZEdBME9GRy0zQTc2VzB5UTNyTjU1QXNYd3JmUFRtY3VCdkQ3bzREQ1dCN0U4MFNKMzMwTG5ZODJEWlpJQURYNEtGLURvaGNXSWs5cTN6LVRBSWN6MzR3eWdwRWNrQ3hOZnFSQTJ4UjE5?oc=5",
+      "description": "Agent Skills Gone Wrong: Spot the Risks Before your Agents Do&nbsp;&nbsp;Zscaler",
+      "source": "Zscaler",
+      "publishedAt": "2026-12-09T07:52:08.000Z"
+    },
+    {
       "title": "1人のハッカーが5日間で3社を侵害 — AIを「道具」として使いこなす新世代攻撃の実態をCrowdStrikeが公開 - ai.freelance-job.com",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZc2VZX1dLeVh2Q3A0bnZRTjNTaU5GeVpnemhLamdtN1NwUmROQTBBMVNDUUh6ZG12ZXY4WGl6QjR3cmQxZEJvVnQwa180dk40NE5JS3NCM0FJelU2c0cyeHdzd0xNX1UySzV3TkF3?oc=5",
       "description": "1人のハッカーが5日間で3社を侵害 — AIを「道具」として使いこなす新世代攻撃の実態をCrowdStrikeが公開&nbsp;&nbsp;ai.freelance-job.com",
@@ -9,25 +37,11 @@
       "publishedAt": "2026-12-08T23:35:40.000Z"
     },
     {
-      "title": "Cloudflare CEO、量子コンピューティングなしでBitcoinの暗号を破れる可能性を主張 - KuCoin",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdEFIb25YZWxYM1VQbEtpTWxYR0JuaGJfU3dkWlp3ODNfRGlYM3UtRGxNeUdEc24xVjlQRzV5eHBQckV1cS02ZlhBMGFiSkZjdVdWbnRjeU5kOVFLYUg3ejNMYS1OVFRLTW5lYTdlWmNjTy04RmZMMU5mc201UWNGckoyN05BUnZGN3FZcl9kOXNRRXA4cHlLWFR2ZlFfUEZkTXhIb0NYREdrZlZ4WFJJREtJalFiVGhL?oc=5",
-      "description": "Cloudflare CEO、量子コンピューティングなしでBitcoinの暗号を破れる可能性を主張&nbsp;&nbsp;KuCoin",
-      "source": "KuCoin",
-      "publishedAt": "2026-12-08T10:38:05.000Z"
-    },
-    {
-      "title": "マクニカHD��3132）、Investor Day 2026を開催 半導体事業の海外成長戦略と、AIがもたらすサイバーセキュリティ市場の新たな成長機会を説明 - ログミーFinance",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Ielc2ZXRhaDZ1N0ZEN1dVd2ZrM0tEWThCeU9WUVhkVHpCUWlxbzhuRzBRVFUwYXVEYl9rQXl4d0dCOGpWRFhTajVBT3pOZnhqY1E?oc=5",
-      "description": "マクニカHD（3132）、Investor Day 2026を開催 半導体事業の海外成長戦略と、AIがもたらすサイバーセキュリティ市場の新たな成長機会を説明&nbsp;&nbsp;ログミーFinance",
-      "source": "ログミーFinance",
-      "publishedAt": "2026-12-08T04:00:01.000Z"
-    },
-    {
-      "title": "GoogleとMozilla、ブラウザの耐量子暗号への移行を加速――CloudflareもPQC完全移行を2027年末へと前倒し - mashdigi.com",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PeHo0Ny0zNTFFQjl3UkctckFZemkxbzItZG80ZVRCY3V1U2x0SGJ1N3hRZTlhUlcwdjJabm43MmFwY2R2bnUzdE90Zm11VUlKXzBucmstbU1sQjNMYW40NjhKbXJyVWFWOENwUE9FTWRRdw?oc=5",
-      "description": "GoogleとMozilla、ブラウザの耐量子暗号への移行を加速――CloudflareもPQC完全移行を2027年末へと前倒し&nbsp;&nbsp;mashdigi.com",
-      "source": "mashdigi.com",
-      "publishedAt": "2026-12-07T22:16:55.000Z"
+      "title": "CrowdStrike：LLMエージェントが3社でApereo CAS SSOを攻撃 - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUVB1OXIxTm1qa2xPZUI3Xzg1b2xVN2dsNVJOV2NoRzNHeEg0YVQ5ckliWThfb2l5M1dCWDE3S2luazFDcmVmYnV4WXYtQVMxbDdKQm9RbW5kOFdTVGJYUjZTMkFnUU5fSmFnTlNSLXNTZ3J2VWpHd1JKQ0FXSm9VY1c1bVl5NmVoeUpGUlhuRmo2QQ?oc=5",
+      "description": "CrowdStrike：LLMエージェントが3社でApereo CAS SSOを攻撃&nbsp;&nbsp;OrcaRouter",
+      "source": "OrcaRouter",
+      "publishedAt": "2026-12-07T08:00:00.000Z"
     },
     {
       "title": "キヤノン、新開発インクで印刷品質が向上し、多様な用紙に対応できる法人向けA4インクジェットプリンター2製品発売 - INTERNET Watch",
@@ -37,30 +51,9 @@
       "publishedAt": "2026-12-06T21:30:00.000Z"
     },
     {
-      "title": "PoCがSYSTEM権限に到達、CrowdStrikeがFalconFlankのゼロデイを調査 - eSecurity Planet",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZTUtVi1BY1Z5M3Eya1Q3VHNhb0FvQnFvalBJNk1YWjAxa0R2ckFDOEU3eW8tTHpHWVBPdDRBRWR4ODNhbmdDWEMzX0FSX3h4OGlnbGRDXzFUdXMwa1N1WTRxVjlrMlFwa3BaVWlxRjgzR0x6STRjcW43dUc3N3lUZy04Y3F0VXNE?oc=5",
-      "description": "PoCがSYSTEM権限に到達、CrowdStrikeがFalconFlankのゼロデイを調査&nbsp;&nbsp;eSecurity Planet",
-      "source": "eSecurity Planet",
-      "publishedAt": "2026-12-06T07:37:19.000Z"
-    },
-    {
-      "title": "2026年～2031年のCrowdStrike (bStocks Tokenized Stock)（CRWDB）の価格予測 - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOVNSbk9zLUdfWDFsTjJIbDVsOGtRTTJ6ajdkWW8yMFVkN2FxT1BvUFhiMm0yMFdTcVQ4djhiSnA5TTBrQUFfSHEtRDFMSFhWV0lOdmp3ckZLMHEwM0hRSHlOcHo4aDQtWTdET1AtTUpROXRIM0RZZFZKVzQyQ01rMWdVRHV6TVFI?oc=5",
-      "description": "2026年～2031年のCrowdStrike (bStocks Tokenized Stock)（CRWDB）の価格予測&nbsp;&nbsp;Bybit",
-      "source": "Bybit",
-      "publishedAt": "2026-12-05T10:55:34.000Z"
-    },
-    {
-      "title": "Cloudflare Blocks Record DDoS Attack as Threats Surge - eSecurity Planet",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTnU5MzFwR0lnMjN0OXRhaE9WZlVOVi0xRkp3b2M4X1FLWHd0U2hLWHVvcFlrVGluYUU2VVgzemFjdUF6WUdMZnl4MUtBaUZUM0JQXzl5b21BamNFOWdXTnlzcktqb3d1eVJDOWRQdW5SYUszN0l4b1h1TGtzZUFLN29hbUJRb2c?oc=5",
-      "description": "Cloudflare Blocks Record DDoS Attack as Threats Surge&nbsp;&nbsp;eSecurity Planet",
-      "source": "eSecurity Planet",
-      "publishedAt": "2026-12-05T08:00:00.000Z"
-    },
-    {
       "title": "米パロアルト・ネットワークス、AIハッキング脅威でサイバーセキュリティ需要高まり「ラウンドテーブル100」首位維持 - BigGo ファイナンス",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wV2VLdW55SlFFcTZENlpnaTdjdU5Mb01aRWlnSTdQcV9DTjRxNkM3Nlc1ckwtbE8zOU5yUURibXJURTlWWnZvaU1wQnpEUFRScWpVWDBZdm1tNWV3d3Vzb3liT0JRbjdlZHJuSzhvaVh2Q0Mx?oc=5",
-      "description": "米パロアルト・ネットワークス、AIハッキング脅威でサイバーセキュリティ需要高まり「ラウンドテーブル100」首位維持&nbsp;&nbsp;BigGo ファイナンス",
+      "description": "米パロアルト・ネットワークス、AIハッキング脅威でサイバーセキュリティ需要高まり「ラウンド��ーブル100」首位維持&nbsp;&nbsp;BigGo ファイナンス",
       "source": "BigGo ファイナンス",
       "publishedAt": "2026-11-30T16:05:00.000Z"
     },
@@ -91,6 +84,13 @@
       "description": "Nikesh Aroraが語る、取引の成立、買収による成長、そしてサイバーセキュリティの未来｜David Senra&nbsp;&nbsp;BigGo ファイナンス",
       "source": "BigGo ファイナンス",
       "publishedAt": "2026-11-09T07:15:53.000Z"
+    },
+    {
+      "title": "ProofpointによるVaronis買収、63億ドルのAIセキュリティプラットフォームを試す - remio",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWEFlakdzMDdxdkdpS2RaTVIxdFd2MkJOeHdzSW1pODY5VXgtLVZZb1FNVU5wUF9URzBzZ1ZmVUpwb0I5bmdfbDl3Wkc1a183VGFXNG5PSzRaVEJvNkRfQkExNkwzSklLekZXLUFrT0FsUDdHRWpGQ1VSYmtUekMtZHBfdFR5eWpTZVd5VWFQVmowNXdtTklCVlZwWldaSWhVaHBfV3RnQ0pYVW9DaVE?oc=5",
+      "description": "ProofpointによるVaronis買収、63億ドルのAIセキュリティプラットフォームを試す&nbsp;&nbsp;remio",
+      "source": "remio",
+      "publishedAt": "2026-10-21T07:00:00.000Z"
     },
     {
       "title": "キヤノンMJグループが網屋の「Verona」を活用した中小企業向けSASEサービスを提供開始 - ニュースメディアVOIX",

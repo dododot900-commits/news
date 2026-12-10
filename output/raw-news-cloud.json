@@ -2,60 +2,67 @@
   "topic": "cloud",
   "articles": [
     {
-      "title": "クラウドフレア、大規模障害を否定 アップルサービスも一時不調、NET株4%安 - BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55SVlSeUtJcWVFMFc4Tk5NRms1VFVRY2dNdjRteGJabTZMLTljU1paczhXWmxjeUZXSUhUR2trbjZKd01TazcxNmJLQUVRalVveTlmdkJ6Z29zWUlyb09sYUo5R2tDdmR3MU9MekFqN0pmbDdq?oc=5",
-      "description": "クラウドフレア、大規模障害を否定 アップルサービスも一時不調、NET株4%安&nbsp;&nbsp;BigGo ファイナンス",
-      "source": "BigGo ファイナンス",
-      "publishedAt": "2026-12-09T03:55:00.000Z"
+      "title": "シスコ、国内の公共・重要インフラ向けに「データ主権」を確保する新インフラ基盤を発表 - ZDNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NTGlyZlBIQkZ2YW9uYnZZYUx3UmZMNmtGdUZ1LUJmVzZXNzNKU3R3dGpDQWdCNW1GVV9oZTRIN2Y2X1NHQzNBdVhnQWRZWEdsbUxz?oc=5",
+      "description": "シスコ、国内の公共・重要インフラ向けに「データ主権」を確保する新インフラ基盤を発表&nbsp;&nbsp;ZDNET Japan",
+      "source": "ZDNET Japan",
+      "publishedAt": "2026-12-10T08:51:00.000Z"
     },
     {
-      "title": "Naver Cloud、2030年の国防AIデータセンター空白に「民間インフラ並行活用」カード 韓国 - BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55N2RHZFNCSF8zODdpRFBlV21RNEdWX0p5ZHZGT2lqbzFjNXQ3YmpXQ2NyZ0FwTkNrU3Vod09uSlR4Vmpyam12aTlsNVVrbXQwZ0NrX0o1X19kNzFJemVDcTdHenBCZWZwNUxzMDIzbU1XWHQw?oc=5",
-      "description": "Naver Cloud、2030年の国防AIデータセンター空白に「民間インフラ並行活用」カード 韓国&nbsp;&nbsp;BigGo ファイナンス",
-      "source": "BigGo ファイナンス",
-      "publishedAt": "2026-12-09T03:06:00.000Z"
+      "title": "シスコ、国内組織のデータ主権と自律運用を確保する「ソブリン クリティカル インフラストラクチャ」提供へ - EnterpriseZine",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wbE44MGVON0FTaGppWUdBT2t4bW5BNTFmN2JBMEw5eExTZUlJYmYtUVpKYXF5UTNmVkk3b3Njdk5pbmtTQjEzZm5SU3BMdWZGcU9xNzl3?oc=5",
+      "description": "シスコ、国内組織のデータ主権と自律運用を確保する「ソブリン クリティカル インフラストラクチャ」提供へ&nbsp;&nbsp;EnterpriseZine",
+      "source": "EnterpriseZine",
+      "publishedAt": "2026-12-10T02:00:00.000Z"
     },
     {
-      "title": "Datadog、クラウドセキュリティの2026年版レポートを発表 - Dellows News",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ZMVdKcHlCYVhTY2FOR19fTnpiMFJDVG1xaEg2bWZMQzlBY19iQWR2Nmh5MFU3R0o5aWRqWm9iWkJZX205V3Qw?oc=5",
-      "description": "Datadog、クラウドセキュリティの2026年版レポートを発表&nbsp;&nbsp;Dellows News",
-      "source": "Dellows News",
-      "publishedAt": "2026-12-09T02:00:03.000Z"
+      "title": "Smartsheet（スマートシート）、Google CloudのGeminiエージェント向けプラグインとモバイルウィジェットを発表 - DXable News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdHpnc2wyd2VrN21tZnpxZjB0dy04MXo5d290aUd6cmgzLXoxNU10RjBmSkNQUFdsdjI4a2V0dTNOQzRJcmxNbkI3Ty1IN3BtNzcyQ0VaaUs0czNfZnVGaUVzMVVQVXpGUjljazNkRmRfX0tkMk9KTzhnQ1BiSG9DYWZDbUVyY0xmb3lrSlFDQWdzbGtPcmdyY2tpMmh2Njd1SEg2VVNMTzBMeWVGVEQzX1d5dw?oc=5",
+      "description": "Smartsheet（スマートシート）、Google CloudのGeminiエージェント向けプラグインとモバイルウィジェットを発表&nbsp;&nbsp;DXable News",
+      "source": "DXable News",
+      "publishedAt": "2026-12-10T01:51:09.000Z"
     },
     {
-      "title": "Tencent Cloud EnterpriseとOmdiaが通信事業者向けクラウドとAI変革に関するホワイトペーパーを共同で発表 - Excite エキサイト",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qQXJPaV9BVWk5MjFXVU5zTHJWMTBXRlBWSmRqa01YajFJb29wYTdrb05uenVUT2JUYmpPZlRNdXduOURYNjhKS3hvbkxRUldfLUYzN1d2eVVnWUpvZW5MZ0UwMUluNEpYV3oyaQ?oc=5",
-      "description": "Tencent Cloud EnterpriseとOmdiaが通信事業者向けクラウドとAI変革に関するホワイトペーパーを共同で発表&nbsp;&nbsp;Excite エキサイト",
+      "title": "オブジェクト エンリッチメントのご紹介: 非構造化データをエージェント対応のコンテキストに変換 - Google Cloud",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS0tzaTdmcnRmT2hBNTdXeFVtVmlycUs1bWd0NkJ2ODN1U2hxbS1nWTZsR2E2eEhUVnlMNFZXOGc2QmlaNE1XWVVTVFRIRXpTdjZ0RlBzdldWMy1zNHFLOHZsYTFzTllNemVvZE1TclVjSE5sLUI5TUVnaEhiNmpVNDNaU1hhUEJqY3AzcHhZWFRvRlYxM0s3UmxlcTk4elpPdXg5UXhYUHhIRDdQMC1rd3YwSXA0XzlZalR3aE9CUVpaTlJrTFE?oc=5",
+      "description": "オブジェクト エンリッチメントのご紹介: 非構造化データをエージェント対応のコンテキストに変換&nbsp;&nbsp;Google Cloud",
+      "source": "Google Cloud",
+      "publishedAt": "2026-12-10T01:41:05.000Z"
+    },
+    {
+      "title": "GPUクラウドサービス（GPUaaS）市場規模、シェア、動向、2032年までの世界予測（MarketsandMarkets） - ドリームニュース",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtTWVwUDVTODBSN2lRM3dpTmZlb29OQk9aTzBDaFZuTHVPX1lySkZQQmpfZ2NEQm00eExyWDlCWUVZWTZYak1xX1U5NjBCdEpaaS13?oc=5",
+      "description": "GPUクラウドサービス（GPUaaS）市場規模、シェア、動向、2032年までの世界予測（MarketsandMarkets）&nbsp;&nbsp;ドリームニュース",
+      "source": "ドリームニュース",
+      "publishedAt": "2026-12-10T00:30:00.000Z"
+    },
+    {
+      "title": "クラウドキャッチアップまとめ（2026年12月10日）｜がちもとさん - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5iWnMtWVdROHpCUkRiSEJSRmJLZEFoeFg1ZzRZVHRZS2t6MmNkQl95emxPXzRXVnF0OUNn?oc=5",
+      "description": "クラウドキャッチアップまとめ（2026年12月10日）｜がちもとさん&nbsp;&nbsp;Howl.Link",
+      "source": "Howl.Link",
+      "publishedAt": "2026-12-10T00:20:27.000Z"
+    },
+    {
+      "title": "Tencent Cloud EnterpriseとOmdiaが通信事業者向けクラウドとAI変革に関するホワイトペーパーを共同で発表 - 株式会社共同通信社",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jV1dkT21jNGEtQzZ6QzlhN1ROUjFKTk9BbS1ITURqN1k3S1VOd1VkOXdNenJKUmF5M3c1QWhaWml1SlFNSmpLdUxyN0kwQllOeVF1V213bWI2UQ?oc=5",
+      "description": "Tencent Cloud EnterpriseとOmdiaが通信事業者向けクラウドとAI変革に関するホワイトペーパーを共同で発表&nbsp;&nbsp;株式会社共同通信社",
+      "source": "株式会社共同通信社",
+      "publishedAt": "2026-12-09T00:50:00.000Z"
+    },
+    {
+      "title": "［株式会社アクティブコア発表］アクティブコア、マーケティングクラウドサービスをマーケティングAIエージェント「marutto1to1（マルットワン）」にサービス統合 - Excite エキサイト",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85RmpsVU5IVEd6MGpVYTdSVXJrQTdoNEtLRWp5b1BMRjJscnphRDdxMTFoR1cyRVd6UVVOM3RvY3B5eU52R3h5UG1IX3NwTDdFWXk2MmV0SzRVWEVib3VBRWxR?oc=5",
+      "description": "［株式会社アクティブコア発表］アクティブコア、マーケティングクラウドサービスをマーケティングAIエージェント「marutto1to1（マルットワン）」にサービス統合&nbsp;&nbsp;Excite エキサイト",
       "source": "Excite エキサイト",
-      "publishedAt": "2026-12-09T00:50:00.000Z"
-    },
-    {
-      "title": "Tencent Cloud EnterpriseとOmdiaが通信事業者向けクラウドとAI変革に関するホワイトペーパーを共同で発表 - Infoseek",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MdDVPVDNCLXl2MmVucnVoZFdFSFNaVEZic3ZSX3N1VGlmOEsyWjZTeU40OXg2clF5ZTQ2ODFIQVBWeFJaYmUya0E5OTlxbHd5TFNYNzdnRGh4WWlQU2toTWJ5WjhSbWc?oc=5",
-      "description": "Tencent Cloud EnterpriseとOmdiaが通信事業者向けクラウドとAI変革に関するホワイトペーパーを共同で発表&nbsp;&nbsp;Infoseek",
-      "source": "Infoseek",
-      "publishedAt": "2026-12-09T00:50:00.000Z"
-    },
-    {
-      "title": "［株式会社アクティブコア発表］アクティブコア、マーケティングクラウドサービスを マーケティングAIエージェント「marutto1to1（マルットワン）」にサービス統合 | 株式会社ブレインパッド - アットプレス",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5COEc2VEtueHg0d1dMTnpvcEpOWTFMVGNoM19hNndrSFlxSVJUY1dQc3dFX3FWR1d6SG9NdEhqVHpxaTF3WmRJcWk0ejFXc0E?oc=5",
-      "description": "［株式会社アクティブコア発表］アクティブコア、マーケティングクラウドサービスを マーケティングAIエージェント「marutto1to1（マルット���ン）」にサービス統合 | 株式会社ブレインパッド&nbsp;&nbsp;アットプレス",
-      "source": "アットプレス",
       "publishedAt": "2026-12-08T01:00:00.000Z"
     },
     {
-      "title": "AWS、エージェント型AIを支えるデータ基盤を拡充 基調講演でAuroraの新機能やDuckDB連携、AWS Contextを解説 - クラウド Watch",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOTTVRc09ucUdNWVNXaG1TYVFybmdWV0tMTlVlc0RaTTFFQVJlT05ZLVBRdUxTMHRKOUJyNnVEbUhmRHpYdWhBeXJ5LVMxaGhJVU5yZVQ3eHhHX3JuV3BlbnVGOHZfRE4y?oc=5",
-      "description": "AWS、エージェント型AIを支えるデータ基盤を拡充 基調講演でAuroraの新機能やDuckDB連携、AWS Contextを解説&nbsp;&nbsp;クラウド Watch",
-      "source": "クラウド Watch",
-      "publishedAt": "2026-12-03T15:00:00.000Z"
-    },
-    {
-      "title": "Managed Service for Apache Spark 4.0 の新機能 - Google Cloud",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLXRLRkJuRi1kNkNuSHJSaGRER0Nra3h2SVBCU1RKTnViekdGaWFYYUNYN2xXQVVTV2J5Ymt5enlJdkNXYkd5MnVma0pJQkZjallKUHZIN3FFYklCTTJNR2hIb2xLWmpsTUhWeFNFWkNtcGtIcDFBdkN4cTZNeVJRYW1GVXFmSS1EU2NnanNLNU10RWFrdnhVR2JLWkdsYXFEUVNyYlFrZW9qZw?oc=5",
-      "description": "Managed Service for Apache Spark 4.0 の新機能&nbsp;&nbsp;Google Cloud",
-      "source": "Google Cloud",
-      "publishedAt": "2026-12-03T05:15:31.000Z"
+      "title": "Hikvisionは2026年11月、クラウドサービス「Hik-Connect 7.0」のクラウドAI新機能を発表しました - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QVTFyMGJTNGpUSE0yQWZoZUJZOVBEWDJHYjRUb1FQdlg5MGg1YTBoRTlUS3g2Y29xc3J1bzV3bmxhbTNfZUZfb1cxTU5aN25vZ3VFOVFjQUEyN0pYcFBPdVZScWhmdmJIQ3c?oc=5",
+      "description": "Hikvisionは2026年11月、クラウドサービス「Hik-Connect 7.0」のクラウドAI新機能を発表しました&nbsp;&nbsp;PR TIMES",
+      "source": "PR TIMES",
+      "publishedAt": "2026-12-07T02:00:02.000Z"
     },
     {
       "title": "アプリごとの「OAuth再実装」は不要に AWSが外部認証を統合する新機能「AWS IAM Credential Broker」が登場 - ITmedia",
@@ -63,13 +70,6 @@
       "description": "アプリごとの「OAuth再実装」は不要に AWSが外部認証を統合する新機能「AWS IAM Credential Broker」が登場&nbsp;&nbsp;ITmedia",
       "source": "ITmedia",
       "publishedAt": "2026-12-01T22:45:00.000Z"
-    },
-    {
-      "title": "さくらインターネット、AWSやAzureなど他クラウドをバックアップ可能な新ストレージ「Object Storage Suite」（OS2）発表 - Publickey",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OQUFFUnFEOFNTYjdfNXJvc2tiSW5HVHUyZkk2eEpFWDVxM05TTTJySDZjNUNTcnhCVFdGeHlJUTJDSGVnR3pJRWUyWE5adEl5TEswOGdRMjJNZlJlUHR4RUlNS1QzTFVQdlU0MTZTRmloTml1NkVPbEt3?oc=5",
-      "description": "さくらインターネット、AWSやAzureなど他クラウドをバックアップ可能な新ストレージ「Object Storage Suite」（OS2）発表&nbsp;&nbsp;Publickey",
-      "source": "Publickey",
-      "publishedAt": "2026-11-27T08:00:00.000Z"
     }
   ]
 }
