@@ -2,60 +2,53 @@
   "topic": "vendor",
   "articles": [
     {
-      "title": "Cloudflareが人間とAIエージェントの双方に向けた統合CLI「Cloudflare CLI(cf) 1.0」を正式リリース - GIGAZINE",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBSm1rVHAtVGhaMHNRd3g5WlFZWlIwTVQtNldTZDBvZVdHWm13dzV5UW1rWk5PSU92ZVc1TU04V1d5a05aOVV2YVcxdU1qSVd4enMzSEpVdDZuc0c0U3U4eUk1Zw?oc=5",
-      "description": "Cloudflareが人間とAIエージェントの双方に向けた統合CLI「Cloudflare CLI(cf) 1.0」を正式リリース&nbsp;&nbsp;GIGAZINE",
-      "source": "GIGAZINE",
-      "publishedAt": "2026-12-10T02:59:00.000Z"
-    },
-    {
-      "title": "AIがビジネスの世界に参入し、CloudflareとNebiusがアプリケーションのセキュリティとスピードをターゲットに - VOI.ID",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Dd0JYaDU4MC1ObE10RmxCbUw0R1ZsUzFHM3VFbjF5YURJZUpYeC1TZjVJNzNBcXRrNXVWSTFLXzFlai04Yl9oNUR3?oc=5",
-      "description": "AIがビジネスの世界に参入し、CloudflareとNebiusがアプリケーションのセキュリティとスピードをターゲットに&nbsp;&nbsp;VOI.ID",
-      "source": "VOI.ID",
-      "publishedAt": "2026-12-09T16:53:53.000Z"
-    },
-    {
-      "title": "CloudflareがAIにハッキングされたとするバイラルツイート、裏付けなし - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQVZpbDV3eFJ3U2Ryc0xiRW40QmpnWUMtWXl2VExTTHVrNWRtOTJtRWJ4SUxkVHhFdWRjNkFpVkIzcDVZV1B1U3V5RVZfSDBibGRQZlBFQnJwWWlxMERhU0hJTmRBMy1XX0hWb0NXZnJDekF4ck5vTWNOSGVEWVdNNU5ZQnI0MG9VTU5SejhMWGpaTFJVU0E?oc=5",
-      "description": "CloudflareがAIにハッキングされたとするバイラルツイート、裏付けなし&nbsp;&nbsp;Pasquale Pillitteri",
+      "title": "Cloudflare、1月2日にベルギーから1.1.1.1 DNSを撤退 - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTUx6bW1XU3YyeE53dEhNNnowVE8yS3BESm92MDZxUk5VOGNGaVZwOFVDQWZCMWk2enphaXNFWFBKZ0ZmMzUyVnByemRZOWJZek5UbjFwUjAwdFA4M1ltZFBfUGl4ODlkM1A5cWt6SmVLbjhEMnB1Nm81czV4SnpxOEFYS0IzcEMyQnJFRTRIWWtyOXlE?oc=5",
+      "description": "Cloudflare、1月2日にベルギーから1.1.1.1 DNSを撤退&nbsp;&nbsp;Pasquale Pillitteri",
       "source": "Pasquale Pillitteri",
-      "publishedAt": "2026-12-09T09:25:30.000Z"
+      "publishedAt": "2026-12-11T08:26:30.000Z"
     },
     {
-      "title": "Agent Skills Gone Wrong: Spot the Risks Before your Agents Do - Zscaler",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOEp2UDFBQU1naUNfVUhUV1NtbTQ1S0dZTTR5U2FxTzFTT0pTY2hrTklreWlpdkt0ZEdBME9GRy0zQTc2VzB5UTNyTjU1QXNYd3JmUFRtY3VCdkQ3bzREQ1dCN0U4MFNKMzMwTG5ZODJEWlpJQURYNEtGLURvaGNXSWs5cTN6LVRBSWN6MzR3eWdwRWNrQ3hOZnFSQTJ4UjE5?oc=5",
-      "description": "Agent Skills Gone Wrong: Spot the Risks Before your Agents Do&nbsp;&nbsp;Zscaler",
-      "source": "Zscaler",
-      "publishedAt": "2026-12-09T07:52:08.000Z"
+      "title": "Cloudflare、セキュリティ監査スキル「security-audit」を更新 ——コード監査の計画と作業の割り振りをスクリプト化 - gihyo.jp",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ERTktSFhHOGlSeFcwc0VQTzkzNU9RRlhoUEJHUndpTHBRYzRsMlVUVmoxb0YtTnBQMVhZcDVxbktHaFZJa1NoMnY4QTIzdWJISERMa25qWG50UC1yZ01LQkRHZ25yNTlpZDBsMlkxYUpiZw?oc=5",
+      "description": "Cloudflare、セキュリティ監査スキル「security-audit」を更新 ——コード監査の計画と作業の割り振りをスクリプト化&nbsp;&nbsp;gihyo.jp",
+      "source": "gihyo.jp",
+      "publishedAt": "2026-12-11T04:45:44.000Z"
     },
     {
-      "title": "1人のハッカーが5日間で3社を侵害 — AIを「道具」として使いこなす新世代攻撃の実態をCrowdStrikeが公開 - ai.freelance-job.com",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZc2VZX1dLeVh2Q3A0bnZRTjNTaU5GeVpnemhLamdtN1NwUmROQTBBMVNDUUh6ZG12ZXY4WGl6QjR3cmQxZEJvVnQwa180dk40NE5JS3NCM0FJelU2c0cyeHdzd0xNX1UySzV3TkF3?oc=5",
-      "description": "1人のハッカーが5日間で3社を侵害 — AIを「道具」として使いこなす新世代攻撃の実態をCrowdStrikeが公開&nbsp;&nbsp;ai.freelance-job.com",
-      "source": "ai.freelance-job.com",
-      "publishedAt": "2026-12-08T23:35:40.000Z"
+      "title": "CloudflareがパブリックDNSリゾルバー「1.1.1.1」をベルギーから撤退させると表明、海賊版サイト遮断命令不順守の罰金に直面し - GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOXJpcG1YMGF2Yl9hUUpic2lwN1RocWU0UHZ0azdyaGl2aWN5MmJTcEF4aGE3Q0xjeG1DYjExeUFTVWZ2RVc2cnJzTEFLTjQ1eEl3bnpWWHN4NGRkZXBQZEo0OHhZdFE5dEhCX1RvQzU2Uk1VVGMtZHlUdXFfd3NCVw?oc=5",
+      "description": "CloudflareがパブリックDNSリゾルバー「1.1.1.1」をベルギーから撤退させると表明、海賊版サイト遮断命令不順守の罰金に直面し&nbsp;&nbsp;GIGAZINE",
+      "source": "GIGAZINE",
+      "publishedAt": "2026-12-11T02:58:00.000Z"
     },
     {
-      "title": "CrowdStrike：LLMエージェントが3社でApereo CAS SSOを攻撃 - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUVB1OXIxTm1qa2xPZUI3Xzg1b2xVN2dsNVJOV2NoRzNHeEg0YVQ5ckliWThfb2l5M1dCWDE3S2luazFDcmVmYnV4WXYtQVMxbDdKQm9RbW5kOFdTVGJYUjZTMkFnUU5fSmFnTlNSLXNTZ3J2VWpHd1JKQ0FXSm9VY1c1bVl5NmVoeUpGUlhuRmo2QQ?oc=5",
-      "description": "CrowdStrike：LLMエージェントが3社でApereo CAS SSOを攻撃&nbsp;&nbsp;OrcaRouter",
-      "source": "OrcaRouter",
-      "publishedAt": "2026-12-07T08:00:00.000Z"
+      "title": "今すぐCato SASEで取り組む！サプライチェーン攻撃対策 - 週刊BCN＋",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EcXhqbGhJMkdNN0hoWExzZ3JzYTN6U2VMdUU3ZnM3MUpRWWNhaUpBRU5QMG90NTQ0eTd1eTJuWUVTVVd5X0ZMZHlfaS1fSGNxeFRkb2FiUW96YmtDcnNGM1owNDEzaW5FaGc?oc=5",
+      "description": "今すぐCato SASEで取り組む！サプライチェーン攻撃対策&nbsp;&nbsp;週刊BCN＋",
+      "source": "週刊BCN＋",
+      "publishedAt": "2026-12-10T19:11:50.000Z"
     },
     {
-      "title": "キヤノン、新開発インクで印刷品質が向上し、多様な用紙に対応できる法人向けA4インクジェットプリンター2製品発売 - INTERNET Watch",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yVzkxSEhzUmhKNW1pNEF2ZkpSWmJOY3EtbHpfbTBGbXJCRVVDd0Q3M3c4ZzMzaVhQaG04RTFYdEpCUDd5QjlOaW5JclRULXFBa09BdWhrQkZEQWNPNWMtdmdEVjZzdVRZd2kw?oc=5",
-      "description": "キヤノン、新開発インクで印刷品質が向上し、多様な用紙に対応できる法人向けA4インクジェットプリンター2製品発売&nbsp;&nbsp;INTERNET Watch",
-      "source": "INTERNET Watch",
-      "publishedAt": "2026-12-06T21:30:00.000Z"
-    },
-    {
-      "title": "米パロアルト・ネットワークス、AIハッキング脅威でサイバーセキュリティ需要高まり「ラウンドテーブル100」首位維持 - BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wV2VLdW55SlFFcTZENlpnaTdjdU5Mb01aRWlnSTdQcV9DTjRxNkM3Nlc1ckwtbE8zOU5yUURibXJURTlWWnZvaU1wQnpEUFRScWpVWDBZdm1tNWV3d3Vzb3liT0JRbjdlZHJuSzhvaVh2Q0Mx?oc=5",
-      "description": "米パロアルト・ネットワークス、AIハッキング脅威でサイバーセキュリティ需要高まり「ラウンド��ーブル100」首位維持&nbsp;&nbsp;BigGo ファイナンス",
+      "title": "CrowdStrike共同創業者がサイバーセキュリティに「抜本的な対策」を求める｜The Long Game - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mT20wTTdRRU9UYS1wZ3JVUDJkdDhRVU9KNTJHbDFIdDlyNnEtZkROanFGaGpnODdCYWt4QnpTZ1ZDYlpOTmQ5b1dZYUZBSE5WSTZ4aDVyaGdUZ3l1WUE?oc=5",
+      "description": "CrowdStrike共同創業者がサイバーセキュリティに「抜本的な対策」を求める｜The Long Game&nbsp;&nbsp;BigGo ファイナンス",
       "source": "BigGo ファイナンス",
-      "publishedAt": "2026-11-30T16:05:00.000Z"
+      "publishedAt": "2026-12-10T13:03:49.000Z"
+    },
+    {
+      "title": "Security for AI Innovationsローンチイベント | Zscaler - Zscaler",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBPSkN3S0pNVmxJOTRxcjhIbmZCNnZtREF5YmJPNkI0emgwdFFLeGhCTDBVM0RtbzR3bFdvMWtCeG1vdVg0ZGUtaS1UanhBdVJsbVk0eldEdUVoM1NVcXZZbTRfYV83TFVjZGpOZnlSbWJsSXp0?oc=5",
+      "description": "Security for AI Innovationsローンチイベント | Zscaler&nbsp;&nbsp;Zscaler",
+      "source": "Zscaler",
+      "publishedAt": "2026-12-10T11:29:43.000Z"
+    },
+    {
+      "title": "Zscaler Finds Critical AI Security Gaps Across Enterprises - eSecurity Planet",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOTZ0bE03NXJNLVdvRGNiUWxRazBZOEItcXFFX0xodDBpTE10cktDLS1qdDU0Nk5wZ3dxaWNrUWFaRWhQVDBOZ0JmVlNrckpNNVIxZjFLd0hjMHRkekRnWTlielRLaGV4ejdBYVNsUW1wbDNRb1pzc3p5T2txa1JQVWlnc2wtTkNaOVNMQlNTUS1nQzNFOU8yZDJBYlUyNWpNVFhybw?oc=5",
+      "description": "Zscaler Finds Critical AI Security Gaps Across Enterprises&nbsp;&nbsp;eSecurity Planet",
+      "source": "eSecurity Planet",
+      "publishedAt": "2026-12-09T08:00:00.000Z"
     },
     {
       "title": "EDR比較｜SentinelOne・Cybereason・CrowdStrike - 株式会社アクト",
@@ -77,6 +70,13 @@
       "description": "ヤグラ、AIトリアージとSIEM連携に対応するAI EDR「ヤグラEDR」を提供開始&nbsp;&nbsp;PR TIMES",
       "source": "PR TIMES",
       "publishedAt": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "ゼロトラストセキュリティ市場規模・シェア・動向・レポート、2034年 - Fortune Business Insights",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNzQtZ0szWnUxN0RRSDN0cFY0LXNrT1I0d2xtSE9WVWVXTGlpN0Flb2pBQ0o4TkRsdFp0YWI0aXV3NGx6SldCdmcyRHlvWVk3alotNHFjTFkzQzBJWFlHdmRiUm5hbUhSNU94VTI5X2FIX3NCUlpQR2JsVmM0VmY1WWhqdjF0OGZlak5BVFdZZmxYT1VhOTRydEd1SVdCTW9qRzJ0NDZRc2RGcFc1WVIyVEFieVdWb3pqQkpvTVlRMDY4RF9wUnBtZ2hvakpsUEI3UTI5amFGSmdaTHZ1VEJPdUtFWkpsTExYUl82WEdWWDBodkhHV1Q2cFI2RjlWSVJmdUpMVDBIdw?oc=5",
+      "description": "ゼロトラストセキュリティ市場規模・シェア・動向・レポート、2034年&nbsp;&nbsp;Fortune Business Insights",
+      "source": "Fortune Business Insights",
+      "publishedAt": "2026-11-16T08:00:00.000Z"
     },
     {
       "title": "Nikesh Aroraが語る、取引の成立、買収による成長、そしてサイバーセキュリティの未来｜David Senra - BigGo ファイナンス",
@@ -121,11 +121,11 @@
       "publishedAt": "2026-09-07T11:50:23.000Z"
     },
     {
-      "title": "マクニカはCato NetworksよりTop Distributor 2025、Japanを受賞しました。 - 株式会社マクニカ",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRlJ4WnR6YjFlNnFLcWFXd2l1dFFxUG0tNXhScE1mMGI2ZUJSYVRKUkQtOHBlaTNNeDZJN044X2lsTENNQVFSSVJyYVo1REJGRTl6NzRhM2FFaFg1cWhJSkhuc3QwX3VxV1d6eVkxaVlGRmw1TE9NTEY1ZlB0cDNhRk13OUhxWUVBYmZzRm1vWFFVcDdqU1ZKZ0NMVmhzNUhr?oc=5",
-      "description": "マクニカはCato NetworksよりTop Distributor 2025、Japanを受賞しました。&nbsp;&nbsp;株式会社マクニカ",
-      "source": "株式会社マクニカ",
-      "publishedAt": "2026-08-13T12:49:19.000Z"
+      "title": "ServiceNowが「セキュリティ企業」になる理由 大型買収の裏にある勝算 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Jc1lXb3AwbHluaEVfbkdEZlllY3FTeG5wME5GWi0zdzFFaENYOUoxZDMwTjdMN3E2bWNUZnpKRy1mcHVBODZNVktPaFphYUtQUy1nZnc3Q1JkSU9LeTJNMmhxeXdZVzVKeC1CS3FBQzRZdGwt?oc=5",
+      "description": "ServiceNowが「セキュリティ企業」になる理由 大型買収の裏にある勝算&nbsp;&nbsp;ITmedia",
+      "source": "ITmedia",
+      "publishedAt": "2026-09-07T07:00:00.000Z"
     }
   ]
 }
