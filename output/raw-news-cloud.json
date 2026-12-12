@@ -2,6 +2,13 @@
   "topic": "cloud",
   "articles": [
     {
+      "title": "Supermicro、DCBBSのプロアクティブサービスをSuperCloudソフトウェアスイートおよびAI駆動型オペレーションと統合し、GPUおよびAIインフラストラクチャの稼働率99.9%を保証 - ACROFAN Japan",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aNUlPczNqZzRLRU4wVWRPTGYxVWEyR2pfMWVEVzc3TlV4VU1SYUs2NnpLVVNvaHdSOGk4SjUxOExaUkdqeUlCY29aTWhqRzE5UUg0UU5wanlyRlk?oc=5",
+      "description": "Supermicro、DCBBSのプロアクティブ���ービスをSuperCloudソフトウェアスイートおよびAI駆動型オペレーションと統合し、GPUおよびAIインフラストラクチャの稼働率99.9%を保証&nbsp;&nbsp;ACROFAN Japan",
+      "source": "ACROFAN Japan",
+      "publishedAt": "2026-12-11T16:38:00.000Z"
+    },
+    {
       "title": "BPaaS（Business-Process-as-a-Service）：市場シェア分析、業界動向と統計、成長予測（2026～2031年） - アットプレス",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53UTMtSTRJSnlWeXljZlZtNGZvTFQtMXFfdHdkSEtKWjhLRU42ZGQydElMc29vRmpyWnQxdncyV2I0d25tNzVlQ1NmUnd0Y1k?oc=5",
       "description": "BPaaS（Business-Process-as-a-Service）：市場シェア分析、業界動向と統計、成長予測（2026～2031年）&nbsp;&nbsp;アットプレス",
@@ -16,25 +23,11 @@
       "publishedAt": "2026-12-11T07:00:37.000Z"
     },
     {
-      "title": "LLMインフラGPU：市場シェア分析、業界動向と統計、成長予測（2026年～2031年） - アットプレス",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE13YV9IVWdyeFh1RUFsMDB3MFY4eFZaV0xKbW45ekdXMWJwbi16WXJDUmw2S0lldm1ubEZmXzNrelBDUDdHa3hkNTN5Z2M2UFk?oc=5",
-      "description": "LLMインフラGPU：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）&nbsp;&nbsp;アットプレス",
-      "source": "アットプレス",
-      "publishedAt": "2026-12-11T06:34:00.000Z"
-    },
-    {
       "title": "産業用AIのデータを日本国内で守る“要”に、IFSが日本市場専用クラウドを発表：製造ITニュース - MONOist",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHNWtMY1JVbjJhYnBVTUU5VzF4VVdEN3BRRWhiV2xoMGJ2ZjM1NWJySGI5NzZXYlRrUVdDUlRFdTlVa21LdWtLSENPMXRkZ0tWVDN3YjZLVGJPd1lqcFNvU1E3Q19GMVVxcU1XMkkwWQ?oc=5",
-      "description": "産業用AIのデータを日本国内で守る“要”に、IFSが日本市場専用クラウドを発表：製造ITニュース&nbsp;&nbsp;MONOist",
+      "description": "産業用AIのデータを日本国内で守る“要���に、IFSが日本市場専用クラウドを発表：製造ITニュース&nbsp;&nbsp;MONOist",
       "source": "MONOist",
       "publishedAt": "2026-12-11T01:00:00.000Z"
-    },
-    {
-      "title": "クラウドキャッチアップまとめ（2026年12月11日）｜がちもとさん - Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBZSnJFOVV3engyQUsyYWItQjhKdFVyX3ROams3dmRvQkFLWHlvX2taeTc1WEFxNmRDYnhr?oc=5",
-      "description": "クラウドキャッチアップまとめ（2026年12月11日）｜がちもとさん&nbsp;&nbsp;Howl.Link",
-      "source": "Howl.Link",
-      "publishedAt": "2026-12-11T00:04:11.000Z"
     },
     {
       "title": "Smartsheet（スマートシート）、Google CloudのGeminiエージェント向けプラグインとモバイルウィジェットを発表 - DXable News",
@@ -46,7 +39,7 @@
     {
       "title": "Gemini エージェントを提供開始 | Google Cloud 公式ブログ - Google Cloud",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRGNqaHh5TE0yUUpuX19vQ1gtZTMxYzVid0JDSndSM2pjV0Z6dHpkT2ZiRmZxTmhmU3p1eUNRMkVMcXlyUUhEa3pHQlJhZm1YX2VNMmloczQ4U0dBTFRlV3phcDdJQjhsOTE2U0hNTUxxNzFiYkRHb1NrY0FNdmdRVkxzRGFydlFpYjg3NQ?oc=5",
-      "description": "Gemini エー���ェントを提供開始 | Google Cloud 公式ブログ&nbsp;&nbsp;Google Cloud",
+      "description": "Gemini エージェントを提供開始 | Google Cloud 公式ブログ&nbsp;&nbsp;Google Cloud",
       "source": "Google Cloud",
       "publishedAt": "2026-12-10T00:18:10.000Z"
     },
@@ -56,6 +49,13 @@
       "description": "Tencent Cloud EnterpriseとOmdiaが通信事業者向けクラウドとAI変革に関するホワイトペーパーを共同で発表&nbsp;&nbsp;47NEWS",
       "source": "47NEWS",
       "publishedAt": "2026-12-09T00:50:00.000Z"
+    },
+    {
+      "title": "［株式会社アクティブコア発表］アクティブコア、マーケティングクラウドサービスを マーケティングAIエージェント「marutto1to1（マルットワン）」にサービス統合 | 株式会社ブレインパッド - アットプレス",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5COEc2VEtueHg0d1dMTnpvcEpOWTFMVGNoM19hNndrSFlxSVJUY1dQc3dFX3FWR1d6SG9NdEhqVHpxaTF3WmRJcWk0ejFXc0E?oc=5",
+      "description": "［株式会社アクティブコア発表］アクティブコア、マーケティングクラウドサービスを マーケティングAIエージェント「marutto1to1（マルットワン）」にサービス統合 | 株式会社ブレインパッド&nbsp;&nbsp;アットプレス",
+      "source": "アットプレス",
+      "publishedAt": "2026-12-08T01:00:00.000Z"
     },
     {
       "title": "AWS、エージェント型AIを支えるデータ基盤を拡充 基調講演でAuroraの新機能やDuckDB連携、AWS Contextを解説 - クラウド Watch",

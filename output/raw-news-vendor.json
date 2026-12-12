@@ -2,25 +2,39 @@
   "topic": "vendor",
   "articles": [
     {
-      "title": "Cloudflare、1月2日にベルギーから1.1.1.1 DNSを撤退 - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTUx6bW1XU3YyeE53dEhNNnowVE8yS3BESm92MDZxUk5VOGNGaVZwOFVDQWZCMWk2enphaXNFWFBKZ0ZmMzUyVnByemRZOWJZek5UbjFwUjAwdFA4M1ltZFBfUGl4ODlkM1A5cWt6SmVLbjhEMnB1Nm81czV4SnpxOEFYS0IzcEMyQnJFRTRIWWtyOXlE?oc=5",
-      "description": "Cloudflare、1月2日にベルギーから1.1.1.1 DNSを撤退&nbsp;&nbsp;Pasquale Pillitteri",
-      "source": "Pasquale Pillitteri",
-      "publishedAt": "2026-12-11T08:26:30.000Z"
+      "title": "CloudflareがRust製AI推論エンジン「Infire」をOSS公開 — SGLangよりプリフィルが最大44%高速も「本番投入はしない」と明言 - ai.freelance-job.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByUThOWHYxOWRfY1hwUkZmQnhlMTVvT3gwdVpObGdVdmxJOGh1bFNNb1E5ZlVDVkpwTllsUEsyaC0wVjMyMHZVLTJDVTRUcjU2WDFOYVVDMzVieHpEMU9fU09rek9PZEJuajdBSENR?oc=5",
+      "description": "CloudflareがRust製AI推論エンジン「Infire」をOSS公開 — SGLangよりプリフィルが最大44%高速も「本番投入はしない」と明言&nbsp;&nbsp;ai.freelance-job.com",
+      "source": "ai.freelance-job.com",
+      "publishedAt": "2026-12-11T21:35:05.000Z"
     },
     {
-      "title": "Cloudflare、セキュリティ監査スキル「security-audit」を更新 ——コード監査の計画と作業の割り振りをスクリプト化 - gihyo.jp",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ERTktSFhHOGlSeFcwc0VQTzkzNU9RRlhoUEJHUndpTHBRYzRsMlVUVmoxb0YtTnBQMVhZcDVxbktHaFZJa1NoMnY4QTIzdWJISERMa25qWG50UC1yZ01LQkRHZ25yNTlpZDBsMlkxYUpiZw?oc=5",
-      "description": "Cloudflare、セキュリティ監査スキル「security-audit」を更新 ——コード監査の計画と作業の割り振りをスクリプト化&nbsp;&nbsp;gihyo.jp",
-      "source": "gihyo.jp",
-      "publishedAt": "2026-12-11T04:45:44.000Z"
+      "title": "Cloudflare、統合コマンドラインツール「cf」1.0を公開 全プラットフォームAPIをワンストップで呼び出し - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Kd3d1QnppYUp3eDhLWEhKR1VRZ25oN25qQzBFSm9NLTRnU2xnYnpHN3BscHV2VjZJTjY3YjZLcXJqSGRDSVFUa3dicXcyU2hLaXhRRkxGSlpDTTR1NzJMMDkwQXdWUTZfc285MW9MUkNTaGlG?oc=5",
+      "description": "Cloudflare、統合コマンドラインツール「cf」1.0を公開 全プラットフォームAPIをワンストップで呼び出し&nbsp;&nbsp;BigGo ファイナンス",
+      "source": "BigGo ファイナンス",
+      "publishedAt": "2026-12-11T18:15:00.000Z"
     },
     {
-      "title": "CloudflareがパブリックDNSリゾルバー「1.1.1.1」をベルギーから撤退させると表明、海賊版サイト遮断命令不順守の罰金に直面し - GIGAZINE",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOXJpcG1YMGF2Yl9hUUpic2lwN1RocWU0UHZ0azdyaGl2aWN5MmJTcEF4aGE3Q0xjeG1DYjExeUFTVWZ2RVc2cnJzTEFLTjQ1eEl3bnpWWHN4NGRkZXBQZEo0OHhZdFE5dEhCX1RvQzU2Uk1VVGMtZHlUdXFfd3NCVw?oc=5",
-      "description": "CloudflareがパブリックDNSリゾルバー「1.1.1.1」をベルギーから撤退させると表明、海賊版サイト遮断命令不順守の罰金に直面し&nbsp;&nbsp;GIGAZINE",
-      "source": "GIGAZINE",
-      "publishedAt": "2026-12-11T02:58:00.000Z"
+      "title": "Salesforce、Noma Security買収を協議か AIエージェントの安全性に注目 - remio",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNHhPN2pyeHBmNW5vcjhaREVMVEdqWW5KQnBGMU0wTzlyQUpBc1JBdThpankwYnd2a3Y5QXlHNGd5d2ZzSTM5bDltLTMtZlFiTDBEcjVETGs1M2VSWkVSbzk0ZlVXOUE0VmlhdUhFbjFmdGJrdXVvOTlzSXVvb293NnlSb1Q?oc=5",
+      "description": "Salesforce、Noma Security買収を協議か AIエージェントの安全性に注目&nbsp;&nbsp;remio",
+      "source": "remio",
+      "publishedAt": "2026-12-11T11:57:06.000Z"
+    },
+    {
+      "title": "CloudflareがベルギーでDNSの1.1.1.1を停止 海賊版サッカーの遮断命令を拒否 - Martin Cid Magazine",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNUlqenlid0tpb0c2RXY4aG55TEZzUllBSDQtSnZtcjhlSHRWQkZrcENjTXo4aERHQk9nU2VPZDVEZnF0QmJ6NXQweGpqVHZlSV9DZmh5el82d3lVaVpBdFVHR0x2d29sUm5WalFNYXppR1dKUzVkSVd6RnJKVEk1SFZxckMyTkdTQnJmTnV2VVduVkRIdVdUdFNNRjZQMkFWYlVfZ2VDSGZhOW9jbWJEa3ctR1dPWDBiNlFpMXlKWlhHREcyWHV3WWwzZTZ5dksxX3h2b2tpN3htUFVzVHUydDZxWV8?oc=5",
+      "description": "CloudflareがベルギーでDNSの1.1.1.1を停止 海賊版サッカーの遮断命令を拒否&nbsp;&nbsp;Martin Cid Magazine",
+      "source": "Martin Cid Magazine",
+      "publishedAt": "2026-12-11T11:10:14.000Z"
+    },
+    {
+      "title": "CrowdStrike共同創業者がサイバーセキュリティに「抜本的な対策」を求める｜The Long Game - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mT20wTTdRRU9UYS1wZ3JVUDJkdDhRVU9KNTJHbDFIdDlyNnEtZkROanFGaGpnODdCYWt4QnpTZ1ZDYlpOTmQ5b1dZYUZBSE5WSTZ4aDVyaGdUZ3l1WUE?oc=5",
+      "description": "CrowdStrike共同創業者がサイバーセキュリティに「抜本的な対策」を求める｜The Long Game&nbsp;&nbsp;BigGo ファイナンス",
+      "source": "BigGo ファイナンス",
+      "publishedAt": "2026-12-10T23:20:45.000Z"
     },
     {
       "title": "今すぐCato SASEで取り組む！サプライチェーン攻撃対策 - 週刊BCN＋",
@@ -30,25 +44,32 @@
       "publishedAt": "2026-12-10T19:11:50.000Z"
     },
     {
-      "title": "CrowdStrike共同創業者がサイバーセキュリティに「抜本的な対策」を求める｜The Long Game - BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mT20wTTdRRU9UYS1wZ3JVUDJkdDhRVU9KNTJHbDFIdDlyNnEtZkROanFGaGpnODdCYWt4QnpTZ1ZDYlpOTmQ5b1dZYUZBSE5WSTZ4aDVyaGdUZ3l1WUE?oc=5",
-      "description": "CrowdStrike共同創業者がサイバーセキュリティに「抜本的な対策」を求める｜The Long Game&nbsp;&nbsp;BigGo ファイナンス",
-      "source": "BigGo ファイナンス",
-      "publishedAt": "2026-12-10T13:03:49.000Z"
+      "title": "Microsoft製品で構築するゼロトラスト - 日経クロステック",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNODdZWS1PVEQ0UmlOb2JpdUw1VmN3eS1Da2lucFRvMllIc1FyME9FS1JZbjNRMXNWZTJjd2dGTWZ4U0Rzek1uWFRzQjRJSG82X3BSUEUtSFdhN3U1d0N5QW1MUmdUWXBNWlJPTWdjSkE4Mzd2YzRKSFMwRWRkTjBSaXpwRFk2YjMtTG5STXoxNmlfcUZzZ0NiaTEwUGhEa1VTSFpwVnhNbU5KcWdjOHY2TUI2akV6MnlaY2VjYm50SG5WdE16dGFDeUs3X3dVN2Y4SHc4ZnJ6dXloVmZVdE4zcU1MWjhYYm5aNDd2ODFiazU?oc=5",
+      "description": "Microsoft製品で構築するゼロトラスト&nbsp;&nbsp;日経クロステック",
+      "source": "日経クロステック",
+      "publishedAt": "2026-12-09T19:09:33.000Z"
     },
     {
-      "title": "Security for AI Innovationsローンチイベント | Zscaler - Zscaler",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBPSkN3S0pNVmxJOTRxcjhIbmZCNnZtREF5YmJPNkI0emgwdFFLeGhCTDBVM0RtbzR3bFdvMWtCeG1vdVg0ZGUtaS1UanhBdVJsbVk0eldEdUVoM1NVcXZZbTRfYV83TFVjZGpOZnlSbWJsSXp0?oc=5",
-      "description": "Security for AI Innovationsローンチイベント | Zscaler&nbsp;&nbsp;Zscaler",
-      "source": "Zscaler",
-      "publishedAt": "2026-12-10T11:29:43.000Z"
+      "title": "Zscaler、AIエージェントの活動を再現するセキュリティ機能を追加 - remio",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVWk5RjVON1RHM1BDRFRMQ04wSTVNOWswSmkybTJPM2s5RnVTS1RzTXdOTzRpb0taSWExV1U0WDkyUVE0X3hId09Pc0dZU213YzZweHpyaVkzclhZVHRZSGh0MEZYdVp1bEpvdi00X0lEN25RcDFjUHFYb0pWa3RPSjYwYUJieERl?oc=5",
+      "description": "Zscaler、AIエージェントの活動を再現するセキュリティ機能を追加&nbsp;&nbsp;remio",
+      "source": "remio",
+      "publishedAt": "2026-12-09T17:58:06.000Z"
     },
     {
-      "title": "Zscaler Finds Critical AI Security Gaps Across Enterprises - eSecurity Planet",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOTZ0bE03NXJNLVdvRGNiUWxRazBZOEItcXFFX0xodDBpTE10cktDLS1qdDU0Nk5wZ3dxaWNrUWFaRWhQVDBOZ0JmVlNrckpNNVIxZjFLd0hjMHRkekRnWTlielRLaGV4ejdBYVNsUW1wbDNRb1pzc3p5T2txa1JQVWlnc2wtTkNaOVNMQlNTUS1nQzNFOU8yZDJBYlUyNWpNVFhybw?oc=5",
-      "description": "Zscaler Finds Critical AI Security Gaps Across Enterprises&nbsp;&nbsp;eSecurity Planet",
+      "title": "PoCがSYSTEM権限に到達、CrowdStrikeがFalconFlankのゼロデイを調査 - eSecurity Planet",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZTUtVi1BY1Z5M3Eya1Q3VHNhb0FvQnFvalBJNk1YWjAxa0R2ckFDOEU3eW8tTHpHWVBPdDRBRWR4ODNhbmdDWEMzX0FSX3h4OGlnbGRDXzFUdXMwa1N1WTRxVjlrMlFwa3BaVWlxRjgzR0x6STRjcW43dUc3N3lUZy04Y3F0VXNE?oc=5",
+      "description": "PoCがSYSTEM権限に到達、CrowdStrikeがFalconFlankのゼロデイを調査&nbsp;&nbsp;eSecurity Planet",
       "source": "eSecurity Planet",
       "publishedAt": "2026-12-09T08:00:00.000Z"
+    },
+    {
+      "title": "キヤノン、新開発インクで印刷品質が向上し、多様な用紙に対応できる法人向けA4インクジェットプリンター2製品発売 - INTERNET Watch",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yVzkxSEhzUmhKNW1pNEF2ZkpSWmJOY3EtbHpfbTBGbXJCRVVDd0Q3M3c4ZzMzaVhQaG04RTFYdEpCUDd5QjlOaW5JclRULXFBa09BdWhrQkZEQWNPNWMtdmdEVjZzdVRZd2kw?oc=5",
+      "description": "キヤノン、新開発インクで印刷品質が向上し、多様な用紙に対応できる法人向けA4インクジェットプリンター2製品発売&nbsp;&nbsp;INTERNET Watch",
+      "source": "INTERNET Watch",
+      "publishedAt": "2026-12-06T21:30:00.000Z"
     },
     {
       "title": "EDR比較｜SentinelOne・Cybereason・CrowdStrike - 株式会社アクト",
@@ -65,20 +86,6 @@
       "publishedAt": "2026-11-17T08:00:00.000Z"
     },
     {
-      "title": "ヤグラ、AIトリアージとSIEM連携に対応するAI EDR「ヤグラEDR」を提供開始 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MQjNMMnBQdDliMWt4QWgzT2xxWkNqMDhaZk16ajhsbXN3MmFZQ3c3QmFDN1JlQnZvdGlLSEM5Njh0VEp5NHFXb3lQcmRMNkVfYjJSczdSd1ZoNEhGRExpUUhLTHp5RzE2MGc?oc=5",
-      "description": "ヤグラ、AIトリアージとSIEM連携に対応するAI EDR「ヤグラEDR」を提供開始&nbsp;&nbsp;PR TIMES",
-      "source": "PR TIMES",
-      "publishedAt": "2026-11-17T08:00:00.000Z"
-    },
-    {
-      "title": "ゼロトラストセキュリティ市場規模・シェア・動向・レポート、2034年 - Fortune Business Insights",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNzQtZ0szWnUxN0RRSDN0cFY0LXNrT1I0d2xtSE9WVWVXTGlpN0Flb2pBQ0o4TkRsdFp0YWI0aXV3NGx6SldCdmcyRHlvWVk3alotNHFjTFkzQzBJWFlHdmRiUm5hbUhSNU94VTI5X2FIX3NCUlpQR2JsVmM0VmY1WWhqdjF0OGZlak5BVFdZZmxYT1VhOTRydEd1SVdCTW9qRzJ0NDZRc2RGcFc1WVIyVEFieVdWb3pqQkpvTVlRMDY4RF9wUnBtZ2hvakpsUEI3UTI5amFGSmdaTHZ1VEJPdUtFWkpsTExYUl82WEdWWDBodkhHV1Q2cFI2RjlWSVJmdUpMVDBIdw?oc=5",
-      "description": "ゼロトラストセキュリティ市場規模・シェア・動向・レポート、2034年&nbsp;&nbsp;Fortune Business Insights",
-      "source": "Fortune Business Insights",
-      "publishedAt": "2026-11-16T08:00:00.000Z"
-    },
-    {
       "title": "Nikesh Aroraが語る、取引の成立、買収による成長、そしてサイバーセキュリティの未来｜David Senra - BigGo ファイナンス",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91ZFFzbkVTWFNUOHFaUldWT09yWkRTakxoNUxBc3EzekVGSHMwdmRLWUNsNG9BQnhJdlhMbldlcVdORFZmOXBOMUFNemotU2daMWNUTEs4VE5MUG1LblE?oc=5",
       "description": "Nikesh Aroraが語る、取引の成立、買収による成長、そしてサイバーセキュリティの未来｜David Senra&nbsp;&nbsp;BigGo ファイナンス",
@@ -86,14 +93,14 @@
       "publishedAt": "2026-11-09T07:15:53.000Z"
     },
     {
-      "title": "ProofpointによるVaronis買収、63億ドルのAIセキュリティプラットフォームを試す - remio",
+      "title": "ProofpointによるVaronis買収、63億ドルのAIセキュリティプラットフ��ームを試す - remio",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWEFlakdzMDdxdkdpS2RaTVIxdFd2MkJOeHdzSW1pODY5VXgtLVZZb1FNVU5wUF9URzBzZ1ZmVUpwb0I5bmdfbDl3Wkc1a183VGFXNG5PSzRaVEJvNkRfQkExNkwzSklLekZXLUFrT0FsUDdHRWpGQ1VSYmtUekMtZHBfdFR5eWpTZVd5VWFQVmowNXdtTklCVlZwWldaSWhVaHBfV3RnQ0pYVW9DaVE?oc=5",
       "description": "ProofpointによるVaronis買収、63億ドルのAIセキュリティプラットフォームを試す&nbsp;&nbsp;remio",
       "source": "remio",
       "publishedAt": "2026-10-21T07:00:00.000Z"
     },
     {
-      "title": "キヤノンMJグループが網屋の「Verona」を活用した中小企業向けSASEサービスを提供開始 - ニュースメディアVOIX",
+      "title": "キヤノンMJグループが網屋の「Verona」を��用した中小企業向けSASEサービスを提供開始 - ニュースメディアVOIX",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvcnZGMDhMUHdXYk1Vc01US3RtRXh3OHpkNms5Ulp2N0xxZ2pxemRXam9OcEVFN3pMbmZrUVE3eHVlVUgxR0NzTWl1TFZXYXJGSjVxUjVTYjRkTnQtU3RYbG5QSjc0Uzg?oc=5",
       "description": "キヤノンMJグループが網屋の「Verona」を活用した中小企業向けSASEサービスを提供開始&nbsp;&nbsp;ニュースメディアVOIX",
       "source": "ニュースメディアVOIX",
@@ -119,13 +126,6 @@
       "description": "国内最大のネットワークとセキュリティの祭典、Interop26に出展しました。&nbsp;&nbsp;株式会社マクニカ",
       "source": "株式会社マクニカ",
       "publishedAt": "2026-09-07T11:50:23.000Z"
-    },
-    {
-      "title": "ServiceNowが「セキュリティ企業」になる理由 大型買収の裏にある勝算 - ITmedia",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Jc1lXb3AwbHluaEVfbkdEZlllY3FTeG5wME5GWi0zdzFFaENYOUoxZDMwTjdMN3E2bWNUZnpKRy1mcHVBODZNVktPaFphYUtQUy1nZnc3Q1JkSU9LeTJNMmhxeXdZVzVKeC1CS3FBQzRZdGwt?oc=5",
-      "description": "ServiceNowが「セキュリティ企業」になる理由 大型買収の裏にある勝算&nbsp;&nbsp;ITmedia",
-      "source": "ITmedia",
-      "publishedAt": "2026-09-07T07:00:00.000Z"
     }
   ]
 }

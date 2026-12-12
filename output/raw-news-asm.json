@@ -16,20 +16,6 @@
       "publishedAt": "2026-12-10T23:00:00.000Z"
     },
     {
-      "title": "TOPPAN、システムのライフサイクル全体カバーするAI活用セキュリティ対策支援ソリューション開始 - LOGI-BIZ online",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ld3JSNVZIUmVJSG53U05UbW9hQk8ybXVoWC1fUlNxbTkzaE1ZakxxSm5DXzhpeURBOThKWWcxRFVRWnU5d3VxMy1uYw?oc=5",
-      "description": "TOPPAN、システムのライフサイクル全体カバーするAI活用セキュリティ対策支援ソリューション開始&nbsp;&nbsp;LOGI-BIZ online",
-      "source": "LOGI-BIZ online",
-      "publishedAt": "2026-12-10T21:00:25.000Z"
-    },
-    {
-      "title": "モンスターラボ、AIを活用した脆弱性診断サービス「AIセキュリティ診断」の提供を開始 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoRmh4dTZjWUVzWG53X1U4NWFYSDlUUmNJSXVtb0lUdkx2NXFVOExFRk5RXzhla1BucGJMVVd6UUtCUjVNeER4RnlNVnNLdVdpZmJFN3I1TGpOWURQampXVEtEaEpnM3ZL?oc=5",
-      "description": "モンスターラボ、AIを活用した脆弱性診断サービス「AIセキュリティ診断」の提供を開始&nbsp;&nbsp;ニコニコニュース",
-      "source": "ニコニコニュース",
-      "publishedAt": "2026-12-10T08:30:10.000Z"
-    },
-    {
       "title": "TOPPAN、AI活用で開発からインシデント対応まで支援するセキュリティサービスを提供開始 - マイナビニュース",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QX1BnNEp6ZEhjXzJzaWFqWWVnczluR2o5OVYwTnhfdDUxb0JFYnVwUkJvM0lveEVzTUY2bjJncjZnNGdLT0M3QTBERUdkd3QxWE5INWdpaXZHM2lWd3pfWFdqelhBenV2?oc=5",
       "description": "TOPPAN、AI活用で開発からインシデント対応まで支援するセキュリティサービスを提供開始&nbsp;&nbsp;マイナビニュース",
@@ -44,6 +30,13 @@
       "publishedAt": "2026-12-10T02:22:46.000Z"
     },
     {
+      "title": "モンラボは急伸、ＡＩ活用の企業向け脆弱性診断「ＡＩセキリティ診断」の提供開始 - みんかぶ",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1PNWRoV0ZkU1Vnd2ZjYXVFdVBaYUxMdjVNWGUzQmRXX2RyRHFhQmNaWUltZHhpWUJZY0tzVEtzMHNvc2VJRk16dg?oc=5",
+      "description": "モンラボは急伸、ＡＩ活用の企業向け脆弱性診断「ＡＩセキリティ診断」の提供開始&nbsp;&nbsp;みんかぶ",
+      "source": "みんかぶ",
+      "publishedAt": "2026-12-10T02:15:19.000Z"
+    },
+    {
       "title": "Atlassian Jira Data Centerの脆弱性2件で悪用試行を確認、認証不要で機密情報が流出する恐れ CVE-2026-21606・CVE-2026-21607|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLVNpbXQ4UGd2alVRaDc0dVluei1vZ2ZUQzl4RGNTUFpQNWN4WWZIN2tiLXhTcjBQVktlNWlhR0VTNWhFWFdmTVRYMzBHRUh2VHlMQUFQbE5FVUZfNmpSMmpnTDBaQjhLVWdhMnljb3R2OFp0Z3gtbm5kZ193TXBfVXc4Q2FLS19lM0Q3YmpRN0ZDRHlxbjltVXRZQUJGMHgyY0JEaXE2dFI1N245STdGcQ?oc=5",
       "description": "Atlassian Jira Data Centerの脆弱性2件で悪用試行を確認、認証不要で機密情報が流出する恐れ CVE-2026-21606・CVE-2026-21607|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
@@ -51,17 +44,45 @@
       "publishedAt": "2026-12-10T01:00:24.000Z"
     },
     {
+      "title": "スリーシェイクの加賀山晃佑氏がKubestronautに認定 - Dellows News",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1wU2wzc0dpaThrbVluNTIzWHB2aUJtNG5pZGhyNGNGS2NjSERFcG5XV1RmX0o3VEwyOUFEUUlDQzFvcjhlZXZr?oc=5",
+      "description": "スリーシェイクの加賀山晃佑氏がKubestronautに認定&nbsp;&nbsp;Dellows News",
+      "source": "Dellows News",
+      "publishedAt": "2026-12-10T01:00:02.000Z"
+    },
+    {
+      "title": "スリーシェイク所属のエンジニアが「Kubestronaut」に認定 - ZDNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nQlBhUDR3dGRFa1FWYXZWb2dGRUQ0bm0xNnV1YWQyM2FIYTBXUjdfaGZZMU1lUkRhNHhDam1QbjNtRjBTMWxrTUlYZVA5VnllYjVR?oc=5",
+      "description": "スリーシェイク所属のエンジニアが「Kubestronaut」に認定&nbsp;&nbsp;ZDNET Japan",
+      "source": "ZDNET Japan",
+      "publishedAt": "2026-12-10T01:00:00.000Z"
+    },
+    {
+      "title": "Linuxカーネルに約9年間潜在したTCPポート乗っ取り脆弱性「CVE-2026-143532」（CVSS 7.8）のPoCが公開、一般ユーザー権限で他のサービスの通信を奪取する恐れ|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY2drR3dWTzNieUo4akxVaHhfb0NEN09zZzBuSjBMVW1XdzJOVGRkclNkLTRTZGlqQXA3bEQ0UTdaU0lsVGlFeDVMSHp5QzBZWHZKWHJYbGVlMG52eHhIWnNpeTRvbWRlb2duUFpEUVRSOVJJU2F5RjhaaG8yNTJGQXlqWUxkY0RxQVEyTmxxU1g3MmZPT0F6WFRkRXZQUQ?oc=5",
+      "description": "Linuxカーネルに約9年間潜在したTCPポート乗っ取り脆弱性「CVE-2026-143532」（CVSS 7.8）のPoCが公開、一般ユーザー権限で他のサービスの通信を奪取する恐れ|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "source": "合同会社ロケットボーイズ",
+      "publishedAt": "2026-12-09T22:00:50.000Z"
+    },
+    {
       "title": "攻撃対象領域管理（ASM）市場、2035年に100億米ドル規模へ拡大予測｜サイバー攻撃の高度化とデジタル資産の可視化需要が成長を後押し - Newscast.jp",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GUVdFajl4Rlo1UEJfWXkwRUs0N01weS05dUVlaHRKNnJoMHpUaW9CSTJXb0FuSE1UNnpoQWl5QVhSQ2s0bFBvekR4THR4MVU?oc=5",
-      "description": "攻撃対象領域管理（ASM）市場、2035年に100億米ドル規模へ拡大予測｜サイバー攻撃の高度化とデジタル資産の可視化需要が成長を後押し&nbsp;&nbsp;Newscast.jp",
+      "description": "攻撃対象領域管理（ASM）市場、2035年に100億米ドル規模へ拡大予測｜サイバー攻撃���高度化とデジタル資産の可視化需要が成長を後押し&nbsp;&nbsp;Newscast.jp",
       "source": "Newscast.jp",
       "publishedAt": "2026-11-24T02:30:00.000Z"
     },
     {
-      "title": "CSE、日本企業に最適化された進化系EASMプラットフォーム「RiskSensor（リスクセンサー）」を2026年11月17日より販売開始 - Infoseek",
+      "title": "CSE、日本企���に最適化された進化系EASMプラットフォーム「RiskSensor（リスクセンサー）」を2026年11月17日より販売開始 - Infoseek",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kRUpCMk5zTnZUMzdhUTZwRk1MU2lJdVBEbnVUUVJCa2NFUEttMG1aRDR2MmZJeUF0MTU1dEJDQzhVeUhmZGxvd3lmNFBwZWFYZ0JMUXVDcDM1dGxoWVFqY0ZuNDZia0EwNGZWU2luQnJHQQ?oc=5",
       "description": "CSE、日本企業に最適化された進化系EASMプラットフォーム「RiskSensor（リスクセンサー）」を2026年11月17日より販売開始&nbsp;&nbsp;Infoseek",
       "source": "Infoseek",
+      "publishedAt": "2026-11-19T08:00:00.000Z"
+    },
+    {
+      "title": "PHPに再度「致命的」な脆弱性、日本時間19日夜に修正版 先月分は悪用確認も - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1MTdURHIwWlF6WnM5MjBOQVlKa0h0UDJkYkR6NWNtSXFrams4UDF5b0dYbWplLWY0WENjNHFlZjZBTW5jNHgzLWJFdTZtNVRCNUtZ?oc=5",
+      "description": "PHPに再度「致命的」な脆弱性、日本時間19日夜に修正版 先月分は悪用確認も&nbsp;&nbsp;ビジネス+IT",
+      "source": "ビジネス+IT",
       "publishedAt": "2026-11-19T08:00:00.000Z"
     },
     {
@@ -84,27 +105,6 @@
       "description": "KELA、日立ソリューションズとサイバーセキュリティ協業契約を締結｜Infoseekニュース&nbsp;&nbsp;Infoseek",
       "source": "Infoseek",
       "publishedAt": "2026-11-04T08:00:00.000Z"
-    },
-    {
-      "title": "政府・関係機関による不正アクセスへの注意喚起を受け、Securify「外部公開システム 点検プラン」の無償提供を開始 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYV1dkLWowbDhOdnA0ZFJZQmozVTdqS1JzeG1HYnIwR1ZMc2JnY2Z6b1l1YkR5UE0wbWxzTGV5aXhVU29lTS1meDAwTUZUcWVNMkNieXF3NFZZVjNmeFI1Z2hUVExtaHAxYmc?oc=5",
-      "description": "政府・関係機関による不正アクセスへの注意喚起を受け、Securify「外部公開システム 点検プラン」の無償提供を開始&nbsp;&nbsp;PR TIMES",
-      "source": "PR TIMES",
-      "publishedAt": "2026-10-23T07:00:00.000Z"
-    },
-    {
-      "title": "Securify、「ITreview Grid Award 2026 Fall」の脆弱性診断ツール/サービス総合部門で最高位の「Leader」を11期連続受賞 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nM3NlZFNFakl3S05sUW0tTEZUcFNqbmhHQmQ4MHllbGIwLVpIMTdYdUUtX2RZRWRJUUZHU3dVcUp6a1VuRnp2TjlYY0hwTGxRWEJBSFVsc1lCazNMbkZnZUw5YVZqTEUwZ3c?oc=5",
-      "description": "Securify、「ITreview Grid Award 2026 Fall」の脆弱性診断ツール/サービス総合部門で最高位の「Leader」を11期連続受賞&nbsp;&nbsp;PR TIMES",
-      "source": "PR TIMES",
-      "publishedAt": "2026-10-14T07:00:00.000Z"
-    },
-    {
-      "title": "Tenable Network Security Japan、「Claude Mythos 5」をエクスポージャー管理に活用 - 週刊BCN＋",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CellRYmJxVGhxRjE4djRqRnFYMFIxNF8zclNfR0lWVmJQN29xaVhVc0tWSURrNTR0MU1rRHNUbXBVX2JmWV9oNGJodmJ3NEJNNEZCWTJtaVVEWFNmMkZsMUxoNzA1VVFkd1hweVEwaUhMbFpC?oc=5",
-      "description": "Tenable Network Security Japan、「Claude Mythos 5」をエクスポージャー管理に活用&nbsp;&nbsp;週刊BCN＋",
-      "source": "週刊BCN＋",
-      "publishedAt": "2026-09-30T07:00:00.000Z"
     }
   ]
 }
