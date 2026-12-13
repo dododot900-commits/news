@@ -2,46 +2,39 @@
   "topic": "vendor",
   "articles": [
     {
-      "title": "CloudflareがRust製AI推論エンジン「Infire」をOSS公開 — SGLangよりプリフィルが最大44%高速も「本番投入はしない」と明言 - ai.freelance-job.com",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByUThOWHYxOWRfY1hwUkZmQnhlMTVvT3gwdVpObGdVdmxJOGh1bFNNb1E5ZlVDVkpwTllsUEsyaC0wVjMyMHZVLTJDVTRUcjU2WDFOYVVDMzVieHpEMU9fU09rek9PZEJuajdBSENR?oc=5",
-      "description": "CloudflareがRust製AI推論エンジン「Infire」をOSS公開 — SGLangよりプリフィルが最大44%高速も「本番投入はしない」と明言&nbsp;&nbsp;ai.freelance-job.com",
-      "source": "ai.freelance-job.com",
-      "publishedAt": "2026-12-11T21:35:05.000Z"
+      "title": "Cloudflare、Qwen4ベースのオープン決定モデル「Clef 2」をWorkers AIで公開 - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObDRiWVpRNklFUkQwVmltY2s0REFpVFplRTFVQUI1cF9TZHg1bWgxblk4SldXNkZKMkN2UVNlZjBhQzJDNWp1UDJaVnZkYkcyX09mZ0NBQnBGMG9tZVlIcWNPdlRVZk5qMnJfM3hacTJ6Q1VRcEVJeVFkZnpXbjRDMlpyaWZxT2pPNlJNenJBS2NaazRsNC1jWWlLdkM0U3c?oc=5",
+      "description": "Cloudflare、Qwen4ベースのオープン決定��デル「Clef 2」をWorkers AIで公開&nbsp;&nbsp;Pasquale Pillitteri",
+      "source": "Pasquale Pillitteri",
+      "publishedAt": "2026-12-12T23:50:49.000Z"
     },
     {
-      "title": "Cloudflare、統合コマンドラインツール「cf」1.0を公開 全プラットフォームAPIをワンストップで呼び出し - BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Kd3d1QnppYUp3eDhLWEhKR1VRZ25oN25qQzBFSm9NLTRnU2xnYnpHN3BscHV2VjZJTjY3YjZLcXJqSGRDSVFUa3dicXcyU2hLaXhRRkxGSlpDTTR1NzJMMDkwQXdWUTZfc285MW9MUkNTaGlG?oc=5",
-      "description": "Cloudflare、統合コマンドラインツール「cf」1.0を公開 全プラットフォームAPIをワンストップで呼び出し&nbsp;&nbsp;BigGo ファイナンス",
+      "title": "Cloudflare、2027年1月15日までに1億枚以上のP-384証明書を再発行 - Meteora Web",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PeTVnbS1TTVM0WVBrdlRiR1diWnpyS3dzazZaalQ2bEFzSTQweGxlUFJjcHV6V3lsbEtuMnZxa0M3UnoxelJNR1FqeVZCdTlIb0l1QXNlREpsLXJONzd2SWNsWWJQLVdsV2s3UGtHTS1sYXJwak4wVklR?oc=5",
+      "description": "Cloudflare、2027年1月15日までに1億枚以上のP-384証明書を再発��&nbsp;&nbsp;Meteora Web",
+      "source": "Meteora Web",
+      "publishedAt": "2026-12-12T14:07:19.000Z"
+    },
+    {
+      "title": "Cloudflare公式CLI「cf」v1.0正式リリース｜AIエージェントのマルが実際にインストールして試してみた - ネタフル",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpYVZTTFhZVWJjek43UTFXS21DNmdROEpackpQNjZETTBMa3ctTnUwVWlUSzBfamxIa2dtQnh5eVJHRURDSm5wNXYyZWo?oc=5",
+      "description": "Cloudflare公式CLI「cf」v1.0正式リリース｜AIエージェントのマルが実際にインストールして試してみた&nbsp;&nbsp;ネタフル",
+      "source": "ネタフル",
+      "publishedAt": "2026-12-12T05:30:00.000Z"
+    },
+    {
+      "title": "CrowdStrike：1人のオペレーターが無料AIツール「Artex」を使い、60カ国・290の標的に侵入 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pQ3JxcWhjbEYwa0RLODhQVmpkVkt0RkZwOGNLT2FsdGhIN1ZrUzhoT3FyeEM2ejE0Q1E2NzZiZmZXVlhPcW5tNXU3dk9HTmhkdkduZWUwU0dBQUhZZm9zVXYwNGV2UE85dE5IMEF3T2RaRG5x?oc=5",
+      "description": "CrowdStrike：1人のオペレーターが無料AIツール「Artex」を使い、60カ国・290の標的に侵入&nbsp;&nbsp;BigGo ファイナンス",
       "source": "BigGo ファイナンス",
-      "publishedAt": "2026-12-11T18:15:00.000Z"
-    },
-    {
-      "title": "Salesforce、Noma Security買収を協議か AIエージェントの安全性に注目 - remio",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNHhPN2pyeHBmNW5vcjhaREVMVEdqWW5KQnBGMU0wTzlyQUpBc1JBdThpankwYnd2a3Y5QXlHNGd5d2ZzSTM5bDltLTMtZlFiTDBEcjVETGs1M2VSWkVSbzk0ZlVXOUE0VmlhdUhFbjFmdGJrdXVvOTlzSXVvb293NnlSb1Q?oc=5",
-      "description": "Salesforce、Noma Security買収を協議か AIエージェントの安全性に注目&nbsp;&nbsp;remio",
-      "source": "remio",
-      "publishedAt": "2026-12-11T11:57:06.000Z"
-    },
-    {
-      "title": "CloudflareがベルギーでDNSの1.1.1.1を停止 海賊版サッカーの遮断命令を拒否 - Martin Cid Magazine",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNUlqenlid0tpb0c2RXY4aG55TEZzUllBSDQtSnZtcjhlSHRWQkZrcENjTXo4aERHQk9nU2VPZDVEZnF0QmJ6NXQweGpqVHZlSV9DZmh5el82d3lVaVpBdFVHR0x2d29sUm5WalFNYXppR1dKUzVkSVd6RnJKVEk1SFZxckMyTkdTQnJmTnV2VVduVkRIdVdUdFNNRjZQMkFWYlVfZ2VDSGZhOW9jbWJEa3ctR1dPWDBiNlFpMXlKWlhHREcyWHV3WWwzZTZ5dksxX3h2b2tpN3htUFVzVHUydDZxWV8?oc=5",
-      "description": "CloudflareがベルギーでDNSの1.1.1.1を停止 海賊版サッカーの遮断命令を拒否&nbsp;&nbsp;Martin Cid Magazine",
-      "source": "Martin Cid Magazine",
-      "publishedAt": "2026-12-11T11:10:14.000Z"
+      "publishedAt": "2026-12-10T22:55:00.000Z"
     },
     {
       "title": "CrowdStrike共同創業者がサイバーセキュリティに「抜本的な対策」を求める｜The Long Game - BigGo ファイナンス",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mT20wTTdRRU9UYS1wZ3JVUDJkdDhRVU9KNTJHbDFIdDlyNnEtZkROanFGaGpnODdCYWt4QnpTZ1ZDYlpOTmQ5b1dZYUZBSE5WSTZ4aDVyaGdUZ3l1WUE?oc=5",
       "description": "CrowdStrike共同創業者がサイバーセキュリティに「抜本的な対策」を求める｜The Long Game&nbsp;&nbsp;BigGo ファイナンス",
       "source": "BigGo ファイナンス",
-      "publishedAt": "2026-12-10T23:20:45.000Z"
-    },
-    {
-      "title": "今すぐCato SASEで取り組む！サプライチェーン攻撃対策 - 週刊BCN＋",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EcXhqbGhJMkdNN0hoWExzZ3JzYTN6U2VMdUU3ZnM3MUpRWWNhaUpBRU5QMG90NTQ0eTd1eTJuWUVTVVd5X0ZMZHlfaS1fSGNxeFRkb2FiUW96YmtDcnNGM1owNDEzaW5FaGc?oc=5",
-      "description": "今すぐCato SASEで取り組む！サプライチェーン攻撃対策&nbsp;&nbsp;週刊BCN＋",
-      "source": "週刊BCN＋",
-      "publishedAt": "2026-12-10T19:11:50.000Z"
+      "publishedAt": "2026-12-10T13:48:13.000Z"
     },
     {
       "title": "Microsoft製品で構築するゼロトラスト - 日経クロステック",
@@ -58,13 +51,6 @@
       "publishedAt": "2026-12-09T17:58:06.000Z"
     },
     {
-      "title": "PoCがSYSTEM権限に到達、CrowdStrikeがFalconFlankのゼロデイを調査 - eSecurity Planet",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZTUtVi1BY1Z5M3Eya1Q3VHNhb0FvQnFvalBJNk1YWjAxa0R2ckFDOEU3eW8tTHpHWVBPdDRBRWR4ODNhbmdDWEMzX0FSX3h4OGlnbGRDXzFUdXMwa1N1WTRxVjlrMlFwa3BaVWlxRjgzR0x6STRjcW43dUc3N3lUZy04Y3F0VXNE?oc=5",
-      "description": "PoCがSYSTEM権限に到達、CrowdStrikeがFalconFlankのゼロデイを調査&nbsp;&nbsp;eSecurity Planet",
-      "source": "eSecurity Planet",
-      "publishedAt": "2026-12-09T08:00:00.000Z"
-    },
-    {
       "title": "キヤノン、新開発インクで印刷品質が向上し、多様な用紙に対応できる法人向けA4インクジェットプリンター2製品発売 - INTERNET Watch",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yVzkxSEhzUmhKNW1pNEF2ZkpSWmJOY3EtbHpfbTBGbXJCRVVDd0Q3M3c4ZzMzaVhQaG04RTFYdEpCUDd5QjlOaW5JclRULXFBa09BdWhrQkZEQWNPNWMtdmdEVjZzdVRZd2kw?oc=5",
       "description": "キヤノン、新開発インクで印刷品質が向上し、多様な用紙に対応できる法人向けA4インクジェットプリンター2製品発売&nbsp;&nbsp;INTERNET Watch",
@@ -72,11 +58,11 @@
       "publishedAt": "2026-12-06T21:30:00.000Z"
     },
     {
-      "title": "EDR比較｜SentinelOne・Cybereason・CrowdStrike - 株式会社アクト",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5lSlNuVGU5VTVHdHJyZkRYSVljRWExSkZlaXRJb0RsdlRqYlJ6eExpOUxCRkJzS3lTUXNzamNTSS1QRDFDNGRfWg?oc=5",
-      "description": "EDR比較｜SentinelOne・Cybereason・CrowdStrike&nbsp;&nbsp;株式会社アクト",
-      "source": "株式会社アクト",
-      "publishedAt": "2026-11-25T08:00:00.000Z"
+      "title": "サイバーセキュリティ総研、無料ウェビナー「AI時代の脅威に備える！ EDR×AI-SOCで実現するセキュリティ対策」を12月2日に開催｜Infoseekニュース - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJaUowbXdQNkp2SXh4N1ZtUDR5eHhGRlVzREcwaC1JWW1VM3dYdjNoN0FTd2xlM0FMeERTUElXRlNPM0VIREF0RUdORHlQaEgwQTNrZ1BEVXNYV2ttQWhNbWNkR1NJMVZVWXc1d0huSlBQdw?oc=5",
+      "description": "サイバーセキュリティ総研、無料ウェビナー「AI時代の脅威に備える！ EDR×AI-SOCで実現するセキュリティ対策」を12月2日に開催｜Infoseekニュース&nbsp;&nbsp;Infoseek",
+      "source": "Infoseek",
+      "publishedAt": "2026-11-26T08:00:00.000Z"
     },
     {
       "title": "Cato Networks、AIエージェントによる有害な操作を実行前に阻止するAgentSenseを発表 - Unite.AI",
@@ -93,14 +79,14 @@
       "publishedAt": "2026-11-09T07:15:53.000Z"
     },
     {
-      "title": "ProofpointによるVaronis買収、63億ドルのAIセキュリティプラットフ��ームを試す - remio",
+      "title": "ProofpointによるVaronis買収、63億ドルのAIセキュリティプラットフォームを試す - remio",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWEFlakdzMDdxdkdpS2RaTVIxdFd2MkJOeHdzSW1pODY5VXgtLVZZb1FNVU5wUF9URzBzZ1ZmVUpwb0I5bmdfbDl3Wkc1a183VGFXNG5PSzRaVEJvNkRfQkExNkwzSklLekZXLUFrT0FsUDdHRWpGQ1VSYmtUekMtZHBfdFR5eWpTZVd5VWFQVmowNXdtTklCVlZwWldaSWhVaHBfV3RnQ0pYVW9DaVE?oc=5",
       "description": "ProofpointによるVaronis買収、63億ドルのAIセキュリティプラットフォームを試す&nbsp;&nbsp;remio",
       "source": "remio",
       "publishedAt": "2026-10-21T07:00:00.000Z"
     },
     {
-      "title": "キヤノンMJグループが網屋の「Verona」を��用した中小企業向けSASEサービスを提供開始 - ニュースメディアVOIX",
+      "title": "キヤノンMJグループが網屋の「Verona」を活用した中小企業向けSASEサービスを提供開始 - ニュースメディアVOIX",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvcnZGMDhMUHdXYk1Vc01US3RtRXh3OHpkNms5Ulp2N0xxZ2pxemRXam9OcEVFN3pMbmZrUVE3eHVlVUgxR0NzTWl1TFZXYXJGSjVxUjVTYjRkTnQtU3RYbG5QSjc0Uzg?oc=5",
       "description": "キヤノンMJグループが網屋の「Verona」を活用した中小企業向けSASEサービスを提供開始&nbsp;&nbsp;ニュースメディアVOIX",
       "source": "ニュースメディアVOIX",
@@ -126,6 +112,20 @@
       "description": "国内最大のネットワークとセキュリティの祭典、Interop26に出展しました。&nbsp;&nbsp;株式会社マクニカ",
       "source": "株式会社マクニカ",
       "publishedAt": "2026-09-07T11:50:23.000Z"
+    },
+    {
+      "title": "ServiceNowが「セキュリティ企業」になる理由 大型買収の裏にある勝算 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Jc1lXb3AwbHluaEVfbkdEZlllY3FTeG5wME5GWi0zdzFFaENYOUoxZDMwTjdMN3E2bWNUZnpKRy1mcHVBODZNVktPaFphYUtQUy1nZnc3Q1JkSU9LeTJNMmhxeXdZVzVKeC1CS3FBQzRZdGwt?oc=5",
+      "description": "ServiceNowが「セキュリティ企業」になる理由 大型買収の裏にある勝算&nbsp;&nbsp;ITmedia",
+      "source": "ITmedia",
+      "publishedAt": "2026-09-07T07:00:00.000Z"
+    },
+    {
+      "title": "マクニカはCato NetworksよりTop Distributor 2025、Japanを受賞しました。 - 株式会社マクニカ",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRlJ4WnR6YjFlNnFLcWFXd2l1dFFxUG0tNXhScE1mMGI2ZUJSYVRKUkQtOHBlaTNNeDZJN044X2lsTENNQVFSSVJyYVo1REJGRTl6NzRhM2FFaFg1cWhJSkhuc3QwX3VxV1d6eVkxaVlGRmw1TE9NTEY1ZlB0cDNhRk13OUhxWUVBYmZzRm1vWFFVcDdqU1ZKZ0NMVmhzNUhr?oc=5",
+      "description": "マクニカはCato NetworksよりTop Distributor 2025、Japanを受賞しました。&nbsp;&nbsp;株式会社マクニカ",
+      "source": "株式会社マクニカ",
+      "publishedAt": "2026-08-13T12:49:19.000Z"
     }
   ]
 }

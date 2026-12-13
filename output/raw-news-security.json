@@ -2,53 +2,60 @@
   "topic": "security",
   "articles": [
     {
-      "title": "マイクロソフト、IISなどの深刻な脆弱性に対処 悪用確認で緊急パッチ配布 - 재경일보",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tdmN5MmlsLW93MjlPWGhMZnUzbTNza1BrbjhXdzNzZmtadGpHZTNZQlJ2UGFxQkswblZ6TGppSGFFSVFDN0FHclhJM2dJNFN1Q1l5ZEp2QVRDQ3ZCOVdKaVFhTQ?oc=5",
-      "description": "マイクロソフト、IISなどの深刻な脆弱性に対処 悪用確認で緊急パッチ配布&nbsp;&nbsp;재경일보",
-      "source": "재경일보",
-      "publishedAt": "2026-12-12T10:01:42.000Z"
-    },
-    {
-      "title": "米政府サーバー81台がAIでハッキング被害、13時間足らずで - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN0hSeGtFZ0dGUVgtX0MydnhLeFhSUmJaSU5iTFpYSk1XemNuQ3ExaWxqQ2xadG42Zm1XbVBmTDFQR18xdHFGMmM3NnVkQXhtTHFkRGxIVTNmSXZhYTR1WVI4YkNJSm9ZdHQ5a3FYS2wtM2R1OFltcjZqLWphQVVJempqYlh5R2llelZKdjRB?oc=5",
-      "description": "米政府サーバー81台がAIでハッキング被害、13時間足らずで&nbsp;&nbsp;Pasquale Pillitteri",
-      "source": "Pasquale Pillitteri",
-      "publishedAt": "2026-12-12T07:50:32.000Z"
-    },
-    {
-      "title": "米国大統領は、サイバー攻撃の脅威を受け、セキュリティ上の脆弱性の見直しを求めた。 - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWV8zZXh1M05qeUJjeGFhMkU0RUpXV3ZxMllXS3p6NDNXUFNwZGMzRzdpejFOTFdseVU3YWRUbjJPVUszT1dhNGh6Sm9WMVQ1SXlKMWtCOWVHRk8wcUU1QU9HdEdfbmV6d3NZWVBPZWZRb0xzQXhwS2pkMG4wZFVfS2FSa3FzMEhfNXhkZkRySmRaMkJ2NERFUEdGeUFxdnNB?oc=5",
-      "description": "米国大統領は、サイバー攻撃の脅威を受け、セキュリティ上の脆弱性の見直しを求めた。&nbsp;&nbsp;Vietnam.vn",
+      "title": "ランサムウェア攻撃により、ギリシャの多数の薬局で業務が中断された。 - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQlRzdnB0LXVtVHVKYXl5WlhxUGFfSGxZQ19LWkV6eERERUlXNFlrbVJnZ2U4U215bEVGcER2VTVIX2JYcVJtUlM2QWp6ajZPZGc4dS1YTW1KSWZxYWNvMEE3U2wxOXJHS2tDQWpad0hlRzdXd2hGZmRPWGVLcVIyLU5paVhKOG9leEVuUmNoRHV1WldkZWRfUnhPck1ER0U2N1VVWUlOb2xiVkFJNUpZ?oc=5",
+      "description": "ランサムウェア攻撃により、ギリシャの多数の薬局で業務が中断された。&nbsp;&nbsp;Vietnam.vn",
       "source": "Vietnam.vn",
-      "publishedAt": "2026-12-12T05:05:14.000Z"
+      "publishedAt": "2026-12-13T03:37:06.000Z"
     },
     {
-      "title": "数百万人がパスポート情報の漏洩リスクにさらされており、その中には王族や億万長者も多数含まれている。 - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONGpES2w0elVaWFJWS0VoNUpEeEJCOTBTc2ljUHdIcXlUOVcwdVA4QUJXQktMUnlySWNoUTVlT09xcUpPRWdxaWRQN1VuZHZPdGdDU2tXNXhybno2Y0NLVUFJY1gyajZyS1FSdDJpbVQ0Z0VTMWlVdDI5cDgzSDVZU0tCNzRyMEJQaDZIa2VKRTFTVnVERmJtbFRxa2NINC1WaXBmTnNDcGFJd1B1SHJUNzQ5T2o?oc=5",
-      "description": "数百万人がパスポート情報の漏洩リスクにさらされており、その中には王族や億万長者も多数含まれている。&nbsp;&nbsp;Vietnam.vn",
-      "source": "Vietnam.vn",
-      "publishedAt": "2026-12-12T04:57:16.000Z"
-    },
-    {
-      "title": "徳島県の看護職員向け研修で約1,500件の個人情報漏洩の恐れ manaableへのサイバー攻撃で180事業に影響、徳島県看護協会は利用を一時停止|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFdvdTVOTlBzZ3VQZEFEVkRXbjJuQnkyMFFnMC1aZjIwSTB5cnRQYXpNQUtZbWdtQTJfTlZQWmhEdDVSSHl3ZDRVaXhfVkltT2RxUmMteHUybzBjRVhoYmZJS2lIaks2Sjgyb2hYdFdvaUY4VG1JeUtxOWJBY1VhcjI1YWIzdS1seHpjN0FYUUQzQkpoMFNuZU5MRG9iaWlFd0RWaHRhY3VLR1ZGbFZ0OXRhbzF6QQ?oc=5",
-      "description": "徳島県の看護職員向け研修で約1,500件の個人情報漏洩の恐れ manaableへのサイバー攻撃で180事業に影響、徳島県看護協会は利用を一時停止|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "title": "スパリゾートハワイアンズ、委託先「talkappi」へのサイバー攻撃で10,150件の個人情報漏洩の恐れ 送迎バスの予約情報などが対象|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdUZ0TkhWQUVUWVF4SHVQNVk1M1dfRWltNnAxZTNTdnZRck9hWDNvQnhCRUxVYTVyVzFHMlRzSUw2QTNBQkk3NUV2LWlFY2dpdTdDalV0Y3IxbFp5WXc0eXFqSEZxOHhocVVhdzN3dnVzbjlFWE9iRFgwR1RNSGNjbUw3S0VLVDFQdUZPWGxpWHpvY1hSNElZV29ZLTZFR0YzWjIw?oc=5",
+      "description": "スパリゾートハワイアンズ、委託先「talkappi」へのサイバー攻撃で10,150件の個人情報漏洩の恐れ 送迎バスの予約情報などが対象|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
       "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-11T22:00:36.000Z"
+      "publishedAt": "2026-12-13T02:11:24.000Z"
     },
     {
-      "title": "はてなブログにサイバー攻撃、最大18,835名の通信情報が漏洩の恐れ 128名のアカウント乗っ取りを確認、非公開記事や画像にも被害|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOam1vb293STFhSHlZb3hmM1lDV2lwNm1iQWVZUGNVOWltMjNGcU0zeTNkY19oMGVldGFFTUxCSEx2Q1ptcGU2U2FQQU9xa0tGNFo0T0VDR1NpcVZjLXhGM0xHNGJQVkJSMUxFazBxNnpVVnBod1ZhVWRoUFJLMVVBVjJXNGU1MTJFWGc2T1VXanF5REQyamlfeTRGYUtjcEdYMUFB?oc=5",
-      "description": "はてなブログにサイバー攻撃、最大18,835名の通信情報が漏洩の恐れ 128名のアカウント乗っ取りを確認、非公開記事や画像にも被害|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "title": "熊本放送「RKKのアプリ」で個人情報漏洩の恐れ、外部イベント管理基盤にサイバー攻撃 購入履歴・行動ログも対象、不正アカウント作成を確認|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUnJ3ck5JMWZEeWY4cndLZjkwelVLazZBTXBVRVg3X1NhZUw2UVR3Zk15NzI0U1c3OXhaMTVOQnF5VEtrY3J5REl2OXFUOXdlN3BWVHhra1JiSW4tWGNYbUJ3cWM0MmlHeDZWS1YtWklEbF9nall4UW9fRGc5eENxejltc1FLbm0wMnJmNE9IY181SWljdThody1sQldSWVFJcXRJ?oc=5",
+      "description": "熊本放送「RKKのアプリ」で個人情報漏洩の恐れ、外部イベント管理基盤にサイバー攻撃 購入履歴・行動ログも対象、不正アカウント作成を確認|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
       "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-11T13:38:47.000Z"
+      "publishedAt": "2026-12-13T02:00:19.000Z"
     },
     {
-      "title": "J-CASTニュース運営のジェイ・キャストにランサムウェア攻撃、ランサムウェア グループ Qilinが犯行声明-586件程度の個人情報漏洩|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOelp5ZWNlUl9xOUZXQW9Hc0YyS0VVZTR1em5faXgtTWI2ZWFzeGJDb2tDdkFJZWNfeTl6YXRzakxlT3E3bUdkc3FuOUdLWDZId0djZnlSOTN5RUpJYUNwMk0xRjNFYWp3WFNrNFZRTlZ5NjlxSW5tV0J3NXROQW04ZGlXZXJ2Y1htbnJ2WHRNemFCS3ZzTl9EUF9BbGNJdw?oc=5",
-      "description": "J-CASTニュース運営のジェイ・キャストにランサムウェア攻撃、ランサムウェア グループ Qilinが犯行声明-586件程度の個人情報漏洩|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "title": "シトリックス、NetScalerの重大な脆弱性12件を公表 認証回避や遠隔コード実行の恐れ - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KN1lidXRQUnE0b0Q2Zkp1aW5qMXU4N2ktelRCaDlDYlNLOVB5a0ZYVkpUZTFIVDBZVkVyTEZHekVITHNfLTNVeU5ZX2F6WVB2bzZz?oc=5",
+      "description": "シトリックス、NetScalerの重大な脆弱性12件を公表 認証回避や遠隔コード実行の恐れ&nbsp;&nbsp;ビジネス+IT",
+      "source": "ビジネス+IT",
+      "publishedAt": "2026-12-13T01:45:00.000Z"
+    },
+    {
+      "title": "日本コントラクトブリッジ連盟、委託先CMSへのサイバー攻撃で11,107件の個人情報漏洩 14年以上にわたるフォーム送信情報が対象|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMEJIczgxcEx0R2Q0c3pFVkh4RzJ4RFF3UDRia0xkU1dRRTVpMmh0SDV2MzBORnFndEdjdFZhUU1iVFpGSFowZnUtRkVrajBtLU1UVkN3SUJkOE5sNEJ6UEZLc1R2R09xSnhLcHF2M3ZoLXZSYnRfQzFEUkVGVi1obnBfSDdzeDdkRVktX2JfdU80R1JrSEhrSW5HQUE?oc=5",
+      "description": "日本コントラクトブリッジ連盟、委託先CMSへのサイバー攻撃で11,107件の個人情報漏洩 14年以上にわたるフォーム送信情報が対象|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
       "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-11T11:51:39.000Z"
+      "publishedAt": "2026-12-13T01:00:26.000Z"
+    },
+    {
+      "title": "はてなが「はてなブログ」の脆弱性悪用による不正アクセスで情報漏えいと128名のなりすまし被害を発表 - サイバーセキュリティ.com",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93ckl2SDJJT1VoQ2VNb2JMRlRFbDRWd0FCakswNVB4S01ETXhoRmNKcHVVSDBZV1VtN1FnTVRIVmNQVzV0VTd0QlEtYnVNSEdjYlE?oc=5",
+      "description": "はてなが「はてなブログ」の脆弱性悪用による不正アクセスで情報漏えいと128名のなりすまし被害を発表&nbsp;&nbsp;サイバーセキュリティ.com",
+      "source": "サイバーセキュリティ.com",
+      "publishedAt": "2026-12-13T00:29:44.000Z"
+    },
+    {
+      "title": "MicrosoftがIISの悪用ゼロデイCVE-2026-105519を定例外更新で修正 - サイバーセキュリティ.com",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TeU1VUnM1TnFrWmFkSHVYS3IwTjVXaXNwTDNKZ25yc2VrbHc4MXBRT3JwaGViWGZ6b3AzMWV2eVBiTGVrMkF0aUlhbUl4UTlCalE?oc=5",
+      "description": "MicrosoftがIISの悪用ゼロデイCVE-2026-105519を定例外更新で修正&nbsp;&nbsp;サイバーセキュリティ.com",
+      "source": "サイバーセキュリティ.com",
+      "publishedAt": "2026-12-13T00:18:46.000Z"
+    },
+    {
+      "title": "キーエンス製VisionTerminalなど4製品でXXE脆弱性 JVNが情報更新 - サイバーセキュリティ.com",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yc0M5Snd0V2hHVjl2ajh4RDYxeUFYMklQSVYyR05wNll1ejQ1YkxfVmJVMUlLY2d1bDIyMHBGNmdSdjdVeUdCZzZDMWNVakxXMHc?oc=5",
+      "description": "キーエンス製VisionTerminalなど4製品でXXE脆弱性 JVNが情報更新&nbsp;&nbsp;サイバーセキュリティ.com",
+      "source": "サイバーセキュリティ.com",
+      "publishedAt": "2026-12-13T00:18:43.000Z"
     },
     {
       "title": "ランサムウェア対策の命綱「ログ管理」 証拠を隠滅される前に見るべきポイントを徹底解説 - キーマンズネット",
@@ -58,18 +65,11 @@
       "publishedAt": "2026-12-10T22:00:00.000Z"
     },
     {
-      "title": "東建コーポレーション、10月のランサムウェア攻撃後に中間決算発表を延期 - Tokyo Brief",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZjUxazFFQkgtNm9IUHZwYlpJbHhNZFlRNzdibFRhZG1zUUUtbjZNeGFxOVg0dm10bHpkMWhZbkJOUFk3WVNPRkZiT0p0bnlMR2lnOU0wbXJ6SWI0X3J0QVdMczhZNnBaOGpWb3Bfc1NfN0x6M3U2cW84ZnlzX0lfTUV6MXhyWmVyMy1DbUp3?oc=5",
-      "description": "東建コーポレーション、10月のランサムウェア攻撃後に中間決算発表を延期&nbsp;&nbsp;Tokyo Brief",
-      "source": "Tokyo Brief",
-      "publishedAt": "2026-12-10T11:19:13.000Z"
-    },
-    {
-      "title": "東建コーポが決算発表延期、ランサムウェアで仮想化環境暗号化 バックアップ一部破壊（ビジネス＋IT） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nQ0cyY2p3Wmt2bUhPeThvY1RlcDc1S3lFVTI5cHBFdDF2U1kyY0VTTkhXUkZLT1I5d1Zkby1jZXZKZWFScWlRb1FTd19YOExDX2MzOUVnd2tBN1hNZDRLdnJGUzh0YzJueDJQaDB2d21IUjlQRmliemZ3a1BjcU0?oc=5",
-      "description": "東建コーポが決算発表延期、ランサムウェアで仮想化環境暗号化 バックアップ一部破壊（ビジネス＋IT）&nbsp;&nbsp;Yahoo!ニュース",
+      "title": "日刊スポーツにサイバー攻撃か 他の新聞社の「番組表」にも影響（テレビ朝日系（ANN）） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90eVVqNHRaM2FOeGp2TnQxY25QREd4cU1ZYmNQdDRTN2hyU193TlViUTFpTUNBV29zU2hUTnpFb2wyLW9GMFUyNndXOGtNbExJb2gzX25lNVBsRXAtODdCb1l4UWR2em5JY1hNcGIzZGJrT3h1TWZYMUpVc0JmZkU?oc=5",
+      "description": "日刊スポーツにサイバー攻撃か 他の新聞社の「番組表」にも影響（テレビ朝日系（ANN））&nbsp;&nbsp;Yahoo!ニュース",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-10T08:05:10.000Z"
+      "publishedAt": "2026-12-10T13:59:00.000Z"
     }
   ]
 }

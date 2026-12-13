@@ -2,11 +2,11 @@
   "topic": "cloud",
   "articles": [
     {
-      "title": "Supermicro、DCBBSのプロアクティブサービスをSuperCloudソフトウェアスイートおよびAI駆動型オペレーションと統合し、GPUおよびAIインフラストラクチャの稼働率99.9%を保証 - ACROFAN Japan",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aNUlPczNqZzRLRU4wVWRPTGYxVWEyR2pfMWVEVzc3TlV4VU1SYUs2NnpLVVNvaHdSOGk4SjUxOExaUkdqeUlCY29aTWhqRzE5UUg0UU5wanlyRlk?oc=5",
-      "description": "Supermicro、DCBBSのプロアクティブ���ービスをSuperCloudソフトウェアスイートおよびAI駆動型オペレーションと統合し、GPUおよびAIインフラストラクチャの稼働率99.9%を保証&nbsp;&nbsp;ACROFAN Japan",
-      "source": "ACROFAN Japan",
-      "publishedAt": "2026-12-11T16:38:00.000Z"
+      "title": "AIサーバーラック80台が従来のラック620台分に相当する電力を消費する場合、企業はクラウドインフラストラクチャに何を求めるのでしょうか？ - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcjRPcmlfVVFaOURpaGJobWRxTG5faEFLOER1ZVNKaDBGSE1mNU05cWlIVGVaM0NmZENFVDBzckxzQUUtUURJWnh0THBXZzYzNDhTbWZEMmlHS2VYalBiTTRNUFlHcVcxbmtuekxxQXBvVUFORnJISVQzS1N4M1lHRTBZSXhHV3gxX0VuRXQ2bFp0YnZYQU4xQmFrYjZMYjdDdkgzZFBsQlp3Um9GLTYtbUNqWERHS3F6aVVv?oc=5",
+      "description": "AIサーバーラック80台が従来のラック620台分に相当する電力を消費する場合、企業はクラウドインフラストラクチャに何を求めるのでしょうか？&nbsp;&nbsp;Vietnam.vn",
+      "source": "Vietnam.vn",
+      "publishedAt": "2026-12-11T11:25:52.000Z"
     },
     {
       "title": "BPaaS（Business-Process-as-a-Service）：市場シェア分析、業界動向と統計、成長予測（2026～2031年） - アットプレス",
@@ -25,7 +25,7 @@
     {
       "title": "産業用AIのデータを日本国内で守る“要”に、IFSが日本市場専用クラウドを発表：製造ITニュース - MONOist",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHNWtMY1JVbjJhYnBVTUU5VzF4VVdEN3BRRWhiV2xoMGJ2ZjM1NWJySGI5NzZXYlRrUVdDUlRFdTlVa21LdWtLSENPMXRkZ0tWVDN3YjZLVGJPd1lqcFNvU1E3Q19GMVVxcU1XMkkwWQ?oc=5",
-      "description": "産業用AIのデータを日本国内で守る“要���に、IFSが日本市場専用クラウドを発表：製造ITニュース&nbsp;&nbsp;MONOist",
+      "description": "産業用AIのデータを日本国内で守る“要”に、IFSが日���市場専用クラウドを発表：製造ITニュース&nbsp;&nbsp;MONOist",
       "source": "MONOist",
       "publishedAt": "2026-12-11T01:00:00.000Z"
     },
@@ -35,6 +35,13 @@
       "description": "Smartsheet（スマートシート）、Google CloudのGeminiエージェント向けプラグインとモバイルウィジェットを発表&nbsp;&nbsp;DXable News",
       "source": "DXable News",
       "publishedAt": "2026-12-10T01:51:09.000Z"
+    },
+    {
+      "title": "オブジェクト エンリッチメントのご紹介: 非構造化データをエージェント対応のコンテキストに変換 - Google Cloud",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS0tzaTdmcnRmT2hBNTdXeFVtVmlycUs1bWd0NkJ2ODN1U2hxbS1nWTZsR2E2eEhUVnlMNFZXOGc2QmlaNE1XWVVTVFRIRXpTdjZ0RlBzdldWMy1zNHFLOHZsYTFzTllNemVvZE1TclVjSE5sLUI5TUVnaEhiNmpVNDNaU1hhUEJqY3AzcHhZWFRvRlYxM0s3UmxlcTk4elpPdXg5UXhYUHhIRDdQMC1rd3YwSXA0XzlZalR3aE9CUVpaTlJrTFE?oc=5",
+      "description": "オブジェクト エンリッチメントのご紹介: 非構造化データをエージェント対応のコンテキストに変換&nbsp;&nbsp;Google Cloud",
+      "source": "Google Cloud",
+      "publishedAt": "2026-12-10T01:41:05.000Z"
     },
     {
       "title": "Gemini エージェントを提供開始 | Google Cloud 公式ブログ - Google Cloud",
@@ -63,13 +70,6 @@
       "description": "AWS、エージェント型AIを支えるデータ基盤を拡充 基調講演でAuroraの新機能やDuckDB連携、AWS Contextを解説&nbsp;&nbsp;クラウド Watch",
       "source": "クラウド Watch",
       "publishedAt": "2026-12-03T15:00:00.000Z"
-    },
-    {
-      "title": "アプリごとの「OAuth再実装」は不要に AWSが外部認証を統合する新機能「AWS IAM Credential Broker」が登場 - ITmedia",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NYWhUWkRnS2RXeUtMUnBlVml3SVZ4LXQ1Wm5heVZabXA5enFXdEhlSXYwa3B4bjVXNHFBWV9oN1lWYjJ4ZlpSS1pLTmUtN0IwS09BYlJSSHpScTlFRXFFWndycmktQmZlaUdDUktzSFNNdw?oc=5",
-      "description": "アプリごとの「OAuth再実装」は不要に AWSが外部認証を統合する新機能「AWS IAM Credential Broker」が登場&nbsp;&nbsp;ITmedia",
-      "source": "ITmedia",
-      "publishedAt": "2026-12-01T22:45:00.000Z"
     }
   ]
 }
