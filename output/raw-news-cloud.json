@@ -2,18 +2,39 @@
   "topic": "cloud",
   "articles": [
     {
-      "title": "Google、法人・業務向けAIエージェント「Gemini エージェント」のグローバ���展開と新機能を発表 - 窓の杜",
+      "title": "オラクル、決算受け大幅高 クラウドインフラ事業が急拡大＝米国株個別 - 株探",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9qRnh0bWZqUGl0dVNsMjBJM0dMamNjb1N5a1lxSjFuQUpTUmgyN1dVdVhIOFNyVkpXUi1jTHUxeFN6OXo3Mkp6aFJOcTZ4bEljUGNOMWlrclhDNXJjeU9DYlF3?oc=5",
+      "description": "オラクル、決算受け大幅高 クラウドインフラ事業が急拡大＝米国株個別&nbsp;&nbsp;株探",
+      "source": "株探",
+      "publishedAt": "2026-12-15T14:38:00.000Z"
+    },
+    {
+      "title": "パソナグループ、基幹業務システムのクラウド基盤にOracle Cloud Infrastructureを採用 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lU1pJaTBZV2JfUGUtZ3BJLXk0MUFlWUM4cXh6Qlpsd1A0SzU1SzNJX29VQlhmRkxHbVFGajE1WmNHVDNpQ2xKdUZreEZ3QTBQbWhralIxNzFycUVmaFhMSTgyOWFCb0NF?oc=5",
+      "description": "パソナグループ、基幹業務システムのクラウド基盤にOracle Cloud Infrastructureを採用&nbsp;&nbsp;ニコニコニュース",
+      "source": "ニコニコニュース",
+      "publishedAt": "2026-12-15T12:30:21.000Z"
+    },
+    {
+      "title": "Webサイト・クラウドの脆弱性対策を、関係各所と連携し、現場での対応完了まで支援する「サイバーセキュリティ対策推進サー - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vU1duazY4dWsya0xmVkxOdHJ0UTFrYVVEdDdyd2ZNZEE2NVlFRndPY3h1UXlxbFlCT3BwaklBM0dTUjJVTXVEcTZfTFBQNEdYMUtCZVNGbmNaYTR4VHZwN3VTUlZFNWlD?oc=5",
+      "description": "Webサイト・クラウドの脆弱性対策を、関係各所と連携し、現場での対応完了まで支援する「サイバーセキュリティ対策推進サー&nbsp;&nbsp;ニコニコニュース",
+      "source": "ニコニコニュース",
+      "publishedAt": "2026-12-15T11:18:30.000Z"
+    },
+    {
+      "title": "クラウドキャッチアップまとめ（2026年12月15日）｜がちもとさん - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9ERnliemdTQ0M4cXNlTU96Zld4bUtocVlLQXlBUVNnYndpM2NyV0NvNGZ1MGFndjNqT0ZB?oc=5",
+      "description": "クラウドキャッチアップまとめ（2026年12月15日）｜がちもとさん&nbsp;&nbsp;Howl.Link",
+      "source": "Howl.Link",
+      "publishedAt": "2026-12-15T00:09:27.000Z"
+    },
+    {
+      "title": "Google、法人・業務向けAIエージェント「Gemini エージェント」のグローバル展開と新機能を発表 - 窓の杜",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ocVp6ZVB4RTl1SlMtOHVpVDZ4S3BQWXpUVm9DYVlaZ19BMmhaU1VZZXFQN3pQVi1pNWJRcDFKMW1GbXJoYUVyc2pXVFQyWTY0c29vUThSV2NHZ21mMHRaay1UNTNxTmJT?oc=5",
       "description": "Google、法人・業務向けAIエージェント「Gemini エージェント」のグローバル展開と新機能を発表&nbsp;&nbsp;窓の杜",
       "source": "窓の杜",
       "publishedAt": "2026-12-14T07:29:00.000Z"
-    },
-    {
-      "title": "クラウドキャッチアップまとめ（2026年12月14日）｜がちもとさん - Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBCVE5qOFFRc1huMFdoTDU4aTFNNUVaeDZXRDRSQ29EOVRNaUhyUnhzV1JsTHVCNUVFXzRV?oc=5",
-      "description": "クラウドキャッチアップまとめ（2026年12月14日）｜がちもとさん&nbsp;&nbsp;Howl.Link",
-      "source": "Howl.Link",
-      "publishedAt": "2026-12-14T00:05:02.000Z"
     },
     {
       "title": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表。ユーザーは念のため設定や監視の強化を - Publickey",
@@ -44,32 +65,11 @@
       "publishedAt": "2026-12-09T00:50:00.000Z"
     },
     {
-      "title": "［株式会社アクティブコア発表］アクティブコア、マーケティングクラウドサービスを マーケティングAIエージェント「marutto1to1（マルットワン）」にサービス統合 | 株式会社ブレインパッド - アットプレス",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5COEc2VEtueHg0d1dMTnpvcEpOWTFMVGNoM19hNndrSFlxSVJUY1dQc3dFX3FWR1d6SG9NdEhqVHpxaTF3WmRJcWk0ejFXc0E?oc=5",
-      "description": "［株式会社アクティブコア発表］アクティブコア、マーケティングクラウドサービスを マーケティングAIエージェント「marutto1to1（マルットワン）」にサービス統合 | 株式会社ブレインパッド&nbsp;&nbsp;アットプレス",
-      "source": "アットプレス",
-      "publishedAt": "2026-12-08T01:00:00.000Z"
-    },
-    {
-      "title": "Hikvisionは2026年11月、クラウドサービス「Hik-Connect 7.0」のクラウドAI新機能を発表しました - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QVTFyMGJTNGpUSE0yQWZoZUJZOVBEWDJHYjRUb1FQdlg5MGg1YTBoRTlUS3g2Y29xc3J1bzV3bmxhbTNfZUZfb1cxTU5aN25vZ3VFOVFjQUEyN0pYcFBPdVZScWhmdmJIQ3c?oc=5",
-      "description": "Hikvisionは2026年11月、クラウドサービス「Hik-Connect 7.0」のクラウドAI新機能を発表しました&nbsp;&nbsp;PR TIMES",
+      "title": "Netskope、AWSとの長年の協業を拡大し、AWS Cloud WAN全体にセキュリティサービスエッジ（SSE）を提供 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMb242WXJ0WmJNdndwV1BPSUZTelhacWplcVE5WnpLM0l0UG5MSHpZeXdnMExqTkRmWUZNMktHLVJTeGRpNUZOalVCaGZqZ2k3cW1ybHJKczVoOTV4RlpyU1JzVEt0N3N3QUE?oc=5",
+      "description": "Netskope、AWSとの長年の協業を拡大し、AWS Cloud WAN全体にセキュリティサービスエッジ（SSE）を提供&nbsp;&nbsp;PR TIMES",
       "source": "PR TIMES",
-      "publishedAt": "2026-12-07T02:00:02.000Z"
-    },
-    {
-      "title": "アプリごとの「OAuth再実装」は不要に AWSが外部認証を統合する新機能「AWS IAM Credential Broker」が登場 - ITmedia",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NYWhUWkRnS2RXeUtMUnBlVml3SVZ4LXQ1Wm5heVZabXA5enFXdEhlSXYwa3B4bjVXNHFBWV9oN1lWYjJ4ZlpSS1pLTmUtN0IwS09BYlJSSHpScTlFRXFFWndycmktQmZlaUdDUktzSFNNdw?oc=5",
-      "description": "アプリごとの「OAuth再実装」は不要に AWSが外部認証を統合する新機能「AWS IAM Credential Broker」が登場&nbsp;&nbsp;ITmedia",
-      "source": "ITmedia",
-      "publishedAt": "2026-12-01T22:45:00.000Z"
-    },
-    {
-      "title": "Google Cloud Partner Tech Influencer Challenge 2026 受賞企業 & 優秀コンテンツが決定！ - Google Cloud",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMGlORHE1NXZrU1VyTlpmdWpSeE4zLXowWW96Y0RlaGJEaFI3eFRQT0xMTFJMel9FcDBEUEpGSFhlVWVULUt1UVFYamVCU3dmUy1saVlWa3ZDckV5WGdJUUFLODF3Q2F0cDdfX2hSWWR5enl5X3JRZkN4SU9xLXE1b1Y5RkJVLWdUZmg3OVZKa3Ezemd4bTI0SExXN3ExUThoeVNNdWhVbG9ncHZ2?oc=5",
-      "description": "Google Cloud Partner Tech Influencer Challenge 2026 受賞企業 & 優秀コンテンツが決定！&nbsp;&nbsp;Google Cloud",
-      "source": "Google Cloud",
-      "publishedAt": "2026-11-24T08:00:00.000Z"
+      "publishedAt": "2026-12-04T08:00:00.000Z"
     }
   ]
 }
