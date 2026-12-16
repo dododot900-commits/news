@@ -2,25 +2,32 @@
   "topic": "vendor",
   "articles": [
     {
-      "title": "Cloudflareの教科書 - Claude Codeに、最強の裏方をつける | イケハヤ | Brain - Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBjQlNEel9xZ21vamxFcDlSSTU1aW40OXRyZkFGcmdKWF9temFSODVPa3AxVFkyUUxyX1Bz?oc=5",
-      "description": "Cloudflareの教科書 - Claude Codeに、最強の裏方をつける | イケハヤ | Brain&nbsp;&nbsp;Howl.Link",
-      "source": "Howl.Link",
-      "publishedAt": "2026-12-15T13:04:55.000Z"
-    },
-    {
-      "title": "CloudflareはMagic Transitの顧客がエッジで独自のUDPフィルターを実行できるようにする - news.lavx.hu",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR21hYlNKYWduLTZWbl9qM19XV2J4X1RZeFR4T1g1VVM5UnZtTXZPT1ZwRlB3XzBDbkgzbEJlTWtKd2VZNVFVZkxuWFIxeXpHbEVibFlsQUdCS0dSZFo4VTNQenBuaUxiX3BlblRrU0RFSFB6d1YtbUZzWUpxQVZRWGRJR1BaNXBKMFhyZ2J6MTJBQWZUcVNHdk5PRUF0bENRNVhCR0lDbkE3U2sxLUZlRlhIbTFsa2psOFdENUlsY1Q0UnptVlRZ?oc=5",
-      "description": "CloudflareはMagic Transitの顧客がエッジで独自のUDPフィルターを実行できるようにする&nbsp;&nbsp;news.lavx.hu",
+      "title": "Cloudflare、エージェント向けGitを4,000万リポジトリに拡大 - news.lavx.hu",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd1VDRjRDRFNvREtJYW1mOGJrMDNUQkZUc3RPV0djMHhabFBlN2VkWEFtM0JoT3Y2b2h2LUF5Y3NYVmsxY0dtN2c3aFd6WV9HVUpXY1lFcUNrSlVaY2lGTG92S2wxaUhkNExDY2R3M0FmZ19kNGFONklkS2xLWWNITVhNdFM3Y3Q1cExjelFxUklkTWFjV2k0?oc=5",
+      "description": "Cloudflare、エージェント向けGitを4,000万リポジトリに拡大&nbsp;&nbsp;news.lavx.hu",
       "source": "news.lavx.hu",
-      "publishedAt": "2026-12-15T06:32:24.000Z"
+      "publishedAt": "2026-12-16T07:46:35.000Z"
     },
     {
-      "title": "Cloudflare Clef 2 レビュー：12回中9回の勝利と1つの罠 - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JTEprcTdjN0R3OW5xZzhubWptZlU5LXBlNnJNclEzZ2lGa2xzRExXUFpfNXNlb3NLY3FUNzVfNXVGWjNJS3A0bk40MDd3Sjc5N09YMTZyTjREMnZDdTZoS3BSTTZlcFU?oc=5",
-      "description": "Cloudflare Clef 2 レビュー：12回中9回の勝利と1つの罠&nbsp;&nbsp;OrcaRouter",
-      "source": "OrcaRouter",
-      "publishedAt": "2026-12-15T06:29:07.000Z"
+      "title": "CloudflareがKitesurfを発表、エージェント向けブラウザエンジン - infoq.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKRDJheVdNRlhWUWVCTlFFZGRaMGlGekNhQ1F2eTUwc1lxY2tFbWE5YkdiYkpHMHBTTHBVdkwyV0ZFaWplU3BobFlPZU1ETVBRLTZhMEFybms3QXVFY0VKZ21Vc21tLTBtVHZ1MkFweXFWX1RX?oc=5",
+      "description": "CloudflareがKitesurfを発表、エージェント向けブラウザエンジン&nbsp;&nbsp;infoq.com",
+      "source": "infoq.com",
+      "publishedAt": "2026-12-16T02:21:51.000Z"
+    },
+    {
+      "title": "EDR導入の前に「アンチウイルス製品の入れ替え」から始めるという選択肢：ゼロトラストへの道も一歩から - TechTargetジャパン",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ONnc1Mm5pSWlIRkJsNFR2Tk1FZWt0U015N0tHVTVEbEdMelQ3RFlnam1HamxhYTFURUlpYnRKN1A0V0tPa183d2JmclgtbVVnZlFoWkJLUDVxZ1cwVHdnVTVwN0Y0NWpqX2VrcVdNUmM?oc=5",
+      "description": "EDR導入の前に「アンチウイルス製品の入れ替え」から始めるという選択肢：ゼロトラストへの道も一歩から&nbsp;&nbsp;TechTargetジャパン",
+      "source": "TechTargetジャパン",
+      "publishedAt": "2026-12-16T01:00:00.000Z"
+    },
+    {
+      "title": "CloudflareがAI企業と86億ドル超の契約 — GPUではなくCPUに賭ける理由と「エージェントが人間の1000倍になる」という読み - ai.freelance-job.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UZ0FGdEdtaDI1Vld3elRuSzRLTEd6Tkk5cTAzTkNBcW1iYXNkWnhtbHA0M0QtMlJLbTJKM01GeWJLU0xTbTlMbXFCZW9jMzJjeVc2clM2TVNBQjd4emNjNjFNMjhDV2Z0dHBnNXp3?oc=5",
+      "description": "CloudflareがAI企業と86億ドル超の契約 — GPUではなくCPUに賭ける理由と「エージェントが人間の1000倍になる」という読み&nbsp;&nbsp;ai.freelance-job.com",
+      "source": "ai.freelance-job.com",
+      "publishedAt": "2026-12-15T23:37:58.000Z"
     },
     {
       "title": "CrowdStrike、イスラエルのNovi Securityを買収へ - 디지털투데이",
@@ -30,18 +37,18 @@
       "publishedAt": "2026-12-14T12:14:11.000Z"
     },
     {
+      "title": "Microsoft製品で構築するゼロトラスト - 日経クロステック",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNODdZWS1PVEQ0UmlOb2JpdUw1VmN3eS1Da2lucFRvMllIc1FyME9FS1JZbjNRMXNWZTJjd2dGTWZ4U0Rzek1uWFRzQjRJSG82X3BSUEUtSFdhN3U1d0N5QW1MUmdUWXBNWlJPTWdjSkE4Mzd2YzRKSFMwRWRkTjBSaXpwRFk2YjMtTG5STXoxNmlfcUZzZ0NiaTEwUGhEa1VTSFpwVnhNbU5KcWdjOHY2TUI2akV6MnlaY2VjYm50SG5WdE16dGFDeUs3X3dVN2Y4SHc4ZnJ6dXloVmZVdE4zcU1MWjhYYm5aNDd2ODFiazU?oc=5",
+      "description": "Microsoft製品で構築するゼロトラスト&nbsp;&nbsp;日経クロステック",
+      "source": "日経クロステック",
+      "publishedAt": "2026-12-14T05:48:51.000Z"
+    },
+    {
       "title": "CrowdStrike共同創業者がサイバーセキュリティに「抜本的な対策」を求める｜The Long Game - BigGo ファイナンス",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mT20wTTdRRU9UYS1wZ3JVUDJkdDhRVU9KNTJHbDFIdDlyNnEtZkROanFGaGpnODdCYWt4QnpTZ1ZDYlpOTmQ5b1dZYUZBSE5WSTZ4aDVyaGdUZ3l1WUE?oc=5",
       "description": "CrowdStrike共同創業者がサイバーセキュリティに「抜本的な対策」を求める｜The Long Game&nbsp;&nbsp;BigGo ファイナンス",
       "source": "BigGo ファイナンス",
       "publishedAt": "2026-12-10T13:48:13.000Z"
-    },
-    {
-      "title": "Microsoft製品で構築するゼロトラスト - 日経クロステック",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNODdZWS1PVEQ0UmlOb2JpdUw1VmN3eS1Da2lucFRvMllIc1FyME9FS1JZbjNRMXNWZTJjd2dGTWZ4U0Rzek1uWFRzQjRJSG82X3BSUEUtSFdhN3U1d0N5QW1MUmdUWXBNWlJPTWdjSkE4Mzd2YzRKSFMwRWRkTjBSaXpwRFk2YjMtTG5STXoxNmlfcUZzZ0NiaTEwUGhEa1VTSFpwVnhNbU5KcWdjOHY2TUI2akV6MnlaY2VjYm50SG5WdE16dGFDeUs3X3dVN2Y4SHc4ZnJ6dXloVmZVdE4zcU1MWjhYYm5aNDd2ODFiazU?oc=5",
-      "description": "Microsoft製品で構築するゼロトラスト&nbsp;&nbsp;日経クロステック",
-      "source": "日経クロステック",
-      "publishedAt": "2026-12-09T19:09:33.000Z"
     },
     {
       "title": "Zscaler、AIエージェントの活動を再現するセキュリティ機能を追加 - remio",
@@ -58,11 +65,11 @@
       "publishedAt": "2026-12-06T21:30:00.000Z"
     },
     {
-      "title": "EDR比較｜SentinelOne・Cybereason・CrowdStrike - 株式会社アクト",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5lSlNuVGU5VTVHdHJyZkRYSVljRWExSkZlaXRJb0RsdlRqYlJ6eExpOUxCRkJzS3lTUXNzamNTSS1QRDFDNGRfWg?oc=5",
-      "description": "EDR比較｜SentinelOne・Cybereason・CrowdStrike&nbsp;&nbsp;株式会社アクト",
-      "source": "株式会社アクト",
-      "publishedAt": "2026-11-25T08:00:00.000Z"
+      "title": "なぜCrowdStrikeはZscalerを440億ドルで買うのか？ - TechTargetジャパン",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFb1AxcXg3Y0l5a1ZkOUplc2U5cFNKMUdGYVhjTGxmeWF4RHBZTGVZRzBJYTkyZzlPZVpFcjBwdkx3Qk03QnNxUkxHUXZreGduV3hSSEJjZTlpTjZIM2FDN2NNZmpoM3Zoc0F5Q3Q3MDQ?oc=5",
+      "description": "なぜCrowdStrikeはZscalerを440億ドルで買うのか？&nbsp;&nbsp;TechTargetジャパン",
+      "source": "TechTargetジャパン",
+      "publishedAt": "2026-12-02T08:00:00.000Z"
     },
     {
       "title": "Cato Networks、AIエージェントによる有害な操作を実行前に阻止するAgentSenseを発表 - Unite.AI",
@@ -74,14 +81,14 @@
     {
       "title": "Nikesh Aroraが語る、取引の成立、買収による成長、そしてサイバーセキュリティの未来｜David Senra - BigGo ファイナンス",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91ZFFzbkVTWFNUOHFaUldWT09yWkRTakxoNUxBc3EzekVGSHMwdmRLWUNsNG9BQnhJdlhMbldlcVdORFZmOXBOMUFNemotU2daMWNUTEs4VE5MUG1LblE?oc=5",
-      "description": "Nikesh Aroraが語る、取引の成立、買収による成長、そしてサイバーセキュリティの未来｜David Senra&nbsp;&nbsp;BigGo ファイナンス",
+      "description": "Nikesh Aroraが語る、取引の成立、買収による成長、そしてサイバ��セキュリティの未来｜David Senra&nbsp;&nbsp;BigGo ファイナンス",
       "source": "BigGo ファイナンス",
       "publishedAt": "2026-11-09T07:15:53.000Z"
     },
     {
       "title": "ProofpointによるVaronis買収、63億ドルのAIセキュリティプラットフォームを試す - remio",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWEFlakdzMDdxdkdpS2RaTVIxdFd2MkJOeHdzSW1pODY5VXgtLVZZb1FNVU5wUF9URzBzZ1ZmVUpwb0I5bmdfbDl3Wkc1a183VGFXNG5PSzRaVEJvNkRfQkExNkwzSklLekZXLUFrT0FsUDdHRWpGQ1VSYmtUekMtZHBfdFR5eWpTZVd5VWFQVmowNXdtTklCVlZwWldaSWhVaHBfV3RnQ0pYVW9DaVE?oc=5",
-      "description": "ProofpointによるVaronis買収、63億ドルのAIセキュリティプラットフォームを試す&nbsp;&nbsp;remio",
+      "description": "ProofpointによるVaronis買収、63億ドルのAIセキュリティプラ���トフォームを試す&nbsp;&nbsp;remio",
       "source": "remio",
       "publishedAt": "2026-10-21T07:00:00.000Z"
     },
@@ -100,6 +107,13 @@
       "publishedAt": "2026-10-19T07:00:00.000Z"
     },
     {
+      "title": "“AIで守り、AIを守る” AI時代に必要なセキュリティ実践論 - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fYmk0YXhfWTF3WXdMVHNWOTlrb1o0cmM0NWtUM3R6WEYweUgxay05RzYyWUR6NzdlRVZLb29wLV8zeDZHd1RDT1hkcw?oc=5",
+      "description": "“AIで守り、AIを守る” AI時代に���要なセキュリティ実践論&nbsp;&nbsp;ビジネス+IT",
+      "source": "ビジネス+IT",
+      "publishedAt": "2026-10-15T07:00:00.000Z"
+    },
+    {
       "title": "NTTPC「InfoSphere(R)」、 網屋「フルマネージドSASE Verona」との連携販売を強化 - Newscast.jp",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pSzV2Ql9vZ2dLVHZLdmM1c2xSSmoxeEhzTTJMS185a0xGZktUQ1kwTnpPVzkzc0tpQVpPTXc2UGpYU3JxYjc1ZjA2cTNoelk?oc=5",
       "description": "NTTPC「InfoSphere(R)」、 網屋「フルマネージドSASE Verona」との連携販売を強化&nbsp;&nbsp;Newscast.jp",
@@ -112,20 +126,6 @@
       "description": "国内最大のネットワークとセキュリティの祭典、Interop26に出展しました。&nbsp;&nbsp;株式会社マクニカ",
       "source": "株式会社マクニカ",
       "publishedAt": "2026-09-07T11:50:23.000Z"
-    },
-    {
-      "title": "ServiceNowが「セキュリティ企業」になる理由 大型買収の裏にある勝算 - ITmedia",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Jc1lXb3AwbHluaEVfbkdEZlllY3FTeG5wME5GWi0zdzFFaENYOUoxZDMwTjdMN3E2bWNUZnpKRy1mcHVBODZNVktPaFphYUtQUy1nZnc3Q1JkSU9LeTJNMmhxeXdZVzVKeC1CS3FBQzRZdGwt?oc=5",
-      "description": "ServiceNowが「セキュリティ企業」になる理由 大型買収の裏にある勝算&nbsp;&nbsp;ITmedia",
-      "source": "ITmedia",
-      "publishedAt": "2026-09-07T07:00:00.000Z"
-    },
-    {
-      "title": "マクニカはCato NetworksよりTop Distributor 2025、Japanを受賞しました。 - 株式会社マクニカ",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRlJ4WnR6YjFlNnFLcWFXd2l1dFFxUG0tNXhScE1mMGI2ZUJSYVRKUkQtOHBlaTNNeDZJN044X2lsTENNQVFSSVJyYVo1REJGRTl6NzRhM2FFaFg1cWhJSkhuc3QwX3VxV1d6eVkxaVlGRmw1TE9NTEY1ZlB0cDNhRk13OUhxWUVBYmZzRm1vWFFVcDdqU1ZKZ0NMVmhzNUhr?oc=5",
-      "description": "マクニカはCato NetworksよりTop Distributor 2025、Japanを受賞しました。&nbsp;&nbsp;株式会社マクニカ",
-      "source": "株式会社マクニカ",
-      "publishedAt": "2026-08-13T12:49:19.000Z"
     }
   ]
 }

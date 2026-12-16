@@ -2,46 +2,46 @@
   "topic": "asm",
   "articles": [
     {
-      "title": "Nint、自社ECサイトの設定をURLだけで確かめる無料診断を提供開始。約4,700のECサイトの中での位置を偏差値で報告 - Infoseek",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNU3AtZDVhVHhOWjRKUzBYMVVtczc1dUNGZDYzOFRWdUpzcXBfRTEwcFJKaFpnaVVoVURlcGw3N2lOWkdYVlZkbUl4d1kwd1U3YmEycTVubnZEMktqU2dBNGk4alVyRlN0T2k5LXhiUzR4dw?oc=5",
-      "description": "Nint、自社ECサイトの設定をURLだけで確かめる無料診断を提供開始。約4,700のECサイトの中での位置を偏差値で報告&nbsp;&nbsp;Infoseek",
-      "source": "Infoseek",
-      "publishedAt": "2026-12-15T14:10:02.000Z"
-    },
-    {
-      "title": "アイネットにサイバー攻撃、ガソリンスタンド向けシステムに不正アクセス.NET Frameworkの脆弱性「NemesIIS（CVE-2026-142748）」とIISの脆弱性「CVE-2026-105519」を悪用|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUWtjbnRONldtU25SbU1mTndONXBaS0xqV1ZlVkZ2czdJNlZ6a1RWODdqbHZZOThkS1BNUDR5aFlyODEyX0VZTjNyMWJybGJ3LXpCdU9CSXhDWWFSZml1WlVnRU14YUt3clp4bVJRZEUtUHR3RzdLckc2NGcybmJ2VjBLV3M2bkdMYWx6eWMxNE1NRFZac3NydHNqMEZtVVFOMmZfbUJlV3VEdlpEOV9POUM1V3Bodl9zTDFr?oc=5",
-      "description": "アイネットにサイバー攻撃、ガソリンスタンド向けシステムに不正アクセス.NET Frameworkの脆弱性「NemesIIS（CVE-2026-142748）」とIISの脆弱性「CVE-2026-105519」を悪用|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
-      "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-15T11:30:25.000Z"
-    },
-    {
-      "title": "京葉システム、.NET Frameworkの重大な脆弱性 NemesIIS（CVE-2026-142748）」およびIISの脆弱性（CVE-2026-105519）の調査で不正アクセスの試みを確認 全クラウドサーバーの暗号鍵を交換|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM20xX19tTGF0SmU3RnFoQWpkNXVyQ1NLY0NVUnJESXQ5dHR6RHlhUk1jS2NKWDBGejZwckItaEZVX0NZMW5LeFRhM21Ud1RfYTVsUE1NcmVaWV9SUG02MS1sX2VXcm5RZm5HSXJ3UmpKR3FpcER3QWJnMW1kOEJjTzNHckNpbnJ5MG1QVUcyV1ItTXdaakN4S0JzWVM0Z3dkYU9RQXlxQ0RVekpPNmc?oc=5",
-      "description": "京葉システム、.NET Frameworkの重大な脆弱性 NemesIIS（CVE-2026-142748）」およびIISの脆弱性（CVE-2026-105519）の調査で不正アクセスの試みを確認 全クラウドサーバーの暗号鍵を交換|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
-      "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-15T11:25:45.000Z"
-    },
-    {
-      "title": "フィックスターズ、AIソースコード脆弱性診断ハーネス「Fixstars Vega Security」を提供開始 - Infoseek",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55ZVZSdlh5bUFlYW55My04N3BkSUxJVFJIWFZ6Q01COEcxd0ZHXzU3NXlxVDE3UnBJdHdkWTl0ZVlIR3E0NzRsV0psNlNFV3Bjb21JYnRjQnpSMkhpaEtOc25lY2oxYWx5UTVwXy1GSjdvQQ?oc=5",
-      "description": "フィックスターズ、AIソースコード脆弱性診断ハーネス「Fixstars Vega Security」を提供開始&nbsp;&nbsp;Infoseek",
-      "source": "Infoseek",
-      "publishedAt": "2026-12-15T09:15:34.000Z"
-    },
-    {
-      "title": "GMO Flatt Security、AIを活用した脆弱性診断・ペネトレーションテストを学ぶ新コースを「KENRO byGMO」にて提供開始 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVUVJtVkNmaVFHekFscDFBNEFSZGFrbUlpNjhPbVR5ODJRNzBubGZVUXNFbUlkN3EtVTdkdzBqSlUzcFk3cVk2U2Z6MUdpbnNRbWdkWkEyNjRwQVFBVEYyWGQtNUhWVnZ0?oc=5",
-      "description": "GMO Flatt Security、AIを活用した脆弱性診断・ペネトレーションテストを学ぶ新コースを「KENRO byGMO」にて提供開始&nbsp;&nbsp;ニコニコニュース",
-      "source": "ニコニコニュース",
-      "publishedAt": "2026-12-15T05:21:33.000Z"
-    },
-    {
-      "title": "Webサイト・クラウドの脆弱性対策を、関係各所と連携し、現場での対応完了まで支援する「サイバーセキュリティ対策推進サービス」提供開始 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jaTZfSnF3QjRsR1RXN0lobERmRjVrSUg1WWdoY1RqUFh1TEJWYnBFX01STkxTV3pUa0tjcHBQc0Jtdl9VczFkYXBpaDhRYlA5eWU4YzFWek0yeHplUk1BZDdTTUo1UEk0aWc?oc=5",
-      "description": "Webサイト・クラウドの脆弱性対策を、関係各所と連携し、現場での対応完了まで支援する「サイバーセキュリティ対策推進サービス」提供開始&nbsp;&nbsp;PR TIMES",
+      "title": "【総務省の要請に年度内対応】AI Security、チェック・ポイントとの協業で地方公共団体向け「サイバー脆弱性対応代行サービス」を提供開始 | AIセキュリティ株式会社のプレスリリース - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLc0FQWEVpNm14ZXUwaGJmaE5MQlNya0V3NGZLcll1UmNEelh0VDhOdnNJdXJFazVRTTFSb1pSeWlreXoxZVlBVWg3aEhYbXZOUmdVNzU5S2c0WmkySzBCZU1TcXh6Q1BSZ3c?oc=5",
+      "description": "【総務省の要請に年度内対応】AI Security、チェック・ポイン��との協業で地方公共団体向け「サイバー脆弱性対応代行サービス」を提供開始 | AIセキュリティ株式会社のプレスリリース&nbsp;&nbsp;PR TIMES",
       "source": "PR TIMES",
-      "publishedAt": "2026-12-15T02:30:45.000Z"
+      "publishedAt": "2026-12-16T07:30:01.000Z"
+    },
+    {
+      "title": "【イベントレポート】 総務省事業を通じて ASEAN地域のサイバーセキュリティ体制の強化に協力。クラウドセキュリティ対策について対面演習を実施。 | 株式会社サイバーセキュリティクラウド - 株式会社サイバーセキュリティクラウド",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45SWNWRlJzcDRuSGlneUxiVzR3ZzZYZm5NcW1ORXE3NGNWNmV2U2NXZUwxMUxWODJkT25MTGlLdjZ6eGFGQW9jMHNPSTlaTERzT1FndGZ4Sk0?oc=5",
+      "description": "【イベントレポート】 総務省事業を通じて ASEAN地域のサイバーセキュリティ体制の強化に協力。クラウドセキュリティ対策について対面演習を実施。 | 株式会社サイバーセキュリティクラウド&nbsp;&nbsp;株式会社サイバーセキュリティクラウド",
+      "source": "株式会社サイバーセキュリティクラウド",
+      "publishedAt": "2026-12-16T07:13:35.000Z"
+    },
+    {
+      "title": "【ＤＴＳ】ServiceNowを活用した「Simple Start Pack for セキュリティ」提供開始 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13d3ZSeTJ4alRjRWFvYmxpTWF5LU1CM3hGQjVKUlRJSDBZWHBNV1BmQXdCNXRlalRqM2tmdXpEazA1RWw3TlhKcGdhTkpkZVlRMVhzWEtiZkFjQTc0T1owSG82dHJJQjJMbWhkQkhQSjR1Zw?oc=5",
+      "description": "【ＤＴＳ】ServiceNowを活用した「Simple Start Pack for セキュリティ」提供開始&nbsp;&nbsp;Infoseek",
+      "source": "Infoseek",
+      "publishedAt": "2026-12-16T05:21:33.000Z"
+    },
+    {
+      "title": "GMO Flatt Security、24時間365日体制のAIペネトレーションテストを提供開始 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RRG5VY1NYelVtS0l0eXdpNGVCWXJEREJUNzdUUnhvOFpKT24wVmlDQVRUb3JFTWF4WU5WMGlKWC1CWjBjMUdFOUViN3BHTzRlaUNxUFBWcVFNQ1oxNktVZVJEcjdwa2ti?oc=5",
+      "description": "GMO Flatt Security、24時間365日体制のAIペネトレーションテストを提供開始&nbsp;&nbsp;ニコニコニュース",
+      "source": "ニコニコニュース",
+      "publishedAt": "2026-12-16T05:21:18.000Z"
+    },
+    {
+      "title": "Nint、ECサイトの無料診断サービス「簡易脆弱性診断」を提供開始 - 通販通信ECMO",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51N3BXVUxJaktuXzNwVldZWGtid2tWWVctVDRxV0hLcWg0M2xUQVFMNE1weS1NQkNDaEJYS0VwQTR2X2gwZEFxZHBHanlFQllvSWludE1n?oc=5",
+      "description": "Nint、ECサイトの無料診断サービス「簡易脆弱性診断」を提供開始&nbsp;&nbsp;通販通信ECMO",
+      "source": "通販通信ECMO",
+      "publishedAt": "2026-12-16T01:09:55.000Z"
+    },
+    {
+      "title": "学生10チームがAIで挑んだ脆弱性診断、その発表を追う MBSDセキュリティコンテスト最終審査会【前編】（FINDERS） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51RlFweUtuaGhpYUJOT1FZOUpyZFR3d3U3Q2xZRXJuM3htdGdQTFhsYzc5UzgxS3VFaGw2eVN5YVNBNGh1eVdGcjBBU3V0azdVNmNJN0poYy1fNU9qRUhGVGxoWTJaclF3dTdIYmYwcGJTUmJNVS1UNUpnMWp0VWs?oc=5",
+      "description": "学生10チームがAIで挑んだ脆弱性診断、その発表を追う MBSDセキュリティコンテスト最終審査会【前編】（FINDERS）&nbsp;&nbsp;Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-15T22:02:27.000Z"
     },
     {
       "title": "アタックサーフェス管理市場が56.7％増 ITRが指摘する「可視化の次」の役割 - ITmedia",
@@ -52,8 +52,8 @@
     },
     {
       "title": "スリーシェイク所属のエンジニアが「Kubestronaut」に認定 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJX2M3MXpXT3RlOEZ1Q3V3WDVlN3NRLWM4MFVUcFRuR0JCeDJkOTYwbHlFVTNIR1hweVZHdm1iZFB5d3VSMUZnTFJZZ2dYZXdjS0MzMw?oc=5",
-      "description": "スリーシェイク所属のエンジニアが��Kubestronaut」に認定&nbsp;&nbsp;ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94c0xLQ2RxWXZlX2RHYWRFN2JUazc0NHlzUnZOUFFsWjN0MVNTNkNJUzVXcFptbE5ES2xHZk5JSzJtZ21oVFVyMlRwOUhXa1VwZm5CNVBIZEwwR01rdWJMUDhfWFpINHZFeFQxSkJVakJPMGQwTjFmNHl3?oc=5",
+      "description": "スリーシェイク所属のエンジニアが「Kubestronaut」に認定&nbsp;&nbsp;ニコニコニュース",
       "source": "ニコニコニュース",
       "publishedAt": "2026-12-10T05:00:17.000Z"
     },
@@ -67,12 +67,12 @@
     {
       "title": "攻撃対象領域管理（ASM）市場、2035年に100億米ドル規模へ拡大予測｜サイバー攻撃の高度化とデジタル資産の可視化需要が成長を後押し - Newscast.jp",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GUVdFajl4Rlo1UEJfWXkwRUs0N01weS05dUVlaHRKNnJoMHpUaW9CSTJXb0FuSE1UNnpoQWl5QVhSQ2s0bFBvekR4THR4MVU?oc=5",
-      "description": "攻撃対象領域管理（ASM）市場、2035年に100億米ドル規模へ拡大予測｜サイバー攻撃の高度化とデジタル資産の可視���需要が成長を後押し&nbsp;&nbsp;Newscast.jp",
+      "description": "攻撃対象領域管理（ASM）市場、2035年に100億米ドル規模へ拡大予測｜サイバー攻撃の高度化とデジタル資産の可視化需要が成長を後押し&nbsp;&nbsp;Newscast.jp",
       "source": "Newscast.jp",
       "publishedAt": "2026-11-24T02:30:00.000Z"
     },
     {
-      "title": "CSE、日本企業に最適化された進化系EASMプラット���ォーム「RiskSensor（リスクセンサー）」を2026年11月17日より販売開始 - Infoseek",
+      "title": "CSE、日本企業に最適化された進化系EASMプラットフォーム「RiskSensor（リスクセンサー）」を2026年11月17日より販売開始 - Infoseek",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kRUpCMk5zTnZUMzdhUTZwRk1MU2lJdVBEbnVUUVJCa2NFUEttMG1aRDR2MmZJeUF0MTU1dEJDQzhVeUhmZGxvd3lmNFBwZWFYZ0JMUXVDcDM1dGxoWVFqY0ZuNDZia0EwNGZWU2luQnJHQQ?oc=5",
       "description": "CSE、日本企業に最適化された進化系EASMプラットフォーム「RiskSensor（リスクセンサー）」を2026年11月17日より販売開始&nbsp;&nbsp;Infoseek",
       "source": "Infoseek",
@@ -93,18 +93,18 @@
       "publishedAt": "2026-11-17T08:00:00.000Z"
     },
     {
+      "title": "CSE、日本企業に最適化された進化系EASMプラットフォーム「RiskSensor（リスクセンサー）」を2026年11月17日より販売開始 - Excite エキサイト",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1TW80WVNCaG1ZcW9GbGNmQ2EyT01keXdLUWlHS2E5aVk0QTRvUW1XbGVYYTc3Q0FzYlBUbEJsTlNtYWtZTFhGTVRqUHFvbGw5M3RkRHJPdklUd0E4aUJWd210bjdaWW5GMGNXUGd4Wl90WHdHNUk4NmdCMUlzMXc?oc=5",
+      "description": "CSE、日本企業に最適化された進化系EASMプラットフォーム「RiskSensor（リスクセンサー）」を2026年11月17日より販売開始&nbsp;&nbsp;Excite エキサイト",
+      "source": "Excite エキサイト",
+      "publishedAt": "2026-11-17T08:00:00.000Z"
+    },
+    {
       "title": "アタックサーフェスマネジメント（ASM）とは何かを図解、専門家の製品選定のキモとは - ビジネス+IT",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtZmFvZDBlU05EakZiclhudjdDZEVtUEdUMWxHZjVObnhUd0dlZ1R1T1NmdkpUcjh4STVDdzdYZTFYQlJEU1NpWUhpRld0Um4tWlFR?oc=5",
       "description": "アタックサーフェスマネジメント（ASM）とは何かを図解、専門家の製品選定のキモとは&nbsp;&nbsp;ビジネス+IT",
       "source": "ビジネス+IT",
       "publishedAt": "2026-11-06T08:00:00.000Z"
-    },
-    {
-      "title": "KELA、日立ソリューションズとサイバーセキュリティ協業契約を締結 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kWWdxN3czcFJDUV9YZGN1ZkhNaU9yOHM5empVOV9PWUMydDB0N0lkMUQ3SUtwMkFKcTRiZ0RaZ0NzXzBWYUhxNk82RUJQTl9mUDNRbw?oc=5",
-      "description": "KELA、日立ソリューションズとサイバーセキュリティ協業契約を締結&nbsp;&nbsp;ニコニコニュース",
-      "source": "ニコニコニュース",
-      "publishedAt": "2026-11-04T08:00:00.000Z"
     }
   ]
 }
