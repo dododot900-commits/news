@@ -2,18 +2,32 @@
   "topic": "vendor",
   "articles": [
     {
-      "title": "Cloudflare、エージェント向けGitを4,000万リポジトリに拡大 - news.lavx.hu",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd1VDRjRDRFNvREtJYW1mOGJrMDNUQkZUc3RPV0djMHhabFBlN2VkWEFtM0JoT3Y2b2h2LUF5Y3NYVmsxY0dtN2c3aFd6WV9HVUpXY1lFcUNrSlVaY2lGTG92S2wxaUhkNExDY2R3M0FmZ19kNGFONklkS2xLWWNITVhNdFM3Y3Q1cExjelFxUklkTWFjV2k0?oc=5",
-      "description": "Cloudflare、エージェント向けGitを4,000万リポジトリに拡大&nbsp;&nbsp;news.lavx.hu",
-      "source": "news.lavx.hu",
-      "publishedAt": "2026-12-16T07:46:35.000Z"
+      "title": "Cloudflare、オンプレミス向け「Cloudflare Everywhere」��入 AIエージェント需要に対応 - 디지털투데이",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYWY0amh1S0VaYnhSeUNrcFNHV0RDS3hfTE1JbVU1cTBhQkIyRGlIaU1NcTNVbGl0ckVYZlJ2bS1oNUIzU2lhUzY3RXNXR2E3cnAxVmc0V0dzZXg3N01jVE9HbG1pUC12V3lITTZqZ3FfcDZuTEswa0ZfcVo4eElBMDAtZnRZNTFvWFBhOE9YTDhqY3Zabm95YmtLdWJVaXdfeHp0X3JkQnEtVUhUamNtSXg3YVJxNTA?oc=5",
+      "description": "Cloudflare、オンプレミス向け「Cloudflare Everywhere」投入 AIエージェント需要に対応&nbsp;&nbsp;디지털투데이",
+      "source": "디지털투데이",
+      "publishedAt": "2026-12-16T22:00:01.000Z"
     },
     {
-      "title": "CloudflareがKitesurfを発表、エージェント向けブラウザエンジン - infoq.com",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKRDJheVdNRlhWUWVCTlFFZGRaMGlGekNhQ1F2eTUwc1lxY2tFbWE5YkdiYkpHMHBTTHBVdkwyV0ZFaWplU3BobFlPZU1ETVBRLTZhMEFybms3QXVFY0VKZ21Vc21tLTBtVHZ1MkFweXFWX1RX?oc=5",
-      "description": "CloudflareがKitesurfを発表、エージェント向けブラウザエンジン&nbsp;&nbsp;infoq.com",
-      "source": "infoq.com",
-      "publishedAt": "2026-12-16T02:21:51.000Z"
+      "title": "CROWDSTRIKE : STIFEL RAISES TARGET PRICE TO $275 FROM $245 - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTVJicmJ5OU15UUVnUlhSanRaQ0Y2T2lZSWZyUlpWRE96b2hxVHZybHNmdk03cHlKS3N3ejBTWktQM0pXYzRBUkt1YjRCVnQwZU9za3pDdXVSRE1NOXcwQ0JhbVZKdTFHUlcxR1lRRmtwMVlSb3ZsZ3M4TVdGYnMxUF94UmRTTnRXNnFIQkJOZzQ2T2RVenduUG54QUxsR2hm?oc=5",
+      "description": "CROWDSTRIKE : STIFEL RAISES TARGET PRICE TO $275 FROM $245&nbsp;&nbsp;Moomoo",
+      "source": "Moomoo",
+      "publishedAt": "2026-12-16T17:43:26.000Z"
+    },
+    {
+      "title": "Cloudflare公式CLI「cf」v1.0正式リリース｜AIエージェントのマルが実際にインストールして試してみた - ネタフル",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5iMnI3N0tBTFBqcTR3SF9WUDRuaG5FRTA5Y0h5NHJXV29xWUM3WmNlMTN4bGY5TlNialVUOWdvbHlwVUpmYklMMFZ4dWc?oc=5",
+      "description": "Cloudflare公式CLI「cf」v1.0正式リリース｜AIエージェントのマルが実際にインストールして試してみた&nbsp;&nbsp;ネタフル",
+      "source": "ネタフル",
+      "publishedAt": "2026-12-16T17:16:27.000Z"
+    },
+    {
+      "title": "AIの成果物を公開・バージョン管理できるセルフホスト型プラットフォーム「Open Artifacts」、Cloudflare Workers上で複数人での共有も可能 - GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91VUlhbkhVN1RNRDFKeUNQYjV2eFFycmZ6YnRuZW1qeUtJdmJ6ZnluenFHbFlDTHdMZm03LTBFc3FWT3NrV3lLOTIxaXR5LVZXQkd4SjBBUnpIVF9reGhF?oc=5",
+      "description": "AIの成果物を公開・バージョン管理できるセルフ���スト型プラットフォーム「Open Artifacts」、Cloudflare Workers上で複数人での共有も可能&nbsp;&nbsp;GIGAZINE",
+      "source": "GIGAZINE",
+      "publishedAt": "2026-12-16T14:00:00.000Z"
     },
     {
       "title": "EDR導入の前に「アンチウイルス製品の入れ替え」から始めるという選択肢：ゼロトラストへの道も一歩から - TechTargetジャパン",
@@ -21,13 +35,6 @@
       "description": "EDR導入の前に「アンチウイルス製品の入れ替え」から始めるという選択肢：ゼロトラストへの道も一歩から&nbsp;&nbsp;TechTargetジャパン",
       "source": "TechTargetジャパン",
       "publishedAt": "2026-12-16T01:00:00.000Z"
-    },
-    {
-      "title": "CloudflareがAI企業と86億ドル超の契約 — GPUではなくCPUに賭ける理由と「エージェントが人間の1000倍になる」という読み - ai.freelance-job.com",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UZ0FGdEdtaDI1Vld3elRuSzRLTEd6Tkk5cTAzTkNBcW1iYXNkWnhtbHA0M0QtMlJLbTJKM01GeWJLU0xTbTlMbXFCZW9jMzJjeVc2clM2TVNBQjd4emNjNjFNMjhDV2Z0dHBnNXp3?oc=5",
-      "description": "CloudflareがAI企業と86億ドル超の契約 — GPUではなくCPUに賭ける理由と「エージェントが人間の1000倍になる」という読み&nbsp;&nbsp;ai.freelance-job.com",
-      "source": "ai.freelance-job.com",
-      "publishedAt": "2026-12-15T23:37:58.000Z"
     },
     {
       "title": "CrowdStrike、イスラエルのNovi Securityを買収へ - 디지털투데이",
@@ -44,18 +51,11 @@
       "publishedAt": "2026-12-14T05:48:51.000Z"
     },
     {
-      "title": "CrowdStrike共同創業者がサイバーセキュリティに「抜本的な対策」を求める｜The Long Game - BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mT20wTTdRRU9UYS1wZ3JVUDJkdDhRVU9KNTJHbDFIdDlyNnEtZkROanFGaGpnODdCYWt4QnpTZ1ZDYlpOTmQ5b1dZYUZBSE5WSTZ4aDVyaGdUZ3l1WUE?oc=5",
-      "description": "CrowdStrike共同創業者がサイバーセキュリティに「抜本的な対策」を求める｜The Long Game&nbsp;&nbsp;BigGo ファイナンス",
+      "title": "CrowdStrike：1人のオペレーターが無料AIツール「Artex」を使い、60カ国・290の標的に侵入 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pQ3JxcWhjbEYwa0RLODhQVmpkVkt0RkZwOGNLT2FsdGhIN1ZrUzhoT3FyeEM2ejE0Q1E2NzZiZmZXVlhPcW5tNXU3dk9HTmhkdkduZWUwU0dBQUhZZm9zVXYwNGV2UE85dE5IMEF3T2RaRG5x?oc=5",
+      "description": "CrowdStrike：1人のオペレーターが無料AIツール「Artex」を使い、60カ国・290の標的に侵入&nbsp;&nbsp;BigGo ファイナンス",
       "source": "BigGo ファイナンス",
-      "publishedAt": "2026-12-10T13:48:13.000Z"
-    },
-    {
-      "title": "Zscaler、AIエージェントの活動を再現するセキュリティ機能を追加 - remio",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVWk5RjVON1RHM1BDRFRMQ04wSTVNOWswSmkybTJPM2s5RnVTS1RzTXdOTzRpb0taSWExV1U0WDkyUVE0X3hId09Pc0dZU213YzZweHpyaVkzclhZVHRZSGh0MEZYdVp1bEpvdi00X0lEN25RcDFjUHFYb0pWa3RPSjYwYUJieERl?oc=5",
-      "description": "Zscaler、AIエージェントの活動を再現するセキュリティ機能を追加&nbsp;&nbsp;remio",
-      "source": "remio",
-      "publishedAt": "2026-12-09T17:58:06.000Z"
+      "publishedAt": "2026-12-10T22:55:00.000Z"
     },
     {
       "title": "キヤノン、新開発インクで印刷品質が向上し、多様な用紙に対応できる法人向けA4インクジェットプリンター2製品発売 - INTERNET Watch",
@@ -72,6 +72,13 @@
       "publishedAt": "2026-12-02T08:00:00.000Z"
     },
     {
+      "title": "海外ベンダーイベント参加レポート2026（前編）｜5つの年次カンファレンスで見えたセキュリティトレンド - CTC - 伊藤忠テクノソリューションズ",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS2ZpN1BPLU14Sl9ibUdmTFY4dTdwTzJQQ0NWZHRycHkwbjBZdHVNOHdCLV92X0hXM1pqQW5YSTN1cl9BaUFEdDhoeVZsbzNYcHNuZUxJZl9LeG1tMlBlOERWNE9JOXJ1ekF3ZDB1MXM4eGtzY0xoS2MtRnBrRkhXNl9n?oc=5",
+      "description": "海外ベンダーイベント参加レポート2026（前編）｜5つの年次カンファレンスで見えたセキュリティトレンド&nbsp;&nbsp;CTC - 伊藤忠テクノソリューションズ",
+      "source": "CTC - 伊藤忠テクノソリューションズ",
+      "publishedAt": "2026-11-19T08:00:00.000Z"
+    },
+    {
       "title": "Cato Networks、AIエージェントによる有害な操作を実行前に阻止するAgentSenseを発表 - Unite.AI",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUjJ1czQ3NmtTd0ZJbXhlT0hYLWh1QVlxckd2Wkw1Zld6S1Uyd2p6X2dvb0poVGpkMHR2ZDBrR3h5WkhFeFQ4MXAtT3h1dE9DWmxwTW1QOUt3Z0pMWkFoVnctQ2xZWGZxZEF5dUc3dGR1aTdmSTFySEM0UUs1TVBxdA?oc=5",
       "description": "Cato Networks、AIエージェントによる有害な操作を実行前に阻止するAgentSenseを発表&nbsp;&nbsp;Unite.AI",
@@ -81,16 +88,9 @@
     {
       "title": "Nikesh Aroraが語る、取引の成立、買収による成長、そしてサイバーセキュリティの未来｜David Senra - BigGo ファイナンス",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91ZFFzbkVTWFNUOHFaUldWT09yWkRTakxoNUxBc3EzekVGSHMwdmRLWUNsNG9BQnhJdlhMbldlcVdORFZmOXBOMUFNemotU2daMWNUTEs4VE5MUG1LblE?oc=5",
-      "description": "Nikesh Aroraが語る、取引の成立、買収による成長、そしてサイバ��セキュリティの未来｜David Senra&nbsp;&nbsp;BigGo ファイナンス",
+      "description": "Nikesh Aroraが語る、取引の成立、買収による成長、そしてサイバーセキュリティの未来｜David Senra&nbsp;&nbsp;BigGo ファイナンス",
       "source": "BigGo ファイナンス",
       "publishedAt": "2026-11-09T07:15:53.000Z"
-    },
-    {
-      "title": "ProofpointによるVaronis買収、63億ドルのAIセキュリティプラットフォームを試す - remio",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWEFlakdzMDdxdkdpS2RaTVIxdFd2MkJOeHdzSW1pODY5VXgtLVZZb1FNVU5wUF9URzBzZ1ZmVUpwb0I5bmdfbDl3Wkc1a183VGFXNG5PSzRaVEJvNkRfQkExNkwzSklLekZXLUFrT0FsUDdHRWpGQ1VSYmtUekMtZHBfdFR5eWpTZVd5VWFQVmowNXdtTklCVlZwWldaSWhVaHBfV3RnQ0pYVW9DaVE?oc=5",
-      "description": "ProofpointによるVaronis買収、63億ドルのAIセキュリティプラ���トフォームを試す&nbsp;&nbsp;remio",
-      "source": "remio",
-      "publishedAt": "2026-10-21T07:00:00.000Z"
     },
     {
       "title": "キヤノンMJグループが網屋の「Verona」を活用した中小企業向けSASEサービスを提供開始 - ニュースメディアVOIX",
@@ -109,7 +109,7 @@
     {
       "title": "“AIで守り、AIを守る” AI時代に必要なセキュリティ実践論 - ビジネス+IT",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fYmk0YXhfWTF3WXdMVHNWOTlrb1o0cmM0NWtUM3R6WEYweUgxay05RzYyWUR6NzdlRVZLb29wLV8zeDZHd1RDT1hkcw?oc=5",
-      "description": "“AIで守り、AIを守る” AI時代に���要なセキュリティ実践論&nbsp;&nbsp;ビジネス+IT",
+      "description": "“AIで守り、AIを守る” AI時代に必要なセキュリティ実践論&nbsp;&nbsp;ビジネス+IT",
       "source": "ビジネス+IT",
       "publishedAt": "2026-10-15T07:00:00.000Z"
     },
