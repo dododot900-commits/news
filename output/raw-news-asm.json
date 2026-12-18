@@ -2,25 +2,32 @@
   "topic": "asm",
   "articles": [
     {
-      "title": "脆弱性が見つかっても「直せない」業務システムに。レザボア・コンサルティングが「システム脆弱性対策サービス」を開始 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiUFpoRGxEZnJCeFJBck15T2J1cEtlb2hQUHBLLUF5QkdQM0ZVZTRzdDROek5Qd0tLM01sQWdEY1dPMDlSdHRXWG81b3FPbl9jVzMzM2tCaWhMM19uVU8yajVYVlJnM3E0V0E?oc=5",
-      "description": "脆弱性が見つかっても「直せない」業務システムに。レザボア・コンサルティングが「システム脆弱性対策サービス」を開始&nbsp;&nbsp;PR TIMES",
-      "source": "PR TIMES",
-      "publishedAt": "2026-12-17T01:10:01.000Z"
+      "title": "GMOインターネットへのサイバー攻撃、お名前.com・ConoHa WINGの復旧進捗率は20％で12時間横ばい PHPの脆弱性対策で緊急メンテナンスも実施|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQlRJUndPbE1CT2xMZGhSM3ZEUzcwQTJMSXJjLTVOM2xvb2tpTmtIa1FnS3ZSVmZYckN6c0xLSVJoUjhVRVZlYXlIUW5YRmxmS3NyN3REbHJmNktuWDA3SzM2aHpUckJjZnJ4OXBFNzV5NzZvWXlfQ3Azb3NYRmVKN2kwM1pldnc3S3JYU1IzRlhBNE5pZHBpN2tRLTljd3hSY2c?oc=5",
+      "description": "GMOインターネットへのサイバー攻撃、お名前.com・ConoHa WINGの復旧進捗率は20％で12時間横ばい PHPの脆弱性対策で緊急メンテナンスも実施|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "source": "合同会社ロケットボーイズ",
+      "publishedAt": "2026-12-17T23:21:29.000Z"
     },
     {
-      "title": "『脆弱性対応の最新動向とセキュリティガバナンスのあるべき姿』というテーマのウェビナーを開催 - PR EDGE",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE03aDBoc3RnUm56RjE3XzRXQVg4SXc0VkhPdk1qV0hQVUNZOERwV0I5VG8wbDVycGZnWThadHFLeG53dw?oc=5",
-      "description": "『脆弱性対応の最新動向とセキュリティガバナンスのあるべき姿』というテーマのウェビナーを開催&nbsp;&nbsp;PR EDGE",
-      "source": "PR EDGE",
-      "publishedAt": "2026-12-17T00:00:02.000Z"
+      "title": "PHPに重大な脆弱性5件、SQLインジェクション（CVE-2026-151070）や遠隔コード実行の恐れ 15件を修正、PHP 8.2～8.6の更新を公開|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVEpLSHkxSkRrU0hkSjJhcjl1Vkx2RThJVTQwdFBlMk1IeHhnR3Fyb3J5d2pCaFlNNEpMYmJOQXJ0OWNnR0oyUDBXdlFkQ2RadzlLb3VYOGpUMDM0Z1F4ZFdraW53VkFXMHl2ZEpjbHJkS2k5TzNMQ29tVWJWWGFhRWVUampSWXQ2Vzl4cXd2R0lVcEVFQ2h5dVF2clowaHd5dzF0TmN3WQ?oc=5",
+      "description": "PHPに重大な脆弱性5件、SQLインジェクション（CVE-2026-151070）や遠隔コード実行の恐れ 15件を修正、PHP 8.2～8.6の更新を公開|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "source": "合同会社ロケットボーイズ",
+      "publishedAt": "2026-12-17T14:26:10.000Z"
     },
     {
-      "title": "NECが脆弱性対応の一元管理を解説するセミナー - Dellows News",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9wT2NwaHZ2WlExM0YzVnRkUHJLcEJiTTkwajVVOXZrSmhNX2lPSWh6aHRIT0diTHY4WVJVaGloY3hJdFYyRk1N?oc=5",
-      "description": "NECが脆弱性対応の一元管理を解説するセミナー&nbsp;&nbsp;Dellows News",
-      "source": "Dellows News",
-      "publishedAt": "2026-12-17T00:00:02.000Z"
+      "title": "脆弱性の発見から修正、再診断まで任せられる セキュリティサービス「TRUST SECURITY PACK」の提供を開始 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlcmtQVnF5TmRVZ21Wd2htRm8xbzhpOEZ4SjJfTHJKc3BpQTkyUC1yZER2cV9jQWU2b0MxczZJQTVGRGJxMkk0NUhZeWt1NGV3UU95QXhYRl9veVd6T3A0MkVnOERXS2pnU2duVlpyeUJOdw?oc=5",
+      "description": "脆弱性の発見から修正、再診断まで任せられる セキュリティサービス「TRUST SECURITY PACK」の提供を開始&nbsp;&nbsp;Infoseek",
+      "source": "Infoseek",
+      "publishedAt": "2026-12-17T07:45:24.000Z"
+    },
+    {
+      "title": "NEC、マルチクラウドの設定ミスと脆弱性を検出するCNAPP「Cloudbase」を販売 - IT Leaders",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KaXZCR2l5YW0zbEtlS21CN0x1M1h0eUFMQnJONFV1X1lZbjFLUTJ0M2h1dmpCaGRIYlduV1FLdl9TRF9RY0NxN3F6UXZFSlJSN0w0?oc=5",
+      "description": "NEC、マルチクラウドの設定ミスと脆弱性を検出するCNAPP「Cloudbase」を販売&nbsp;&nbsp;IT Leaders",
+      "source": "IT Leaders",
+      "publishedAt": "2026-12-17T04:55:54.000Z"
     },
     {
       "title": "AeyeScan、富士キメラ総研調査のWebアプリケーション脆弱性検査ツールのクラウド市場でベンダーシェア1位 - ScanNetSecurity",
@@ -30,18 +37,11 @@
       "publishedAt": "2026-12-16T23:00:07.000Z"
     },
     {
-      "title": "【総務省の要請に年度内対応】AI Security、チェック・ポイントとの協業で地方公共団体向け「サイバー脆弱性対応代行サービス」を提供開始 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLc0FQWEVpNm14ZXUwaGJmaE5MQlNya0V3NGZLcll1UmNEelh0VDhOdnNJdXJFazVRTTFSb1pSeWlreXoxZVlBVWg3aEhYbXZOUmdVNzU5S2c0WmkySzBCZU1TcXh6Q1BSZ3c?oc=5",
-      "description": "【総務省の要請に年度内対応】AI Security、チェック・ポイントとの協業で地方公共団体向け「サイバー脆弱性対応代行サービス」を提供開始&nbsp;&nbsp;PR TIMES",
-      "source": "PR TIMES",
-      "publishedAt": "2026-12-16T07:30:01.000Z"
-    },
-    {
-      "title": "GMO Flatt Security、24時間365日体制のAIペネトレーションテストを提供開始 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RRG5VY1NYelVtS0l0eXdpNGVCWXJEREJUNzdUUnhvOFpKT24wVmlDQVRUb3JFTWF4WU5WMGlKWC1CWjBjMUdFOUViN3BHTzRlaUNxUFBWcVFNQ1oxNktVZVJEcjdwa2ti?oc=5",
-      "description": "GMO Flatt Security、24時間365日体制のAIペネトレーションテストを提供開始&nbsp;&nbsp;ニコニコニュース",
-      "source": "ニコニコニュース",
-      "publishedAt": "2026-12-16T05:21:18.000Z"
+      "title": "Trust株式会社、ソースコードからAIで脆弱性を診断する「Webアプリケーション脆弱性診断サービス」を提供開始 - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FbUh5WTFqNDF0NWxsNUZpZi05YjdZWnBMdjhKR09ncWNncEN4Y0Rtcy1vWnZsZDRtSFpGRU1ZbjNKaXRaRkhER1FFYmFJMWxZRUlJdWNnc1V5MWc?oc=5",
+      "description": "Trust株式会社、ソースコードからAIで脆弱性を診断する「Webアプリケーション脆弱性診断サービス」を提供開始&nbsp;&nbsp;朝日新聞",
+      "source": "朝日新聞",
+      "publishedAt": "2026-12-16T21:09:32.000Z"
     },
     {
       "title": "アタックサーフェス管理市場が56.7％増 ITRが指摘する「可視化の次」の役割 - ITmedia",
@@ -54,7 +54,7 @@
       "title": "スリーシェイク所属のエンジニアが「Kubestronaut」に認定 - ニコニコニュース",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJX2M3MXpXT3RlOEZ1Q3V3WDVlN3NRLWM4MFVUcFRuR0JCeDJkOTYwbHlFVTNIR1hweVZHdm1iZFB5d3VSMUZnTFJZZ2dYZXdjS0MzMw?oc=5",
       "description": "スリーシェイク所属のエンジニアが「Kubestronaut」に認定&nbsp;&nbsp;ニコニコニュース",
-      "source": "ニコニコニュース",
+      "source": "��コニコニュース",
       "publishedAt": "2026-12-10T05:00:17.000Z"
     },
     {
@@ -67,7 +67,7 @@
     {
       "title": "Tenable Blog 第5回 PHP2Shell に類似した脆弱性への公共部門の備えを支えるエクスポージャー管理 - Excite エキサイト",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RRHZLajFGdGREYXVwUk1zUFkyU2tSZFV5Q1NObGVPRTRZOUJId1MtSG9yeGJSZklXd3p3NGlJd0p2SWlyWjEtb2t5bnZXUGgyZldJNTdfbWFQWDBJcFpyWkFycFgwN1EwSHBJb3FzRUY4Um1heThn?oc=5",
-      "description": "Tenable Blog 第5回 PHP2Shell に類似した脆弱性への公共部門の備えを支えるエクスポージャー管理&nbsp;&nbsp;Excite エキサイト",
+      "description": "Tenable Blog 第5回 PHP2Shell に類似した脆弱性への公共部門の備えを支えるエ���スポージャー管理&nbsp;&nbsp;Excite エキサイト",
       "source": "Excite エキサイト",
       "publishedAt": "2026-12-09T23:15:00.000Z"
     },
@@ -79,17 +79,17 @@
       "publishedAt": "2026-11-24T08:00:00.000Z"
     },
     {
-      "title": "PHPに再度「致命的」な脆弱性、日本時間19日夜に修正版 先月分は悪用確認も - ビジネス+IT",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1MTdURHIwWlF6WnM5MjBOQVlKa0h0UDJkYkR6NWNtSXFrams4UDF5b0dYbWplLWY0WENjNHFlZjZBTW5jNHgzLWJFdTZtNVRCNUtZ?oc=5",
-      "description": "PHPに再度「致命的」な脆弱性、日本時間19日夜に修正版 先月分は悪用確認も&nbsp;&nbsp;ビジネス+IT",
-      "source": "ビジネス+IT",
-      "publishedAt": "2026-11-19T08:00:00.000Z"
-    },
-    {
       "title": "CSE、日本企業に最適化された進化系EASMプラットフォーム「RiskSensor（リスクセンサー）」を2026年11月17日より販売開始 - Infoseek",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kRUpCMk5zTnZUMzdhUTZwRk1MU2lJdVBEbnVUUVJCa2NFUEttMG1aRDR2MmZJeUF0MTU1dEJDQzhVeUhmZGxvd3lmNFBwZWFYZ0JMUXVDcDM1dGxoWVFqY0ZuNDZia0EwNGZWU2luQnJHQQ?oc=5",
       "description": "CSE、日本企業に最適化された進化系EASMプラットフォーム「RiskSensor（リスクセンサー）」を2026年11月17日より販売開始&nbsp;&nbsp;Infoseek",
       "source": "Infoseek",
+      "publishedAt": "2026-11-19T08:00:00.000Z"
+    },
+    {
+      "title": "PHPに再度「致命的」な脆弱性、日本時間19日夜に修正版 先月分は悪用確認も - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1MTdURHIwWlF6WnM5MjBOQVlKa0h0UDJkYkR6NWNtSXFrams4UDF5b0dYbWplLWY0WENjNHFlZjZBTW5jNHgzLWJFdTZtNVRCNUtZ?oc=5",
+      "description": "PHPに再度「致命的」な脆弱性、日本時間19日夜に修正版 先月分は悪用確認も&nbsp;&nbsp;ビジネス+IT",
+      "source": "ビジネス+IT",
       "publishedAt": "2026-11-19T08:00:00.000Z"
     },
     {
@@ -102,7 +102,7 @@
     {
       "title": "アタックサーフェスマネジメント（ASM）とは何かを図解、専門家の製品選定のキモとは - ビジネス+IT",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtZmFvZDBlU05EakZiclhudjdDZEVtUEdUMWxHZjVObnhUd0dlZ1R1T1NmdkpUcjh4STVDdzdYZTFYQlJEU1NpWUhpRld0Um4tWlFR?oc=5",
-      "description": "アタックサーフェスマネジメント（ASM）とは何かを図解、専門家の製品選定のキモとは&nbsp;&nbsp;ビジネ���+IT",
+      "description": "アタックサーフェスマネジメント（ASM）とは何かを図解、専門家の製品選定のキモとは&nbsp;&nbsp;ビジネス+IT",
       "source": "ビジネス+IT",
       "publishedAt": "2026-11-06T08:00:00.000Z"
     }

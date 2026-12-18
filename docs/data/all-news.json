@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-18",
     "2026-12-17",
     "2026-12-16",
     "2026-12-14",
@@ -27,1321 +28,9 @@
     "2026-11-21",
     "2026-11-20",
     "2026-11-19",
-    "2026-11-18",
-    "2026-11-17"
+    "2026-11-18"
   ],
   "data": {
-    "2026-11-17": {
-      "date": "2026-11-17",
-      "generatedAt": "2026-11-17T04:01:07.875Z",
-      "stats": {
-        "new": 62,
-        "followup": 3,
-        "skipped": 18
-      },
-      "articles": [
-        {
-          "id": "security-1794887732261-0-0",
-          "title_en": "フューチャー、企業の脆弱性点検実施のための「公開サーバの自己確認ガイド」を無償公開 - PR TIMES",
-          "title": "フューチャー、企業の脆弱性点検実施のための「公開サーバの自己確認ガイド」を無償公開",
-          "summary": "フューチャー株式会社が企業向けに、公開サーバーの脆弱性を自社で点検するためのガイドラインを無償で提供開始しました。自社システムの安全性を確認し、適切なセキュリティ対策を講じるための支援を行います。",
-          "importance": "中",
-          "keywords": [
-            "フューチャー",
-            "脆弱性点検",
-            "自己確認ガイド"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "PR TIMES",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OdUVtMEktRHVzb0hZbVZSMGxNWHhmUVdMRHk1Y0NZVUVxSHhsUlBqVXhyRmNDZGJaeHpqZ0RRTlk5MnZwNDdfZmRhcDJUNktCMGR1bWRwQXdpd1dVY1hlNnB3RjFmblBGbkE?oc=5",
-          "publishedAt": "2026-11-17T02:00:02.000Z",
-          "topic": "security",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "security-1794887732261-0-1",
-          "title_en": "Windows 11にゼロデイ脆弱性「SignDrop」、一般ユーザーからSYSTEM権限に昇格の恐れ - マイナビニュース",
-          "title": "Windows 11にゼロデイ脆弱性「SignDrop」、一般ユーザーからSYSTEM権限に昇格の恐れ",
-          "summary": "Windows 11において、権限昇格を引き起こすゼロ���イ脆弱性「SignDrop」が報告されました。攻撃者に悪用された場合、一般ユーザー権限から最上位のSYSTEM権限へ昇格されるリスクがあります。",
-          "importance": "高",
-          "keywords": [
-            "Windows 11",
-            "ゼロデイ脆弱性",
-            "SignDrop"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "マイナビニュース",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAycjNabkpqU3puT3JocERyemtucFNwM2ZwR0Y1eVBlZzA5ajJ6TlhDMm5WcmxJOFdDb3JNeXdlNEdrSnJHeEZBdEpWU2hUby1OcUE5ekw0bk5KMkUzSVhNbjY4eDFaM0l4?oc=5",
-          "publishedAt": "2026-11-17T01:05:54.000Z",
-          "topic": "security",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "security-1794887732261-0-2",
-          "title_en": "セルバ、AIと専門エンジニアによる「AI脆弱性診断サービス」で対策を支援 - PR TIMES",
-          "title": "セルバ、AIと専門エンジニアによる「AI脆弱性診断サービス」で対策を支援",
-          "summary": "株式会社セルバがAI技術と専門エンジニアを組み合わせた新たな脆弱性診断サービスの提供を開始しました。併せて、ソースコードを外部に送信することなく脆弱性を発見する先進的なAI技術の動きも注目されています。",
-          "importance": "中",
-          "keywords": [
-            "セルバ",
-            "AI脆弱性診断",
-            "ソースコード解析"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "PR TIMES",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pSHVUWmprWE1aWnZkSW81YXNSQWtZUTFHU004R1FEWHEtTlRaemtKQnVTSVp0ckx0NDJ0NVpmNzIzZjJKZGFvYmNnRy1OTG04eWtTd1RoRDFXTjB0VzBBaVJaSUZQMDNCemc?oc=5",
-          "publishedAt": "2026-11-17T01:00:02.000Z",
-          "topic": "security",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "security-1794887732261-0-3",
-          "title_en": "「脆弱性の対象サーバがすぐにわかる」監視サービス「Amaterasu」提供開始 - PR TIMES",
-          "title": "「脆弱性の対象サーバがすぐにわかる」監視サービス「Amaterasu」提供開始",
-          "summary": "新たな脆弱性が発見された際に対象となる自社サーバーを迅速に特定できる監視サービス「Amaterasu」がリリースされました。管理者の負担を軽減し、迅速な対応を可能にします。",
-          "importance": "中",
-          "keywords": [
-            "脆弱性監視",
-            "Amaterasu",
-            "サーバー管��"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "PR TIMES",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsRkZ2NWkyVUNUZ2ZhNjM3UGJUZVEtd1FJNTR1YWRJLWNQeXFfUU1ZcHRsbjRnZjJqemFiSFVOYW9lVEREVEY1ajl1VE41OTFQR01HR3dHMHZNNkxmYzdtNHIxY3lxQjFNeXc?oc=5",
-          "publishedAt": "2026-11-17T01:00:02.000Z",
-          "topic": "security",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "security-1794887732261-0-4",
-          "title_en": "トレンドマイクロ「Apex One」に18件の脆弱性、権限昇格やエージェント停止のおそれ PHP2Shellにも対応-CVE-2026-111773~90 他|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-          "title": "トレンドマイクロ「Apex One」に18件の脆弱性、権限昇格やエージェント停止のおそれ",
-          "summary": "トレンドマイクロの統合セキュリティ製品「Apex One」において、合計18件の脆弱性が公表されました。権限昇格やセキュリティエージェントの停止といった影響を受ける可能性があり、アップデートの適用が推奨されています。",
-          "importance": "高",
-          "keywords": [
-            "トレンドマイクロ",
-            "Apex One",
-            "脆弱性"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "合同会社ロケットボーイズ",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdW9wNWRoSWExSmQtenFYOGoyd20wWFZnbGQycERWclF6ZWozeThQWEkyTHpxMlloZUNURlNSX0xxdHpPaXYxdnczYlNSRzh5UkRueVhQYVVtYlhkVUNDc1FIMXhESGdlbi02OWxoeDVkOFNtSm1KakRVbW8tS3RLX0JUQVhyOFdDZnpFd3dpV2puUGJ1MWdfcXBqY2ZpRGM1elFrZXhESWRYUGM?oc=5",
-          "publishedAt": "2026-11-17T00:25:26.000Z",
-          "topic": "security",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "security-1794887732261-0-5",
-          "title_en": "十文字学園女子大学へのサイバー攻撃、ランサムウェア グループ SafePayが犯行主張 セキュリティ対策Lab独自調査で学生情報や学内資料を確認 - 合同会社ロケットボーイズ",
-          "title": "十文字学園女子大学へのサイバー攻撃、ランサムウェアグループSafePayが犯行主張",
-          "summary": "十文字学園女子大学に対するサイバー攻撃被害について、ランサムウェアグループ「SafePay」が犯行声明を出しました。独自調査により、学生の個人情報や学内資料が外部へ漏えいした可能性が確認されています。",
-          "importance": "高",
-          "keywords": [
-            "十文字学園女子大学",
-            "ランサムウェア",
-            "SafePay"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "合同会社ロケットボーイズ",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZERNbzIxenEwa2dCRnNiT3FfMzg4dkxRdEdSbUdzT2lKbVVDUVczeTI0X2x0czRtOXZUc0hQbTRiVmMzNTRoQW1OMmlLa2hjOG5tZGhOQWpSSTRxMWVOUmFvT3c1NVprWUdUNkMyNTJKa1RHc3RKb204UTV5eGdGamRWWDBFNUdCS05kWHJGQ244dWpQQjVBNHE2N2dxM2pxYVE?oc=5",
-          "publishedAt": "2026-11-16T22:00:06.000Z",
-          "topic": "security",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "security-1794887732261-0-6",
-          "title_en": "エイコー、ランサムウェア被害を公表 11月9日に一部システムで不正アクセス確認、振込先変更を装う連絡に注意喚起 - 合同会社ロケットボーイズ",
-          "title": "エイコー、ランサムウェア被害を公表 一部システムで不正アクセスを確認",
-          "summary": "株式会社エイコーが一部システムへの不正アクセスおよびランサムウェア被害を発表しました。同社を騙り振込先の変更等を指示する偽連絡への注意喚起を行っています。",
-          "importance": "高",
-          "keywords": [
-            "エイコー",
-            "ランサムウェア",
-            "不正アクセス"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "合同会社ロケットボーイズ",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNblg5TDhLLUg0VXpvMVU3ejlpc2xJc2o0WUJFTjhHdDlDYzdkM0lGZHhOeTBlbjVjMExfTDNCaHJ0YTl3VXVwdG9fUUNTQ3JyQnFSU1Z0SWwwb09PTFl1c0dKRXNlRVNid3BWenF6QXBSdVZyOTFpUjVHTHRoUVpXN1dZRC13WEUzOWgyVmxIZzFQdGY0c2FTZk1iOGdmTGxvSkxXcEUwZ1U?oc=5",
-          "publishedAt": "2026-11-15T23:15:59.000Z",
-          "topic": "security",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "security-1794887732261-0-7",
-          "title_en": "広島ガス、電気契約情報約3,200件に漏えいのおそれ 両毛システムズへのランサムウェア攻撃で判明 - 合同会社ロケットボーイズ",
-          "title": "広島ガス、電気契約情報約3,200件漏えいの恐れ 両毛システムズへのランサムウェア攻撃で判明",
-          "summary": "広島ガスは、業務委託先である両毛システムズがランサムウェア攻撃を受けたことにより、電気契約情報約3,200件が漏えいした可能性があると発表しました。二次被害防止に向けた対応が進められています。",
-          "importance": "高",
-          "keywords": [
-            "広島ガス",
-            "個人情報漏えい",
-            "両毛システムズ"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "合同会社ロケットボーイズ",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa0Q3bWJDaFFwWU03SWtfMHlBc1N6TzRLSEwxVXpxNk1RWHdsS25VZmhsNGVKdUdCN19TN1QwY0hVV3BHUDdSdUVFYWl1UzJhWkRwem42VldfMWRXWndkZXJtNFBQMndQZGFGUnctcXhwdnNoNFpUbmxxa2lVTm1CeUZzYTkwX1VrSmh2N29kal93bk5vOWlWZTdWUnpUMmxRbFN5bVRwNUZvdw?oc=5",
-          "publishedAt": "2026-11-15T22:23:03.000Z",
-          "topic": "security",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "security-1794887786134-1-0",
-          "title_en": "“初めてのインシデント調査”に備えられる JPCERT/CCがチェックリストを無償公開 - ITmedia",
-          "title": "“初めてのインシデント調査”に備えられる JPCERT/CCがチェックリストを無償公開",
-          "summary": "JPCERT/CCが、組織が初めてセキュリティインシデント調査を行う際に活用できるチェックリストを無償で公開しました。体制構築や初動対応の手順を整理し、迅速な原因究明と被害拡大防止を支援することを目的としています。",
-          "importance": "中",
-          "keywords": [
-            "JPCERT/CC",
-            "インシデント調査",
-            "チェックリスト"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "ITmedia",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03S1JERVFKTG8xaGpNSzF6TGlTTFphaHhKSWl2V3JURnJULXg2SHYwX3dKaWc4SG50SHV6LTVsMl94R0FPTWMwc3RCY0d4SlhSMDMwU3JHNTdkRjI4cVgzaDktQXRjYi1YQnJlbndUc0hBYUpO?oc=5",
-          "publishedAt": "2026-11-14T22:00:00.000Z",
-          "topic": "security",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "vendor-1794887786135-1-1",
-          "title_en": "ヤグラ、AIトリアージとSIEM連携に対応するAI EDR「ヤグラEDR」を提供開始 - ニコニコニュース",
-          "title": "ヤグラ、AIトリアージとSIEM連携に対応するAI EDR「ヤグラEDR」を提供開始",
-          "summary": "ヤグラが、AIによる警告のトリアージ機能と既存SIEMとの���携に対応した「ヤグラEDR」の提供を開始しました。セキュリティ運用の負荷を軽減し、脅威の早期検知と対応の効率化を実現します。",
-          "importance": "中",
-          "keywords": [
-            "EDR",
-            "AIトリアージ",
-            "SIEM"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "ニコニコニュース",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UZ1A0LXBPYkMtek9FZW8zU1hsYlY2MnhQZHU0QkwzVTZGSzJ4R2lIU1VoS0JmZVpLaHg1N0ZlUktLdDFFQ2RlMko4UGp0M1JQN094X0ZFUzA1ZERZMG5BLU1tZDR2LUZ3?oc=5",
-          "publishedAt": "2026-11-17T02:00:26.000Z",
-          "topic": "vendor",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "vendor-1794887786135-1-3",
-          "title_en": "Cloudflare、AIエージェント向け軽量ブラウザ「Kitesurf」をオープンソースとして公開 - gihyo.jp",
-          "title": "Cloudflare、AIエージェント向け軽量ブラウザ「Kitesurf」をオープンソースとして公開",
-          "summary": "Cloudflareが、AIエージェントによるWeb自動化やデータ収集向けに設計された軽量ブラウザ「Kitesurf」をOSSとして公開しました。AIモデルが安全かつ効率的にWeb操作を行うための開発環境を提供します。",
-          "importance": "中",
-          "keywords": [
-            "Cloudflare",
-            "AIエージェント",
-            "オープン��ース"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "gihyo.jp",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQZ1VIRU9VQlV3MHktWjFaWmhLZFh4QlhkVTFDc01ZQ1U2alA4OFpiUGRWMFZ5UHJTVDRBbENCU0x2UlZxZlR6VWNwcGdOeEE1dzZpYkYyUFFVOTRlRFNNVW1B?oc=5",
-          "publishedAt": "2026-11-16T08:25:00.000Z",
-          "topic": "vendor",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "vendor-1794887786135-1-4",
-          "title_en": "Google、Microsoft、AWS、CloudflareがAI侵入テストツールARTEXの悪用を報告、FBIも注意喚起 - gihyo.jp",
-          "title": "Google、Microsoft、AWS、CloudflareがAI侵入テストツール「ARTEX」の悪用を報告、FBIも注意喚起",
-          "summary": "主要クラウド・ITベンダー4社が、AIを搭載した侵入テストツール「ARTEX」が攻撃者によって悪用されている実態を報告しました。これを受けてFBIも注意喚起を発出し、AIツールを用いた攻撃の高度化に警戒を呼びかけています。",
-          "importance": "高",
-          "keywords": [
-            "AI悪用",
-            "ARTEX",
-            "サイバー攻撃"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "gihyo.jp",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MeXQ4ek1mdXkyTmRtTlhpTkI0Y19FejRBdHhWRU16ZWI5TWFzR0sxbXVadjJSQUtHeVlSVkY2b3VkSWtsRmoxY1o2XzlROXZWWXFrOVJRTF9MbVBHbXVZX3BHSQ?oc=5",
-          "publishedAt": "2026-11-16T03:38:18.000Z",
-          "topic": "vendor",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "vendor-1794887786135-1-5",
-          "title_en": "「ブラウザー側で守る」というアプローチ--AIガバナンスを実効化する新潮流 - ZDNET Japan",
-          "title": "「ブラウザー側で守る」というアプローチ--AIガバナンスを実効化する新潮流",
-          "summary": "企業におけるAI利活用が進む中、Webブラウザ側でセキュリティとポリシーを制御する新たな手法が注目を集めています。シャドーAIの検知や機密情報の流出対策をブラウザレベルで実現するAIガバナンスの潮流を解説しています。",
-          "importance": "中",
-          "keywords": [
-            "AIガバナンス",
-            "ブラウザセキュリティ",
-            "シャドーAI"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "ZDNET Japan",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Mbm90elZ0cW5qd2xNMF9qb0tCWTBCWnZLcU1IODZhQ1BnUHBDWFhhdm1EbXUyTm5FRDFmX2lVTXIyaHg2S0JlckRmM1Y1NkVXWjFF?oc=5",
-          "publishedAt": "2026-11-10T23:00:00.000Z",
-          "topic": "vendor",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "vendor-1794887786135-1-6",
-          "title_en": "Cloudflare、Viteアプリの開発と展開をつなぐ「Void」をオープンソースで公開 - gihyo.jp",
-          "title": "Cloudflare、Viteアプリの開発と展開をつなぐ「Void」をオープンソースで公開",
-          "summary": "Cloudflareが、Vite基盤のWebア���リケーション開発とCloudflare環境へのデプロイをシームレスに統合するツール「Void」をオープンソース化しました。フロントエンド開発者のワークフロー構築を簡素化します。",
-          "importance": "中",
-          "keywords": [
-            "Cloudflare",
-            "Vite",
-            "オープンソース"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "gihyo.jp",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YQTBDNEtxUVNIVmVuSWJ5SEhlT2RxdXVlV2Fyd2VSdXZDZm1vTnJ1TUhDZ3NjV013TTQ4ZWdHV0h3blA1SHBmSnFTNDVTdw?oc=5",
-          "publishedAt": "2026-10-16T07:00:00.000Z",
-          "topic": "vendor",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "vendor-1794887786135-1-7",
-          "title_en": "ServiceNowが「セキュリティ企業」になる理由 大型買収の裏にある勝算 - ITmedia",
-          "title": "ServiceNowが「セキュリティ企業」になる理由 大型買収の裏にある勝算",
-          "summary": "ITサービス管理大手のServiceNowが、大型買収を通じてセキュリティ事業を急速に強化している背景を解説しています。IT運用基盤とセキュリティ運用の一元化により、市場での差別化と更なる成長を目指す戦略が背景にあります。",
-          "importance": "中",
-          "keywords": [
-            "ServiceNow",
-            "M&A",
-            "企業戦略"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "ITmedia",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Jc1lXb3AwbHluaEVfbkdEZlllY3FTeG5wME5GWi0zdzFFaENYOUoxZDMwTjdMN3E2bWNUZnpKRy1mcHVBODZNVktPaFphYUtQUy1nZnc3Q1JkSU9LeTJNMmhxeXdZVzVKeC1CS3FBQzRZdGwt?oc=5",
-          "publishedAt": "2026-09-07T07:00:00.000Z",
-          "topic": "vendor",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "vendor-1794887837115-2-0",
-          "title_en": "2026年Gartner️®️ ️SASE/SSEのMagic Quadrantのリーダー - Zscaler",
-          "title": "2026年Gartner SASE/SSEのMagic QuadrantでZscalerがリーダーに選出",
-          "summary": "Zscalerが2026年のGartner® SASE/SSE Magic Quadrantにおいてリーダーに選出されました。同社のSASEおよびSSE分野における市場での優位性と高い技術評価が示されています。",
-          "importance": "中",
-          "keywords": [
-            "SASE",
-            "SSE",
-            "Zscaler"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "Zscaler",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yeVVHOXRkVm83d2tkMWU5dHhCV18wYjFZRHR1R0NQLUl5aTNBanpyeW1RV3gzM0lsRW5nRHNWdUs2VkNXR1VMNXVwd0ZFQ1A4aUMyUFJHRzFORGZzSzdER1gyeUZYR1lrT1E?oc=5",
-          "publishedAt": "2026-08-04T20:15:29.000Z",
-          "topic": "vendor",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "vendor-1794887837115-2-1",
-          "title_en": "ソフトバンク 、Cato Networks の SASE ソリューション「Cato SASE Platform」取り扱い開始 1枚目の写真・画像 - ScanNetSecurity",
-          "title": "ソフトバンク、Cato NetworksのSASEソリューション「Cato SASE Platform」の取り扱いを開始",
-          "summary": "ソフトバンクがCato Networksの提供するSASEソリューション「Cato SASE Platform」の販売を開始しました。これにより、企業のクラウドシフトやリモート��ーク環境におけるネットワークとセキュリティの一体化を支援します。",
-          "importance": "中",
-          "keywords": [
-            "ソフトバンク",
-            "SASE",
-            "Cato Networks"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "ScanNetSecurity",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBEdUNZMkdQZnc4NjJoS3ViaFpaaFR6UHdTbUZiSE80T3ZlVHczb2lXSzNWMm9YdS1GbGVBRmpqaTVRQzNpN09mOElSNG45MWlvblBBS18ybHo0YUJxY2ItTk1lNEhKTkpIVmdkdWNVVldVTmpFT2FTQnVn?oc=5",
-          "publishedAt": "2026-03-25T07:00:00.000Z",
-          "topic": "vendor",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "asm-1794887837115-2-2",
-          "title_en": "「脆弱性の対象サーバがすぐにわかる」監視サービス「Amaterasu」提供開始 - Infoseek",
-          "title": "脆弱性の対象サーバーを迅速に特定する監視サービス「Amaterasu」が提供開始",
-          "summary": "脆弱性が存在する対象サーバーを素早く特定できる新しい監視サービス「Amaterasu」の提供が開始されました。企業のシステム運用におけるセキュリティリスクの迅速な把握と対策立案をサポートします。",
-          "importance": "中",
-          "keywords": [
-            "脆弱性管理",
-            "監視サービス",
-            "Amaterasu"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "Infoseek",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VT21MSW82V0Jnc1J5Uk94bVIzZnVqVnRqZzFKTnowMGJNaHFKdko1V3pHQ3N1UURROURxNXBicVg4MUZYV0N5WUZpNUNlZDQwTno3SWdSMlhwZ2U4N0VnbFk0amRnb1lKd0tTSk1UUE8zZw?oc=5",
-          "publishedAt": "2026-11-17T02:15:39.000Z",
-          "topic": "asm",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "asm-1794887837115-2-3",
-          "title_en": "日立、防御・運用の実践知とフロンティアAIを活用した「ソースコードセキュリティ診断」「ペネトレーションテスト」を提供 - クラウド Watch",
-          "title": "日立、フロンティアAIを活用した「ソースコードセキュリティ診断」と「ペネトレーションテスト」を提供開始",
-          "summary": "日立が防御・運用の実践的知見とフロンティアAIを組み合わせたセキュリティ診断サービスの提供を開始しました。ソースコードの診断やペネトレーションテストを通じて、高度化するサイバー攻撃への対応力を強化します。",
-          "importance": "中",
-          "keywords": [
-            "��立",
-            "AI",
-            "ペネトレーションテスト"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "クラウド Watch",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ieWZOSWZEZ0NCUFBWNjFMTWRBWko5UldGUGF1Y2JLd1l1VEZLNkhmaDVzckNQUTF2U0tlcjduZEl5ZmE4Wm91S3BYejJ4aWh0TExsQU5uVWw1VDFZTlFuSFZuc2RwWHc?oc=5",
-          "publishedAt": "2026-11-16T03:30:00.000Z",
-          "topic": "asm",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "asm-1794887837115-2-6",
-          "title_en": "政府・関係機関による不正アクセスへの注意喚起を受け、Securify「外部公開システム 点検プラン」の無償提供を開始 - PR TIMES",
-          "title": "不正アクセス注意喚起を受け、Securifyが「外部���開システム 点検プラン」の無償提供を開始",
-          "summary": "政府や関係機関による不正アクセスへの注意喚起を受け、Securifyが「外部公開システム 点検プラン」の無償提供を開始しました。外部に公開されているシステムの安全性を迅速に確認し、被害の発生を未然に防ぐことを目指しています。",
-          "importance": "中",
-          "keywords": [
-            "Securify",
-            "不正アクセス",
-            "脆弱性診断"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "PR TIMES",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYV1dkLWowbDhOdnA0ZFJZQmozVTdqS1JzeG1HYnIwR1ZMc2JnY2Z6b1l1YkR5UE0wbWxzTGV5aXhVU29lTS1meDAwTUZUcWVNMkNieXF3NFZZVjNmeFI1Z2hUVExtaHAxYmc?oc=5",
-          "publishedAt": "2026-10-23T07:00:00.000Z",
-          "topic": "asm",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "asm-1794887886433-3-0",
-          "title_en": "Tenable、エクスポージャー管理「Tenable One」でAIセキュリティ＆運用自動化が可能に - EnterpriseZine",
-          "title": "Tenable、エクスポージャー管理「Tenable One」でAIセキュリティと運用自動化を実現",
-          "summary": "Tenableが提供するエクスポージャー管理プラットフォーム「Tenable One」において、AIを活用したセキュリティ機能と運用自動化が導入されました。これにより、サイバーリスクの早期発見とセキュリティ運用の大幅な効率化が期待されます。",
-          "importance": "中",
-          "keywords": [
-            "エクスポージャー管理",
-            "AIセキュリティ",
-            "運用自動化"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "EnterpriseZine",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oOC1tVnVtbGE1NzJ6NWNPRlpOemx2U2ZRajhnSWJ0NGRHZ2VuTXpMdE1VVlJWOUFGenZneFI1bHJsTk96N0xPZUoydHpCYlNuUkl3OHpR?oc=5",
-          "publishedAt": "2026-09-29T07:00:00.000Z",
-          "topic": "asm",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "asm-1794887886433-3-1",
-          "title_en": "脆弱性やシャドーITを見逃さない！ 注目のセキュリティサービス「アタックサーフェスマネジメント」（ASM）とは[Sponsored] - INTERNET Watch",
-          "title": "脆弱性やシャドーITを見逃さない！ 注目のセキュリティサービス「アタックサーフェスマネジメント」（ASM）とは",
-          "summary": "企業のIT環境において、管理漏れの脆弱性や把握できていないシャドーITを把握・管理する「アタックサーフェスマネジメント（ASM）」について解説しています。外部から見える攻撃対象領域を可視化し、サイバー攻撃のリスクを軽減するアプローチとして注目されています。",
-          "importance": "中",
-          "keywords": [
-            "アタックサーフェスマネジメント",
-            "脆弱性管理",
-            "シャドーIT"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "INTERNET Watch",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rRXllOGJVNExvNHYzWTl0U1lwTFVLbm9FYWppU054U0toSVFsUEM4YUNILXRSVFg4TzdfYnl5XzBzUnBGU3dHUUpFcWJIQWp5RTJ6U3VXVEtLOEhRaURJeWlwYldSajM3V1hzWTNQdllGeGhxS0E4?oc=5",
-          "publishedAt": "2026-09-08T07:00:00.000Z",
-          "topic": "asm",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "asm-1794887886433-3-2",
-          "title_en": "「プロテクティブDNS」ベンダーのInfoblox、外部攻撃対象領域管理（EASM）領域に参入 - INTERNET Watch",
-          "title": "プロテクティブDNSベンダーのInfoblox、外部攻撃対象領域管理（EASM）市場に参入",
-          "summary": "プロテクティブDNSソリューションを提供するInfobloxが、外部攻撃対象領域管理（EASM）領域への参入を発表しました。自社のセキュリティポートフォリオを強化し、企業が把握しきれていない組織外部のセキュリティリスク管理を支援します。",
-          "importance": "中",
-          "keywords": [
-            "プロテクティブDNS",
-            "外部攻撃対象領域管理",
-            "Infoblox"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "INTERNET Watch",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kNlF5QTQ3YmZpdEEyVUUwbFp4LWcyaHRhZUo4Vk9WeWZhZ2JROVMta0RsQmhUbmdwOWtxb0xhRHdySlBKMFZJWmg0SzB0M25xUDFJOHlKWVEydFBnZkVZdTFzUXowaktTemJr?oc=5",
-          "publishedAt": "2026-07-31T07:00:00.000Z",
-          "topic": "asm",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "asm-1794887886433-3-3",
-          "title_en": "KELA、AIを活用したCTEMプラットフォーム製品群を国内発表 - マイナビニュース",
-          "title": "KELA、AIを活用したCTEMプラットフォーム製品群を日本国内で発表",
-          "summary": "サイバー脅威インテリジェンス企業KELAが、AIを活用した継続的な脅威��出管理（CTEM）プラットフォーム製品群の国内提供を開始しました。組織のサイバー脅威に対する露出状況を継続的に監視・評価し、事前予防的なセキュリティ対策を実現します。",
-          "importance": "中",
-          "keywords": [
-            "KELA",
-            "CTEM",
-            "AIセキュリティ"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "マイナビニュース",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaTmRtUTJmTk9vOFU4c2ZkR1ROZ1BIOGNWeExvY053OEtLNF9mUVdDNVNSQUtFcG1NU2JXMUlzQ1JsRXZlQ3ItNDlBVmlwUlRNeVVkSTlOa0s0MUVzSHZ0blMyYkZzeVVY?oc=5",
-          "publishedAt": "2026-07-29T07:00:00.000Z",
-          "topic": "asm",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "ai-1794887886433-3-4",
-          "title_en": "GPUサーバーオンプレミス導入で加速するクリエイティブ×機械学習の創作支援機能研究｜ペイントアプリ「CLIP STUDIO PAINT」を手がけるセルシスの挑戦 - NTTPCコミュニケーションズ",
-          "title": "GPUサーバーのオンプレミス導入で加速する「CLIP STUDIO PAINT」セルシスのクリエイティブ×機械学習の挑戦",
-          "summary": "ペイントソフト「CLIP STUDIO PAINT」を手がけるセルシスが、GPUサーバーをオンプレミス環境に導入した取り組みを紹介しています。機械学習を活用した創作支援機能の研究・開発を加速させ、クリエイターの利便性向上を目指しています。",
-          "importance": "中",
-          "keywords": [
-            "GPUサーバー",
-            "機械学習",
-            "クリエイティブ支援"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "NTTPCコミュニケーションズ",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fNlppSldGckdIWW5vS19wVlI2QXlmQlc2SlE4Qmw1c3dOR2J6NVE5QkFLN0dYdzdyZ0Y0VHRlQU5FUzBOOTJNWmRQek12eTJUaTViczc3dk1zaG1MQkVKb0dxQzE?oc=5",
-          "publishedAt": "2026-04-20T07:00:00.000Z",
-          "topic": "ai",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "ai-1794887886433-3-7",
-          "title_en": "新たなシミュレーション技術 「サロゲートモデル」 を一から学ぶ ― 科学・社会シミュレーションで活用広がる - 東京エレクトロン株式会社",
-          "title": "新たなシミュレーション技術「サロゲートモデル」を一から学ぶ ― 科学・社会シミュレーションで活用拡大",
-          "summary": "計算負荷の高いシミュレーションを高速化する新たな機械学習技術「サロゲートモデル」の基礎知識を解説しています。科学研究や社会課題の分析など、幅広い分野でシミュレーションの効率化に貢献しています。",
-          "importance": "中",
-          "keywords": [
-            "サロゲートモデル",
-            "シミュレーション",
-            "機械学習"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "東京エレクトロン株式会社",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxZWZCWDRXZVpySE1rcEJqemtJTE9QS0R3MzM0VVNUeEZ3LVNKZG80M09pVGQxTk4xc2FKQlBBU1NMc0RVandSYkd1WVlyRXhSTGJpTm5GNlFqOXp1YXBnaEJOb3hrQQ?oc=5",
-          "publishedAt": "2025-03-01T08:00:00.000Z",
-          "topic": "ai",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "ai-1794887915552-4-2",
-          "title_en": "“社会に受け入れられる”AI開発のための「AI品質保証」｜DRIVEN BASE（ドリブンベース）- デンソー - DENSO Global",
-          "title": "“社会に受け入れられる”AI開発のための「AI品質保証」｜DRIVEN BASE - デンソー",
-          "summary": "社会に信頼され受け入れられるAI開発を目指し、デンソーが推進する「AI品質保証」の取り組みを紹介しています。AIシステムの安全性と高品質を確保するための重要性について解説しています。",
-          "importance": "中",
-          "keywords": [
-            "AI品質保証",
-            "デンソー",
-            "AI開発"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "DENSO Global",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EVDg2Ql81MVVrdzNFR1I2c3lYWFFSbk5NZmtfNkFQb04tdGdjY2xJT2s0ZmxiaWtNUjVETWdpdjV1ZUlpcjFCMWpfbmkwR3NzYWFLTDEtb1ctZFNoTWdPcUpXMTZSV1ZNcXZLNEVEaTBubV82R1lLM1FKTDJUQQ?oc=5",
-          "publishedAt": "2024-07-25T07:00:00.000Z",
-          "topic": "ai",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "cloud-1794887915552-4-5",
-          "title_en": "Google Antigravity、クラウド上でAIエージェントが働く「リモートエージェント」機能を搭載。就業時間外でもAIエージェントは働き続ける - Publickey",
-          "title": "Google Antigravity、クラウド上でAIエージェントが働く「リモートエージェント」機能を搭載 - Publickey",
-          "summary": "Google Antigravityに、クラウド上でAIエージェントが自律的に稼働する「リモートエージェント」機能が搭載されました。人間の就業時間外であってもAIがタスクを処理し続けることが可能になります。",
-          "importance": "中",
-          "keywords": [
-            "Google Antigravity",
-            "AIエージェント",
-            "リモートエージェント"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "Publickey",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tX3dVU1JMMktFQUxqVGRWd0U5Um9TX2hiclMzYnZCT3JSZGZ5RUxobTJqZVp5VWxXVDRDb2gwcDVRTnlmZ0l6U1FTMHhuNzRqa095aC1VX3hqZnhXbE1YZmxiNzF6VDE1eFAteVln?oc=5",
-          "publishedAt": "2026-11-12T14:10:36.000Z",
-          "topic": "cloud",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "cloud-1794887915552-4-7",
-          "title_en": "データエージェントの新機能: AI ワークフローの強化 - Google Cloud",
-          "title": "データエージェントの新機能: AI ワークフローの強化 - Google Cloud",
-          "summary": "Google Cloudのデータエージェントに機能追加が行われ、AIワークフロー全体の強化が図られました。データ処理と分析の自動化がさらに加速し、業務プロセスの効率化を実現します。",
-          "importance": "中",
-          "keywords": [
-            "Google Cloud",
-            "データエージェント",
-            "AIワークフロー"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "Google Cloud",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd1lTV090amxnb1lSN0JuOWNNZGRsWWJNbm91c2Z6V2xhaG80eHdOUnQ1TGo1TG1FbDNMNUdGeVd1S2UwcWpuT1dyYmh6eHlvSFo5c19iSWtQbVZoWW5acVBfb1BYck9DXzJiWFAwNGhkZ0wwbURSMEl0SUNpcnVPOTVQaHBVWVV5cW84NkIwVGx4Q0dKSllCb1ZJTl9kaE9ubjA0aw?oc=5",
-          "publishedAt": "2026-06-23T07:00:00.000Z",
-          "topic": "cloud",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "cloud-1794887954938-5-0",
-          "title_en": "Managed Service for Apache Spark クラスタの新機能 - Google Cloud",
-          "title": "Google CloudのManaged Service for Apache Sparkクラスタに新機能が追加",
-          "summary": "Google Cloudは、Managed Service for Apache Sparkクラスタ向けに最新機能を発表しました。これにより、ビッグデータ処理やデータ分析基盤のパフォーマンス向上と運用効率化が図られます。",
-          "importance": "中",
-          "keywords": [
-            "Google Cloud",
-            "Apache Spark",
-            "ビッグデータ"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "Google Cloud",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb1NoWXpueGZvVS14RFc3VFRHRjhMUmFqc2pXLXFkeWJQX2dzV002dDJrUHZTMTV2TTFyeUl5RmZ5SDE3QlVmaDZ4dXhxZmZuYWN0RXhDQ3ZhbTdvejVEb1hZMWpVeDlBOHRSLTJZN0RmTW1jZ2RURjFKYUgwNTRJZEdqSTFHa3lBOWJBTF9ObWlGNkJZUzhybDdPRXRaeDZMSmZ3VVFRS25EMzJyanhFYnUwS3Q?oc=5",
-          "publishedAt": "2026-06-17T07:00:00.000Z",
-          "topic": "cloud",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "cloud-1794887954938-5-1",
-          "title_en": "AWS、他クラウドと500Mbpsまでの接続が無料に。AWS Interconnect - multicloudに無料枠が登場 - Publickey",
-          "title": "AWS、他クラウドとの接続が500Mbpsまで無料になる「AWS Interconnect - multicloud」の無料枠を発表",
-          "summary": "AWSは、他社クラウドと閉域網接続する「AWS Interconnect - multicloud」において500Mbpsまでの無料枠を提供開始しました。���れによりマルチクラウド構成を運用する企業データ連携のコスト削減が期待されます。",
-          "importance": "中",
-          "keywords": [
-            "AWS",
-            "マルチクラウド",
-            "ネットワーク"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "Publickey",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYW1YYnpzQkpPaFdBRFJ5WDBkb2lsUHRfUG1keUhweFVCWUNhNFZ3b1c1ZFNJVjBGY2pEbkw3MFcwSUtLbkF6ZkpmMW1ZTjFIRVFLTkFkbm5JbEZFcFBpVV84UkZ3ZXV0eHZWb1RIcEI4QUlSZENwRkFJYWhEUlZoclhzeUE?oc=5",
-          "publishedAt": "2026-06-01T07:00:00.000Z",
-          "topic": "cloud",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "cloud-1794887954938-5-2",
-          "title_en": "AWS、Oracle Cloudと閉域網で直結する「AWS Interconnect-multicloud」新機能をプレビュー Google Cloudとの接続に続き - ITmedia",
-          "title": "AWS、Oracle Cloudと閉域網で直結する「AWS Interconnect-multicloud」の新機能をプレビュー公開",
-          "summary": "AWSは、Google Cloudに続きOracle Cloudとも閉域網で直接接続可能な新機能をプレビュー公開しました。クラウド間の相互接続性をさらに拡大し、マルチクラウド環境でのシステム連携を促進します。",
-          "importance": "中",
-          "keywords": [
-            "AWS",
-            "Oracle Cloud",
-            "マルチクラウド"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "ITmedia",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RRHl6VGQ4Z1lOekdobkZTSjFLTGZVeDFOZWRyVGduWE5rX01wZ3AwM0VJcDdFYl84SXh4eGdtUUx4Q05LeFdtSExEdXROZG81Z1QzckY2c1JJYW1lNXRjSFo3OWtkbXo1eHp5Ug?oc=5",
-          "publishedAt": "2026-05-18T07:00:00.000Z",
-          "topic": "cloud",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "network-1794887954938-5-5",
-          "title_en": "Palo Alto Networks Sank Nearly 10% in a Day. Arora Still Sees AI as “Durable Tailwinds” - TIKR.com",
-          "title": "パロアルトネットワークスの株価が一時10%急落、CEOはAIを成長の「強力な追い風」と主張",
-          "summary": "パロアルトネットワークスの株価が1日で約10%急落したものの、ニケシュ・アロラCEOはAI需要を持続的な成長要因として肯定的な見解を示しました。同社はAI技術を取り入れたセキュリティソリューションの展開を加速させています。",
-          "importance": "中",
-          "keywords": [
-            "パロアルトネットワークス",
-            "株価",
-            "AI"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "TIKR.com",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZGlJYXFZWjA2WWVaYThvYWtYTUE2ajJLMWNmdFdMQ2FNcmFKaWZLQlFiTzBYV25IanJrcTEwbDhRZmpnYVc1Y3pPZXNqU0cyQ0NoNml2ckI5ajY0ZXZpR0ppWTJhRWJUS3I5ZXB2dmFSNU42MFpscV9vTkRoTnEzVk1RbjQ3YWVQWEdQQXlHVXZGdFViVjRqTXpBck9hak5KTGQ2TmhLM0dxWkpJYkZWM09R?oc=5",
-          "publishedAt": "2026-11-14T20:28:48.000Z",
-          "topic": "network",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "network-1794887954938-5-6",
-          "title_en": "AI時代の「時間との戦い」に挑むテクマトリックス Palo Alto Networks製品を自社で使い倒した知見で販売パートナーを支援 - ITmedia",
-          "title": "AI時代の迅速な対応へ：テクマトリックスが自社運用の知見でPalo Alto Networks販売パートナーを支援",
-          "summary": "テクマトリックスは、自社環境でPalo Alto Networks製品を活用・検証したノウハウをもとに販売パートナーの支援を展開しています。AI活用によって高��化するサイバー脅威に対応するため、実践的な運用の知見を提供します。",
-          "importance": "中",
-          "keywords": [
-            "テクマトリックス",
-            "Palo Alto Networks",
-            "セキュリティ"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "ITmedia",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MU0xGUVQ2c2hHMmlXSG5hZ1h3VHhNSE5ld2k5aTV6NVV1OUMwdFQ5bFU2aDhYMzFsajBhTmlwSzd6RnBsMS0yTnhhOGpDdEYtX2Y1MXhXVEVEaWt5S3FqSFNuOExSVElDYWJGemQ5akZPQQ?oc=5",
-          "publishedAt": "2026-11-13T01:00:00.000Z",
-          "topic": "network",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "network-1794887954938-5-7",
-          "title_en": "PHP2ShellでPalo Alto製ファイアウォール24台と管理サーバーが侵害 WordPressでは約7.8万件の攻撃試行も侵害未確認 - 合同会社ロケットボーイズ",
-          "title": "PHP2Shell攻撃によりPalo Alto製ファイアウォール24台と管理サーバーが侵害される被害が発生",
-          "summary": "PHP2Shellを利用した攻撃により、Palo Alto Networks製のファイアウォール24台および管理サーバーが侵害されたことが判明しました。なお、同WordPress環境へも約7.8万件の攻撃が試行されたものの侵害は未確認とされています。",
-          "importance": "高",
-          "keywords": [
-            "Palo Alto Networks",
-            "サイバー攻撃",
-            "ファイアウォール"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "合同会社ロケットボーイズ",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRXQ0UWZtMFBIM2JnYTQ4ZkxDOERmSnh5RWY4eFpkT29waERtakdHVTd0dzhqeFgtS3Z3WWdreUxNUm5tOHA0alpnZ25DbDh4VWNBVm44WEpONzhZTEpPeDFOd1pCd0tXU1dWVzJkWkVFTExnVU5EcjI4ancxMlh4XzdlbHRSZTRoSkRiSW1Ba0J5TkgwdGU0ZTJkNV9nSVBoYlAxNk10N1I?oc=5",
-          "publishedAt": "2026-11-04T08:00:00.000Z",
-          "topic": "network",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "network-1794887989569-6-0",
-          "title_en": "Palo Alto NetworksのPAN-OS・PanoramaもPHP重大脆弱性「php2shell」の影響対象に、管理画面へのアクセス制限を推奨 - 合同会社ロケットボーイズ",
-          "title": "Palo Alto NetworksのPAN-OS・PanoramaもPHP重大脆弱性「php2shell」の影響対象に、管理画面へのアクセス制限を推奨",
-          "summary": "Palo Alto NetworksのPAN-OSおよびPanoramaが、PHPの重大な脆弱性「php2shell」の影響を受けることが明らかになりました。被害を防ぐため、管理画面へのアクセス制限を実施することが推奨されています。",
-          "importance": "高",
-          "keywords": [
-            "Palo Alto Networks",
-            "PAN-OS",
-            "脆弱性"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "合同会社ロケットボーイズ",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNazBYczBqQndMZ0VhYjFURTNDcjZQNFVPMTBVbU1zTjRESmhoTzZsUEF6c3VYa1BhM0NWaW5MYjRLcXhRZHlvU0hYeFYtRXRpMTBENUtSb0k0Vm1nbkpyYU1pTVJZcjdnRnFMQUViS01LTGlBUEE5OEQ4WVcwZTFnZ25TcXNWeUN6Z2djdTdrem5WZ3R3eVRn?oc=5",
-          "publishedAt": "2026-10-22T07:00:00.000Z",
-          "topic": "network",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "network-1794887989569-6-1",
-          "title_en": "Palo Alto NetworksのPAシリーズが「JC-STAR Level 1」を取得：日本市場におけるIoT・ネットワークセキュリティ要件への準拠 - Palo Alto Networks",
-          "title": "Palo Alto NetworksのPAシリーズが「JC-STAR Level 1」を取得：日本市場におけるIoT・ネットワークセキュリティ要件への準拠",
-          "summary": "Palo Alto NetworksのPAシリーズが、日本のセキュリティ基準である「JC-STAR Level 1」を取得しました。これにより、日本国内におけるIoTおよびネットワークセキュリティの要件への準拠が実証されました。",
-          "importance": "中",
-          "keywords": [
-            "Palo Alto Networks",
-            "PAシリーズ",
-            "JC-STAR"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "Palo Alto Networks",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYWlOUWVDV1U3OThiaGYyWlNWdC1MbUh0U2RTUW41M2M4Zi1tU2VPb3Fud3dyaVdkbVQ1TzIyZUpMTUY0VVFPSEg2VV9lNmp0Zl9RNUxwYkU1R2xwUlJSNDUyb0xGVVJteFRyaEc1aHdxZVJLdUJTMlV4M1NYY3FJQ2g5NVRKQndFQkFaV2hGSEVZUnBO?oc=5",
-          "publishedAt": "2026-10-20T08:12:09.000Z",
-          "topic": "network",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "network-1794887989569-6-2",
-          "title_en": "Palo Alto Networks「PAN-OS」にroot権限でコード実行される脆弱性、サイバー攻撃で悪用確認―CVE-2026-0322 - 合同会社ロケットボーイズ",
-          "title": "Palo Alto Networks「PAN-OS」にroot権限でコード実行される脆弱性、サイバー攻撃で悪用確認―CVE-2026-0322",
-          "summary": "Palo Alto Networksの「PAN-OS」に、root権限でコードが実行される重大な脆弱性（CVE-2026-0322）が発見されました。すでに実際のサイバー攻撃において悪用が確認されているため、迅速な対応が求められます。",
-          "importance": "高",
-          "keywords": [
-            "PAN-OS",
-            "脆弱性",
-            "CVE-2026-0322"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "合同会社ロケットボーイズ",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTjJUdVpUZEpKUlBDYTg1WWZXREM2YldHbWg3WnhVWFRIaXB3bTQ1NW9TMDJjaWlaaWZXZUlGWjdFV1NyWmEzNnhwMVVKV0EzM1FqczRuRmp4OC1Ta2QzcnA5dDVMRlVKSVh2NlYxWTgtRHJOeU8zYnFXVzJIRDJoOEpVRlBDblA4RVFwajhqbng0RHlzRi1xbA?oc=5",
-          "publishedAt": "2026-10-15T07:00:00.000Z",
-          "topic": "network",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "network-1794887989569-6-3",
-          "title_en": "Palo Alto Networks、PAN-OSの脆弱性 CVE-2026-0310を修正 PA-Seriesで未認証root RCE、VM-SeriesはDoS - 合同会社ロケットボーイズ",
-          "title": "Palo Alto Networks、PAN-OSの脆弱性 CVE-2026-0310を修正 PA-Seriesで未認証root RCE、VM-SeriesはDoS",
-          "summary": "Palo Alto Networksは、PAN-OSにおける脆弱性「CVE-2026-0310」の修正情報を公開しました。PAシリーズでは未認証でroot権限のリモートコード実行、VMシリーズではDoS状態を引き起こすリスクがあります。",
-          "importance": "高",
-          "keywords": [
-            "PAN-OS",
-            "CVE-2026-0310",
-            "リモートコード実行"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "合同会社ロケットボーイズ",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMjZDLUFqelRkZHpiM2JOWlRiSm5MNGdfLWtjS1I5NW53M3dqcmVJUHhJMmtuc1A1TS1abDRSN0RGU201UmM2QkttQlFxY3FSRjVKY0N5UXoxc3JPYTlRY2JMNkp2RHNwNVBLSU95U0ZFWEp4UEU4YjNIZnduSVlPd29RaGhGLTAtWnpVQWtiRQ?oc=5",
-          "publishedAt": "2026-09-11T07:00:00.000Z",
-          "topic": "network",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "network-1794887989569-6-4",
-          "title_en": "Palo Alto「ハッキング被害の大半、基本的なセキュリティ設定の不備が原因」 - BigGo ファイナンス",
-          "title": "Palo Alto「ハッキング被害の大半、基本的なセキュリティ設定の不備が原因」",
-          "summary": "Palo Alto Networksは、発生しているハッキング被害の多くが基本的なセキュリティ設定の不備によるものだと指摘しました。高度な攻撃だけでなく、社内の基盤設定の見直しとセキュリティ徹底が重要であると呼びかけています。",
-          "importance": "中",
-          "keywords": [
-            "Palo Alto Networks",
-            "ハッキング被害",
-            "セキュリティ設定"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "BigGo ファイナンス",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kZTdSS19fTlkzY25fSzlFdFZOTVNXTzRLeTdNUDZQR0FXa25SMjdMRjNiSDR3WjN3VEVRSkpCMldySjc1N19yZjdEZ3VUY0FwaHROSGhYdWJsdDA3TW5FbkhMTGtYT1VFd2RocXBiXzQ4S2c2?oc=5",
-          "publishedAt": "2026-06-30T07:00:00.000Z",
-          "topic": "network",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "network-1794887989569-6-5",
-          "title_en": "Palo Alto Networks PAN-OSの脆弱性が公開4日後にサイバー攻撃に悪用(CVE-2026-0257) - 合同会社ロケットボーイズ",
-          "title": "Palo Alto Networks PAN-OSの脆弱性が公開4日後にサイバー攻撃に悪用(CVE-2026-0257)",
-          "summary": "Palo Alto NetworksのPAN-OSに関する脆弱性（CVE-2026-0257）が、公開からわずか4日後に実際のサイバー攻撃で悪用されたことが判明しました。対象製品を利用する組織は早期の修正プログラム適用が必要です。",
-          "importance": "高",
-          "keywords": [
-            "PAN-OS",
-            "CVE-2026-0257",
-            "サイバー攻撃"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "合同会社ロケットボーイズ",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc0JtZ2lQV2FMSEFXWGpYaGRvQ1JCTm9tdTVhRzRkWjNZMzctTFFWeUlhT3VGQ0pBN0xkWUQzd1V5OEYtSkRaR1p4WFdCZWZhaWlMQXF4TFgxQkl5cHRla1ZnS0VPd2prZmV4WVRBWmdQZS1VZFlULUlkRlYwQUNQaU1zTk1rdTJYNmNUSWxVMlpMRE9URW1acQ?oc=5",
-          "publishedAt": "2026-06-04T07:00:00.000Z",
-          "topic": "network",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "network-1794887989569-6-6",
-          "title_en": "Palo Alto Networks PAN-OSのGlobalProtect 認証回避 脆弱性 CVE-2026-0257がサイバー攻撃に確認 - 合同会社ロケットボーイズ",
-          "title": "Palo Alto Networks PAN-OSのGlobalProtect 認証回避 脆弱性 CVE-2026-0257がサイバー攻撃で確認",
-          "summary": "PAN-OSのGlobalProtect機能におい��、認証を回避される脆弱性（CVE-2026-0257）が攻撃に使用されていることが確認されました。認証機能の突破につながる危険性があるため注意が必要です。",
-          "importance": "高",
-          "keywords": [
-            "GlobalProtect",
-            "認証回避",
-            "CVE-2026-0257"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "合同会社ロケットボーイズ",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV1hzQ00wNVYzQnZieVJ6LVRwa2w4R2lzeHZBelRfRkJzbkxjTmg3d21WdmpmQ0FhVzVhdS1YTE5neDlLWEd3WGZZQUdPV0MtR2pfSkIwaWhFM3VwY3FDNzN0RjFGaFZSLUpleTdsX01vTHBIT1JMcEpialFibHdMUS1ob0lsQ1RpUEc1RkJENmFGMXhyN1FqMHFZTk9TWmhRZU9fUTZ5N1A?oc=5",
-          "publishedAt": "2026-06-01T07:00:00.000Z",
-          "topic": "network",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "enterprise-1794888037206-7-0",
-          "title_en": "HENNGE One、メールDXプラットフォーム「yaritori」とSSO連携 - ScanNetSecurity",
-          "title": "HENNGE One、メールDXプラットフォーム「yaritori」とのSSO連携を開始",
-          "summary": "HENNGEが提供するSaaS認証基盤「HENNGE One」が、メールDXプラットフォーム「yaritori」とのシングルサインオン連携に対応しました。これにより利用企業はセキュアかつ利便性の高いアクセス管理を実現できます。クラウドサービスの利便性を保ちながら情報セキュリティの維持・強化に貢献します。",
-          "importance": "中",
-          "keywords": [
-            "HENNGE One",
-            "SSO連携",
-            "yaritori"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "ScanNetSecurity",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jeDhVbzNsOVVNV2dHQ3dPWjVOWVVzZ3Y1QnpSMkY5QUlXNi1PS3NqNDlQaFgxdTJDSnZUa3ZKQ3Z3cURkajBRMDdFRWlCSHZpSWFJOC1XVE95eUhlcDQ1RHR5d0NyU2VsSnQ5Vg?oc=5",
-          "publishedAt": "2026-11-16T23:00:03.000Z",
-          "topic": "enterprise",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "enterprise-1794888037206-7-1",
-          "title_en": "製造業向け｜生成AIの社内利用ルール 見直しの進め方レポート【2026年11月版】 - Infoseek",
-          "title": "製造業向け「生成AIの社内利用ルール見直しの進め方レポート」が公表",
-          "summary": "製造業における社内生成AI利用ルールの見直し手順をまとめた2026年11月版レポートが公開されました。最新の導入リスクや運用トレンドに対応した実用的な指針が整理されています。安全な利用環境を整えることで現場でのAI活用と業務効率化を後押しします。",
-          "importance": "中",
-          "keywords": [
-            "製造業",
-            "生成AI",
-            "利用ルール"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "Infoseek",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NcjkxUTlrVEREV1ZNeTJqRXB2SHoxRFJINUNncF9UaS1LYkctTHlaVi1pQU56M2xhamxvMDZYZXBFcmlrN0ZYNHVaeVRrQkpMemVGWF9VT25nWWs0amx3ZllYd3FtbXpOX1NhclctTlMwQQ?oc=5",
-          "publishedAt": "2026-11-16T06:45:24.000Z",
-          "topic": "enterprise",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "enterprise-1794888037206-7-2",
-          "title_en": "全業種向け｜FDE型支援・社内FDE育成の選び方ガイド【2026年11月版】 - PR TIMES",
-          "title": "全業種向け「FDE型支援・社内FDE育成の選び方ガイド」が提供開始",
-          "summary": "全業種を対象に、FDE（現場展開型エンジニア）による支援と社内での育成手法を比較・選択するためのガイドが公開されました。自社の状況に合わせた適切な外部支援の選択や内製化の判断基準を解説しています。現場主導でのDX推進や高度なエンジニア組織づくりを支援します。",
-          "importance": "中",
-          "keywords": [
-            "FDE",
-            "人材育成",
-            "DX支援"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "PR TIMES",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tSTNGLXpzVEtzT0I4eE4zMTBLdFdoa2FxSnFIUVpqTXo1cmxUY2Fmb1N4Ry11My1mMWozVU5td0NJSXQ1dlVTcW9kS2k2TGE0dzA3cEMxVlNNXzFrSk4zMHltM1dtbGJ5cmc?oc=5",
-          "publishedAt": "2026-11-16T02:30:01.000Z",
-          "topic": "enterprise",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "enterprise-1794888037206-7-3",
-          "title_en": "28年度に単一学科設置/社会基盤DX人材を育成/蔵前工科高校を改編/都教育庁 - ニッキンONLINE",
-          "title": "東京都教育庁、蔵前工科高校を改編し2028年度に社会基盤DX人材を育成する単一学科を設置へ",
-          "summary": "東京都教育庁は都立蔵前工科高校を改編し、2028年度に社会基盤DX人材を育成する単一学科を設置する方針を発表しました。インフラや社会基盤にデジタル技術を応用できる高度な専門人材の育成を目指します。時代に即した教育体制へと刷新し産業界のDX需要に対応します。",
-          "importance": "中",
-          "keywords": [
-            "蔵前工科高校",
-            "社会基盤DX",
-            "人材育成"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "ニッキンONLINE",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fTUZnNEpwX3VXVGRKSlVtNjQ5UjhsVzZ0TkU1Y2YtTThkXzlqdnhDeDd1ekE4UDhUOENDX2p5N2d5TmgtcWZtZjltWS0xYVk4SEQ4MVFR?oc=5",
-          "publishedAt": "2026-11-16T02:20:00.000Z",
-          "topic": "enterprise",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "enterprise-1794888037206-7-4",
-          "title_en": "ラクス、AIで個社専用の業務システムを構築する「ASURACORE」を4月より提供 60万円から対応 - EnterpriseZine",
-          "title": "ラクス、AIを活用して個社専用業務システムを構築する「ASURACORE」を4月より提供",
-          "summary": "ラクスは、AIを用いて企業独自の業務システムを低価格で構築するサービス「ASURACORE」を4月から開始します。初期費用60万円から利用可能で、オーダーメイドシステムの開発コストと期間を劇的に削減します。企業の固有課題に合わせた業務プロセスの自動化を強力に後押しします。",
-          "importance": "中",
-          "keywords": [
-            "ラクス",
-            "ASURACORE",
-            "個社専用システム"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "EnterpriseZine",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JQ1Q2SGlLT1BSc1FVYVVGTlNxTnZpc09QckhvWE9YMncwMDlRaXB5c0ozMGNuOURCYW1KUXFETE0wMzMtNU1LN0tVeUx5Y0s0Nkp0YlBB?oc=5",
-          "publishedAt": "2026-10-16T07:00:00.000Z",
-          "topic": "enterprise",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "enterprise-1794888037206-7-5",
-          "title_en": "SolarWinds、エンタープライズITに決定論的・エージェント型AIを導入すべく「Avior」を発表 - 時事ドットコム",
-          "title": "SolarWinds、エンタープライズIT向けエージェント型AI「Avior」を発表",
-          "summary": "SolarWindsは、エンタープライズIT環境に決定論的かつエージェント型のAIを導入するソリューション「Avior」を発表しました。複雑化するIT運用の自動化や障害検出の高度化を実現します。シス��ム運用の正確性と追跡性を高め、管理負担の軽減に寄与します。",
-          "importance": "中",
-          "keywords": [
-            "SolarWinds",
-            "Avior",
-            "エージェント型AI"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "時事ドットコム",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kVWhGeWhER2ZWbGJlbXd2SUlfaG14Nk5jQ0MzV0I1NlNVZktJQ3R5amRId2hvdW94M0dTTEJVQVVxY0JEX1hIR0hwV1ZWUzEtYjVIcy04a1dwTTJQMVJmWXZMRQ?oc=5",
-          "publishedAt": "2026-10-14T07:00:00.000Z",
-          "topic": "enterprise",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "enterprise-1794888037206-7-7",
-          "title_en": "Google CloudがGemini Enterpriseの金融および法務向け2製品プレビュー提供を開始 - ビジネス+IT",
-          "title": "Google Cloud、金融および法務特化の「Gemini Enterprise」2製品のプレビュー提供を開始",
-          "summary": "Google Cloudは、「Gemini Enterprise」において金融および法務の専門分野に特化した2製品のプレビュー提供を開始しました。各業界の規制や専門知識に対応した生成AI活用を可能にし、実務処理の高速化を支援します。特定業種におけるAI実用化の動きを一層加速させる取り組みです。",
-          "importance": "中",
-          "keywords": [
-            "Google Cloud",
-            "Gemini Enterprise",
-            "金融法務AI"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "ビジネス+IT",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBZmxiOXQzQzZRcFBtekpYc3hQaGRWcXUyTE4wRUJnMWxQdk45UVN5d3lCREdmX2tVbnZvMU9WSFAxWlRlV0NIRVpuVWhiUTA1SUw0?oc=5",
-          "publishedAt": "2026-09-01T07:00:00.000Z",
-          "topic": "enterprise",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "enterprise-1794888067875-8-0",
-          "title_en": "AI時代にもなぜ炎上プロジェクトが生まれるのか IT部門が見直すべき「3つの統制」 - EnterpriseZine",
-          "title": "AI時代にもなぜ炎上プロジェクトが生まれるのか IT部門が見直すべき「3つの統制」",
-          "summary": "AI技術が普及する現代においても、システム開発などのプロジェクトがトラブルに見舞われる事例は後を絶ちません。本記事では、IT部門がプロジェクトの炎上を防ぐために見直すべき「3つの統制」の観点について解説しています。",
-          "importance": "中",
-          "keywords": [
-            "AI",
-            "ITガバナンス",
-            "プロジェクト管理"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "EnterpriseZine",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kVHptMm1ZMXh2bUVjRG9HYnFCWWlCalZaV211aTA0WnBZNkUzYXVsWXh3YV9yNXFkTVAzSzJrSUZhY3VKOUQzZFVwci1RRzFZczlaOHNYbVR0QQ?oc=5",
-          "publishedAt": "2026-07-24T07:00:00.000Z",
-          "topic": "enterprise",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "vendor-1794887786135-1-2",
-          "title_en": "【AppGate】GigaOm Radarのゼロトラストネットワークアクセス(ZTNA)部門で「リーダー」に選出 - ニコニコニュース",
-          "title": "AppGate、GigaOm Radarのゼロトラストネットワークアクセス（ZTNA）部門で「リーダー」に選出",
-          "summary": "AppGateの提供するゼロトラストソリューションが、調査会社GigaOm RadarのZTNA部門において最上位である「リーダー」評価を獲得しました。市場における同社の技術的優位性と製品完成度の高さが示されています。",
-          "importance": "低",
-          "keywords": [
-            "AppGate",
-            "ZTNA",
-            "ゼロトラスト"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "ニコニコニュース",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42QkhNcjc5RE1HY2MwYmZpMXhodHMwUU9tTk1KRDEzRzhaUlZFckhhNEpuNGtpQWZUNmVZVnJKeVNjM3hvWWZDMkVSMWwtY0UwMU90eW5sS0ZPUEZMNGdjSnNIcFFYb01EQXN3X29HMnBWakFmY1VDN2RXbw?oc=5",
-          "publishedAt": "2026-11-17T01:15:54.000Z",
-          "topic": "vendor",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "asm-1794887837115-2-4",
-          "title_en": "統合セキュリティプラットフォーム「Securify」、Japan IT Week／Japan DX & AX Week【関西】2026 に出展 - ニコニコニュース",
-          "title": "統合セキュリティプラットフォーム「Securify」、Japan IT Week／Japan DX & AX Week【関西】2026に出展",
-          "summary": "統合セキュリティプラットフォーム「Securify」が、2026年に開催されるJapan IT WeekおよびJapan DX & AX Week【関西】に出展することが発表されました。会場では最新のセキュリティ機能や導入事例が紹介される予定です。",
-          "importance": "低",
-          "keywords": [
-            "Securify",
-            "展示会",
-            "Japan IT Week"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "ニコニコニュース",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ndFc4RVZPRWFfalpXZWxXLVdJcXc3SVgwczgtMG84eFVLZ3ZLOGxhRHh5YUlWQ29vbDRPRm43Z2pnYi1UWUE1V0p4YW1vVlpKYi1ieTJtWVhOMWJDZy1uRjI2eGZkWFRV?oc=5",
-          "publishedAt": "2026-11-11T04:45:16.000Z",
-          "topic": "asm",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "asm-1794887837115-2-5",
-          "title_en": "アタックサーフェスマネジメント（ASM）とは何かを図解、専門家の製品選定のキモとは - ビジネス+IT",
-          "title": "アタックサーフェスマネジメント（ASM）の概要と製品選定のポイントを図解解説",
-          "summary": "アタックサーフェスマネジメント（ASM）の基本概念と重要性について図解を交えて解説している記事です。専門家による製品選定時の重要な判断基準や導入のポイントについても詳しく説明されています。",
-          "importance": "低",
-          "keywords": [
-            "アタックサーフェスマネジメント",
-            "ASM",
-            "セキュリティ対策"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "ビジネス+IT",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtZmFvZDBlU05EakZiclhudjdDZEVtUEdUMWxHZjVObnhUd0dlZ1R1T1NmdkpUcjh4STVDdzdYZTFYQlJEU1NpWUhpRld0Um4tWlFR?oc=5",
-          "publishedAt": "2026-11-06T08:00:00.000Z",
-          "topic": "asm",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "asm-1794887837115-2-7",
-          "title_en": "Securify、「ITreview Grid Award 2026 Fall」の脆弱性診断ツール/サービス総合部門で最高位の「Leader」を11期連続受賞 - PR TIMES",
-          "title": "Securifyが「ITreview Grid Award 2026 Fall」の脆弱性診断部門で11期連続「Leader」を受賞",
-          "summary": "統合セキュリティプラットフォーム「Securify」が、「ITreview Grid Award 2026 Fall」の脆弱性診断ツール/サービス総合部門において、最高位である「Leader」を11期連続で受賞しました。ユーザーからの高い満足度と認知度が評価されています。",
-          "importance": "低",
-          "keywords": [
-            "Securify",
-            "ITreview Grid Award",
-            "脆弱性診断"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "PR TIMES",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nM3NlZFNFakl3S05sUW0tTEZUcFNqbmhHQmQ4MHllbGIwLVpIMTdYdUUtX2RZRWRJUUZHU3dVcUp6a1VuRnp2TjlYY0hwTGxRWEJBSFVsc1lCazNMbkZnZUw5YVZqTEUwZ3c?oc=5",
-          "publishedAt": "2026-10-14T07:00:00.000Z",
-          "topic": "asm",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "ai-1794887886433-3-5",
-          "title_en": "異常検知システムおすすめ比較5選！手法や機械学習モデル・導入メリット - BOXIL",
-          "title": "異常検知システムおすすめ比較5選！手法や機械学習モデル・導入メリットを解説",
-          "summary": "主要な異常検知システム5選を比較し、それぞれの検知手法や活用される機械学習モデルを詳しく解説しています。導入によって期待される業務効率化やトラブル未然防止な���のメリットも紹介されています。",
-          "importance": "低",
-          "keywords": [
-            "異常検知システム",
-            "機械学習モデル",
-            "システム比較"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "BOXIL",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1QdHZiUXZRS3hYSEFSZS1iZVlQRDFfOEJaRnhNX0dxSVlhMkZ6MDFBZXZhV3Bqb092UEZCWDR4ZV8?oc=5",
-          "publishedAt": "2026-01-20T08:00:00.000Z",
-          "topic": "ai",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "ai-1794887886433-3-6",
-          "title_en": "データサイエンスと機械学習の違いとは - IBM",
-          "title": "データサイエンスと機械学習の違いとは",
-          "summary": "データサイエンスと機械学習の概念的な違いや相互の関係性について分かりやすく説明しています。それぞれの専門領域や活用目的、必要なスキルの違いについて基本知識を提供しています。",
-          "importance": "低",
-          "keywords": [
-            "データサイエンス",
-            "機械学習",
-            "技術解説"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "IBM",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BZy12TTBfZy1TSDlJSnNWWWRTbFBobUl4bHR4N3phUnZHUGphQS03V1hwTWlDd3dVMUNnVWdicGZzUC1oeDBmSUNuNDRLbFRuVVNUNWVtbnNWdHIwWEcyRVNlMlExZmx5RmI5SzJ0OHFCb19xZ0tWQmlxNA?oc=5",
-          "publishedAt": "2025-03-05T11:37:53.000Z",
-          "topic": "ai",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "ai-1794887915552-4-0",
-          "title_en": "AI/機械学習を実務に活かす：レコメンドコンペティション優勝解法徹底解説（1） - DataRobot",
-          "title": "AI/機械学習を実務に活かす：レコメンドコンペティション優勝解法徹底解説（1） - DataRobot",
-          "summary": "レコメンドコンペティションにおける優勝解法を通じて、AIや機械学習を実際の業務に活用する方法を徹底解説しています。実践的なアプローチを学ぶことで、実務への応用力を高めることを目指しています。",
-          "importance": "低",
-          "keywords": [
-            "機械学習",
-            "レコメンドシステム",
-            "DataRobot"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "DataRobot",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZzM5anUtckxmUVlxdE9sVl8zRjVHWDQzSExuMjFNRWswNmZUQnhGdkFKOVRVZVJlSEtETHd5UEZMWFVjelQ0ckVORktDVVc0UW9JVEVCQUxVY2xDNFBfcU5CcGdMWFZlX3dLOEw3OVNaZk1SUHpSNENZUUdOdVQwTmhrbzRxTFRXU1cyWU82TGhKM0ZJNF9NU2xsU1VfSmp4c0pyTlk0c2gtWjRaZVNIQVN2TThPdw?oc=5",
-          "publishedAt": "2024-12-12T08:00:00.000Z",
-          "topic": "ai",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "ai-1794887915552-4-1",
-          "title_en": "機械学習の日常的な10の活用事例 - IBM",
-          "title": "機械学習の日常的な10の活用事例 - IBM",
-          "summary": "日常的な生活やビジネスシーンで活用されている機械学習の10の代表的な事例を紹介しています。技術���どのように身近な課題の解決に役立っているかを分かりやすく解説しています。",
-          "importance": "低",
-          "keywords": [
-            "機械学習",
-            "活用事例",
-            "IBM"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "IBM",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uZHpJbC0weGhQSkxaVmM1Q1BpVlVHT3IxX3pqdy1NVUxpOXhqbzBvN1hwRHFGYW54R1lzUDMyVmdKRUtZOEw0Z3Jvd1lJcmpydXF2R0tQV250UnNkUlM1ODNLVXlfcGdfcm5PZTRSRFVwX0k?oc=5",
-          "publishedAt": "2024-10-17T04:31:02.000Z",
-          "topic": "ai",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "ai-1794887915552-4-3",
-          "title_en": "機械学習とは？革新的な科学による人間の創意工夫の加速 - Autodesk",
-          "title": "機械学習とは？革新的な科学による人間の創意工夫の加速 - Autodesk",
-          "summary": "機械学習の基本的な概念と、それが人間の創意工夫や創造性をどのように加速させるかを解説しています。ものづくりや設計のプロセスにおけるテクノロジーの役割を考察しています。",
-          "importance": "低",
-          "keywords": [
-            "機械学習",
-            "Autodesk",
-            "創意工夫"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "Autodesk",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1bWJWMENDWlVGSUVSV25iX2NLMkUwRk43UGI3Q1ZmelZqV2xDcUpRU216WVdhY05LdjFqeWNpU18xcS1FUmpfSGhPNEhjaS1qZFlCQkJqTHVTMWF1YnF2cG1LX1FkNnBjSFRNdF85SUZGcnk0R3NXSTNyQ0ZmUQ?oc=5",
-          "publishedAt": "2024-01-16T08:00:00.000Z",
-          "topic": "ai",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "ai-1794887915552-4-4",
-          "title_en": "AWS で始める機械学習はじめの一歩 ! AWS の主要な AI/ML サービスをグラレコで解説 - Amazon Web Services (AWS)",
-          "title": "AWS で始める機械学習はじめの一歩 ! AWS の主要な AI/ML サービスをグラレコで解説 - AWS",
-          "summary": "AWSが提供する主要なAI・機械学習サービスを、視覚的に理解しやすいグラフィックレコーディングで解説しています。初心者向けにクラウドリソースを活用した機械学習導入の第一歩を案内しています。",
-          "importance": "低",
-          "keywords": [
-            "AWS",
-            "機械学習",
-            "AIサービス"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "Amazon Web Services (AWS)",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PX2hYVl9UNkJzVFVqeDlkWjFCYmdRNHVGbVZqYzBNRGV3dENMMl9PZkJWcGE2X19WNUNScnozN2FKUHQ1WjNaX24zckJzR1dPN054bmZneTdoTG5MN1BNbkx2WDdFZ2cwSDZZd2VuQXpYZjhua05sTGRuYw?oc=5",
-          "publishedAt": "2024-01-04T08:00:00.000Z",
-          "topic": "ai",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "enterprise-1794887989569-6-7",
-          "title_en": "不動産管理会社向け｜社内FDE育成の進め方レポート【2026年11月版】 - Excite エキサイト",
-          "title": "不動産管理会社向け｜社内FDE育成の進め方レポート【2026年11月版】",
-          "summary": "不動産管理会社を対象に、社内における専門人材（FDE）の育成手法を解説した最新レポートが公開されました。社内育成の具体的なステップや進め方がまとめられています。",
-          "importance": "低",
-          "keywords": [
-            "不動産管理会社",
-            "社内育成",
-            "人材育成"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "Excite エキサイト",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCQnFxaEc2Rzk3d1lDYlAybjdtMllwWkp5RktNOG1oVy1Lb3FKN0NIZTFucnFWcVg1STdZSV9XdkFkRzd3TU85eW5tZXVubmJSSV9JbVVWZ0p6Zll0bldJd0ZidzJmYmNPR216SjhXR0V6WHpI?oc=5",
-          "publishedAt": "2026-11-17T03:15:00.000Z",
-          "topic": "enterprise",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "enterprise-1794888037206-7-6",
-          "title_en": "AIが業務を動かすためのエンタープライズアーキテクチャとは���AI博覧会 Fukuoka 2026｜9/30-10/1 - AIsmiley",
-          "title": "「AI博覧会 Fukuoka 2026」にて業務を動かすエンタープライズアーキテクチャに関するセッションが開催",
-          "summary": "2026年9月30日から10月1日に開催される「AI博覧会 Fukuoka 2026」にて、業務にAIを組み込むエンタープライズアーキテクチャについての展示・発表が行われます。実践的なシステム基盤の設計や実装手法に関する知見が共有される予定です。福岡の地で企業のAI活用を具体化するための展示会となります。",
-          "importance": "低",
-          "keywords": [
-            "AI博覧会",
-            "エンタープライズアーキテクチャ",
-            "イベント"
-          ],
-          "is_followup": false,
-          "progress": null,
-          "source": "AIsmiley",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90dktfVklVckg2bk9qSmV3M0pfTVlZcTVKTWU1VXhrTWl3elQ0cEM5YTdqU2Q2YnBOTmxYb0p6OUtDOThQdm1HazRuUmNaUFFvc2lYc1psWGl5dFh0dlBrc3JaZENrZ2RvOG1N?oc=5",
-          "publishedAt": "2026-09-10T20:20:52.000Z",
-          "topic": "enterprise",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "cloud-1794887915552-4-6",
-          "title_en": "Google Cloud で Claude の利用機会とデプロイの選択肢を拡大 - Google Cloud",
-          "title": "Google Cloud で Claude の利用機会とデプロイの選択肢を拡大 - Google Cloud",
-          "summary": "Google Cloud上でAnthropicのAIモデル「Claude」の活用機会とデプロイの選択肢が拡大されました。これにより開発者はより柔軟な環境で高度な言語モデルを導入できるようになります。",
-          "importance": "中",
-          "keywords": [
-            "Google Cloud",
-            "Claude",
-            "AIデプロイ"
-          ],
-          "is_followup": true,
-          "progress": "続報: 前回から更新あり",
-          "source": "Google Cloud",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeUxVWk8tV180eWM5VFJzTjk5TjlvS09INm1TNExuVFBGRG1mY3g4aTJ1bXRxYklVbUxjc2gyV1FiZExmNWQ1NVYzN3I2THpjQ2pTSzk5WWsxT2ZjZFNNem5RTWRvdFBQM0xudmhINlVBZW4tdnRlWnU4MEV1V0JYMG50d1V5Zk4zUF8tY3l1QktyYWk2RDU5c1BzZFY5eVliQWVUa29NVl90TlE?oc=5",
-          "publishedAt": "2026-10-29T07:00:00.000Z",
-          "topic": "cloud",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "cloud-1794887954938-5-4",
-          "title_en": "Next ’26: Google Cloud と Wiz が AI 時代のセキュリティを再定義 - Google Cloud",
-          "title": "Next '26: Google CloudとWizがAI時代のセキュリティ再定義に向け提携",
-          "summary": "Google CloudとWizは「Google Cloud Next '26」にて、AI時代のセキュリティ強化に向けた新たなパートナーシップを発表しました。クラウド環境における最新のAI脅威に対する保護と運用向上を目指します。",
-          "importance": "中",
-          "keywords": [
-            "Google Cloud",
-            "Wiz",
-            "AIセキュリティ"
-          ],
-          "is_followup": true,
-          "progress": "続報: 前回から更新あり",
-          "source": "Google Cloud",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX0NmU1JZVGgtYXNKOFE5TXFkWm9GcnFqaVZSR3BmMXRLbU9xZElteFIzSXpPZEtZT242SDBRLTY5ZjN4QjY4dnU2anktRHJ0aFlWYWw2clRGNjNjbHZCRjVPQUxPYzAzQnhNeUNYSGpmVUttVXlPUEJuanVCd29yQ2tBbkVXUEVsc012UlhDdktNSm1pVnJlczQ3aEFFVHUtT1hLWVlJcWUxUi1UM09uakQ3TS15U2NTLWdhTndiVGRqYnFjZ0E?oc=5",
-          "publishedAt": "2026-05-11T07:00:00.000Z",
-          "topic": "cloud",
-          "upCount": 0,
-          "downCount": 0
-        },
-        {
-          "id": "cloud-1794887954938-5-3",
-          "title_en": "Google Cloud Next '26 で行われた 260 の発表のまとめ - Google Cloud",
-          "title": "「Google Cloud Next '26」で発表された260件の最新情報まとめ",
-          "summary": "「Google Cloud Next '26」で発表された全260件のアップデート情報のまとめが公開されました。AI、インフラ、セキュリティ領域における最新イノベーションが包括的に紹介されています。",
-          "importance": "低",
-          "keywords": [
-            "Google Cloud",
-            "イベント",
-            "クラウド技術"
-          ],
-          "is_followup": true,
-          "progress": "続報: 前回から更新あり",
-          "source": "Google Cloud",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWmpjV2JaZEZPWm51X3NCMHMwRWdYcE84ak9EY01kNXVZMTVZOThibHViNS1mdmd6VXM0OUREdzBKakR0VnlNbW9zb0VCRlVzcm85VG5Cc2hpYUpYYmo0Nm9nREIwX052SGpIVWxFY0ZYaVpWMkV2NVoxRDhab1MxSkwzWkpDMVhSRS1PNlU2clFOUQ?oc=5",
-          "publishedAt": "2026-05-12T07:00:00.000Z",
-          "topic": "cloud",
-          "upCount": 0,
-          "downCount": 0
-        }
-      ]
-    },
     "2026-11-18": {
       "date": "2026-11-18",
       "generatedAt": "2026-11-18T03:20:51.574Z",
@@ -34082,7 +32771,1178 @@
           "downCount": 0
         }
       ]
+    },
+    "2026-12-18": {
+      "date": "2026-12-18",
+      "generatedAt": "2026-12-18T00:51:50.607Z",
+      "stats": {
+        "new": 58,
+        "followup": 0,
+        "skipped": 25
+      },
+      "articles": [
+        {
+          "id": "security-1797554257956-0-0",
+          "title_en": "ビザスクにサイバー攻撃、国内外約6,900名の個人情報が漏洩した可能性が高い 262名の流出を確認、役職員・退��者約2,200名の氏名も流出|情報漏洩のニュース-セキュリティ対策Lab - 合同会社ロケットボーイズ",
+          "title": "ビザスクにサイバー攻撃、国内外約6,900名の個人情報が漏洩した可能性",
+          "summary": "ビザスクがサイバー攻撃を受け、国内外約6,900名の個人情報が漏洩した可能性が判明しました。現時点で262名の流出が確認されているほか、役職員・退職者約2,200名の氏名も漏洩対象に含まれています。",
+          "importance": "高",
+          "keywords": [
+            "ビザスク",
+            "サイバー攻撃",
+            "個人情報漏洩"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORFBhdkQwU1V2cldSbi1NWllvZjg5SmRRSTlGLUtTX3oxQmpXZ2ZCbENlanAyZlVGQ2VDNThjaEhGS093cEpKbTJHYUt3Q1FGeGNuYVluOEpMY1JITE1tRHlnbUs5SFNGR2tPNk1qUURsMXplaXhDblphZEZhVmhXejVxTVRsNFpJc3lhOW1JM1ZjUDExdTJoN2JURzYtRGtoWmZQR1RyZGlGRXM?oc=5",
+          "publishedAt": "2026-12-18T00:31:33.000Z",
+          "topic": "security",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "security-1797554257956-0-1",
+          "title_en": "宿泊予約管理システム「Check Inn」へのサイバー攻撃・個人情報漏洩のまとめ ほてる小栁津など20施設・施設ブランドが影響を公表、3施設で計1,033件の予約が対象|セキュリティ対策Lab - 合同会社ロケットボーイズ",
+          "title": "宿泊予約管理システム「Check Inn」へのサイバー攻撃で20施設が影響を公表",
+          "summary": "宿泊予約管理システム「Check Inn」がサイバー攻撃を受け、個人情報漏洩被害が発生しました。ほてる小栁津など20の施設・ブランドが影響を公表し、うち3施設で計1,033件の予約データが対象となっています。",
+          "importance": "高",
+          "keywords": [
+            "Check Inn",
+            "サイバー攻撃",
+            "個人情報漏洩"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "合同会社ロケッ��ボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaW4wbk5mRUZWSjJmalNfR19ZY1Z1Qm1ZYUpWZG1JZzBUZTBYYUtzekQ1bkltTFNPN050aHBEZ3pNdlZxTTZrdUdHM2ZnVEhyUFhCeDZMUzZBa3hjOTFhUlhpQmdZWU1uVmRta2dJUjg5TF9tQnVaRENUMkk3MVNCT2QybDhKTEJfRXg4M3RKYWw?oc=5",
+          "publishedAt": "2026-12-18T00:30:59.000Z",
+          "topic": "security",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "security-1797554257956-0-2",
+          "title_en": "ビデオリサーチにサイバー攻撃、視聴率などのデータ提供システム「VR-CIP」の全関連サービスを停止 情報漏洩の有無を調査 - 合同会社ロケットボーイズ",
+          "title": "ビデオリサーチにサイバー攻撃、データ提供システム「VR-CIP」を停止して調査",
+          "summary": "ビデオリサーチがサイバー攻撃を受け、視聴率などのデータを提供するシステム「VR-CIP」の全関連サービスを停止しました。同社はサービスの復旧を急ぐとともに、情報漏洩の有無について調査を進めています。",
+          "importance": "高",
+          "keywords": [
+            "ビデオリサーチ",
+            "サイバー攻撃",
+            "VR-CIP"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT2hwcGh2WU5GWmtMQndaSjY0QmRzRFJZQ21TeEMyZDBweng3WkMzQUF5bE9IUk11LUNabUtIR2E3a1ctSnMyd0hQRmp3QmNMY0tpMDlUQW5WSnRZbkN3bGdqTWZobkJpN095THN0My0tMkJhcjFmM2ZmUWx0ekUtQ0VCOXliWTI3YVdZNEpwNlhHNkw0MWtaM3hBNXNsYzlEOFBjcWFtRkU3LVJXUF8w?oc=5",
+          "publishedAt": "2026-12-18T00:15:54.000Z",
+          "topic": "security",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "security-1797554257956-0-3",
+          "title_en": "Gemini Titanium サイバーセキュリティモデル：63% 対 140 件の Chrome バグ - OrcaRouter",
+          "title": "Gemini Titaniumサイバーセキュリティモデル：63%対140件のChromeバグ",
+          "summary": "GoogleのAIモデル「Gemini Titanium」を用いたサイバーセキュリティ対策の成果が発表されました。Chromeに存在する140件のバグ発見や脆弱性対処において高い精度と効果を示しています。",
+          "importance": "中",
+          "keywords": [
+            "Gemini Titanium",
+            "サイバーセキュリティ",
+            "Chrome"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLVZFQVV2MGVRdWtpaUZjdkhWLUQ5VlhuS1VjaTkwMGVUQWI1RE56ZmhJRzh2Z2hEOFRrMnBLTTFuVnVIb2g1aG9PeGhaOFp2QWFMa3FleGtQNDJEX0VmakZlUWpqeDRBN0N2Z0s0U0dRVjVSc0F5Qi1GRjNpR21YUld4V3Q3UlhMWU1hSWVWMllheUNSeW5MZ0dEbEhMVEFpRTluRTVyRQ?oc=5",
+          "publishedAt": "2026-12-18T00:15:33.000Z",
+          "topic": "security",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "security-1797554257956-0-4",
+          "title_en": "Drupalの「JSON:API」に悪用中の欠陥、サポート終了のDrupal 10にも特例で修正版 - innovaTopia",
+          "title": "Drupalの「JSON:API」に悪用中の脆弱性、EOL済みのDrupal 10にも特例で修正版公開",
+          "summary": "Drupalの「JSON:API」モジュールにおいて、現在進行形で悪用されている脆弱性が発見されました。影響の大きさから、すでにサポートが終了したDrupal 10に対しても例外的にセキュリティ修正パッチが提供されています。",
+          "importance": "高",
+          "keywords": [
+            "Drupal",
+            "JSON:API",
+            "脆弱性"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "innovaTopia",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qbUUzcjJWZVRBNTZza0VxOXJWSFlTblpSNl9MUW5VZEJVUXkyRXltMlB1M3YwY2VGaG9NOGtKS0pwMF8tOUYyOWJ3MVgxTi1ldHF3dElIZ1BoQktFaVRjOXFpcEZzVTAwVFhiUHlWaE1Vb28?oc=5",
+          "publishedAt": "2026-12-17T22:50:00.000Z",
+          "topic": "security",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "security-1797554257956-0-5",
+          "title_en": "Windows IISの欠陥「IIS2Bleed」で悪用を確認、更新だけでは盗まれた鍵は無効にならず - innovaTopia",
+          "title": "Windows IISの脆弱性「IIS2Bleed」の悪用を確認、更新のみでは鍵無効化されず",
+          "summary": "Windows IISにおける脆弱性「IIS2Bleed」を悪用した攻撃が確認されました。セキュリティ更新プログラムを適用するだけでは過去に盗まれた秘密鍵が無効化されないため、鍵の再発行など手動での対策が必要です。",
+          "importance": "高",
+          "keywords": [
+            "Windows IIS",
+            "IIS2Bleed",
+            "脆弱性"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "innovaTopia",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4ySmR2eHVEQ1hUa0cxQjVkV2VmR3A0TWxVZUVsRmlVcXlBQU4zanJjRzg5eG11TkNMd2JRNzJ4OTliZGM1VkJnMVdELVowdC10RTZ2eDN2SG92VDBVem9zQXcwVTBRbHF4MndXNElCaU9DMzQ?oc=5",
+          "publishedAt": "2026-12-17T22:40:00.000Z",
+          "topic": "security",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "security-1797554257956-0-6",
+          "title_en": "PHPが3か月連続で「緊急」の修正 当てはまる環境の見分け方と、レンタルサーバー各社の対応 - innovaTopia",
+          "title": "PHPが3か月連続で「緊急」修正を公開、環境見分け方とレンタルサーバーの対応状況",
+          "summary": "PHPにおいて3か月連続となる緊急セキュリティ修正が公開されました。対象となる動作環境の確認手順と併せて、主要レンタルサ���バー事業者による修正パッチ適用などの対応状況が紹介されています。",
+          "importance": "高",
+          "keywords": [
+            "PHP",
+            "脆弱性",
+            "レンタルサーバー"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "innovaTopia",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BMUxBZ0t6Ym5wX2NuNEM4S0U2aTByTzEwVnhzcFhqQUhRekxuek5mODlLUm5rSHdtWEJ2aldtXzhRZHY5ZjNEUDFqNVM5U015UjZrSko0MU5lc0lGVFZCbDNQYWhtU0ZqZWdWVHNvcndYbFU?oc=5",
+          "publishedAt": "2026-12-17T22:30:00.000Z",
+          "topic": "security",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "security-1797554257956-0-7",
+          "title_en": "アスクル、中間営業黒字に転換 ランサムウェアによる前年同期の落ち込みが追い風 - Tokyo Brief",
+          "title": "アスクルが中間営業黒字に転換、前年のランサムウェア被害からの反動増が追い風",
+          "summary": "アスクルの中間決算において、営業損益が黒字に転換しました。前年同期に発生したランサムウェア被害による一時的な業績低迷からの反回復が追い風となっています。",
+          "importance": "中",
+          "keywords": [
+            "アスクル",
+            "営業黒字",
+            "ランサムウェア"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "Tokyo Brief",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZEJULTVIWUdPdXdxWEt2ZWc3YXdBX2tuNURveXlpbmZWWlB2aUl1YTlDa18ybkxQMkpQZkxDdF9fNVdQcXZkTEtNOTN5NTh5Z2hSb3FhYnFUV2dZWUFRSzZKb3RKckxRV3NnSGVfQTJhNzZWYWoyNHFfN2RuUXVWR2RrNE5penpE?oc=5",
+          "publishedAt": "2026-12-17T17:21:48.000Z",
+          "topic": "security",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "security-1797554399619-1-0",
+          "title_en": "韓国のおかゆチェーン「本粥」運営会社にランサムウェア攻撃…オンライン注文停止、一部店舗で決済に支障 - AFPBB News",
+          "title": "韓国のおかゆチェーン「本粥」運営会社にランサムウェア攻撃…オンライン注文停止、一部店舗で決済に支障",
+          "summary": "韓国のおかゆチェーン「本粥」の運営会社がランサムウェア攻撃を受け、オンライン注文システムが停止しました。この影響により、一部店舗の決済機能に支障が出るなどの実害が発生しています。",
+          "importance": "高",
+          "keywords": [
+            "ランサムウェア",
+            "サイバー攻撃",
+            "韓国"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "AFPBB News",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82dGNpRmRfQmY3ejFXaGZsTUtDRFdoNTVZNXBrVmNUMGEtelpmb0FnU2htUVljX19pbmV4bTlES3V4Um1tTmY0WjFrOFItTmhXTlY2RNIBVEFVX3lxTE82dGNpRmRfQmY3ejFXaGZsTUtDRFdoNTVZNXBrVmNUMGEtelpmb0FnU2htUVljX19pbmV4bTlES3V4Um1tTmY0WjFrOFItTmhXTlY2RA?oc=5",
+          "publishedAt": "2026-12-17T03:30:29.000Z",
+          "topic": "security",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "security-1797554399619-1-1",
+          "title_en": "韓国のおかゆチェーン「本粥」運営会社にランサムウェア攻撃…オンライン注文停止、一部店舗で決済に支障（KOREA WAVE） - Yahoo!ニュース",
+          "title": "韓国のおかゆチェーン「本粥」運営会社にランサムウェア攻撃…オンライン注文停止、一部店舗で決済に支障",
+          "summary": "韓国の「本粥」運営企���を標的としたランサムウェア攻撃が確認され、オンライン注文が停止状態となりました。一部店舗ではシステム障害により決済手続きに問題が生じています。",
+          "importance": "高",
+          "keywords": [
+            "ランサムウェア",
+            "決済障害",
+            "システム障害"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yMXB0bU5qTlVOeW5ueHB1QzlqTEdOVGx6dFVjZmJUQ2UyRDB4Uk1xOWN1TnpGTURoRkN0UHFRZFhkMmR4aXRiUnVjM3Q2OXkwQUQ0NWhFdnAyQW1weVBNSUcwRUVKUkpXTF80SmtJVm1CWmlQV2FtTGhwczM4a0U?oc=5",
+          "publishedAt": "2026-12-17T03:24:15.000Z",
+          "topic": "security",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "vendor-1797554399619-1-2",
+          "title_en": "AIを悪用したサイバー攻撃で新興勢が台頭か 「次のCrowdStrike」登場に期待 - 디지털투데이",
+          "title": "AIを悪用したサイバー攻撃で新興勢が台頭か 「次のCrowdStrike」登場に期待",
+          "summary": "AIを悪用した高度なサイバー攻撃の増加に伴い、新たなセキュリティ企業が台頭しています。業界では、次世代の脅威に対処する「次のCrowdStrike」となる新興企業の登場に強い期待が集まっています。",
+          "importance": "中",
+          "keywords": [
+            "AI悪用",
+            "サイバーセキュリティ",
+            "スタートアップ"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "디지털투데이",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUjZ1SVBtM1FVLUpEUjU2dHo1czJLR1k3NHcwZGJwbHBwQTBvNjIzMlVjbWtzT0tZdVR2X0FXclk2RFNnVkJ0WjVQcEVZNWppX09wdmY5QWpYRFkyc0xncFo5Z0E2LW9sQ1JZbW1NV0NxUmJ2OTNUampNMjRSWVJaRTFlSnNQTElPeW0zWERLMkM3Z1lpaU5mZE5jWS10WU1LTG9jUFh6MkJHeWNlaW9mOA?oc=5",
+          "publishedAt": "2026-12-17T20:29:06.000Z",
+          "topic": "vendor",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "vendor-1797554399619-1-4",
+          "title_en": "Cloudflare、HTMLリクエストの6割がボット AI普及で自動化トラフィック拡大 - 디지털투데이",
+          "title": "Cloudflare、HTMLリクエストの6割がボット AI普及で自動化トラフィック拡大",
+          "summary": "Cloudflareの調査により、全HTMLリクエストの約6割をボットが占めていることが明らかになりました。AI技術の急速な普及に伴い、データ収集などを目的とした自動化トラフィックが急増しています。",
+          "importance": "中",
+          "keywords": [
+            "Cloudflare",
+            "ボット",
+            "AI"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "디지털투데이",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX3R4NEZzM2RmNWxtLVAxRXFaZ3FVM0RVV0FDVWJyNWtkLUN2cTJSSkJjVkRVajZnLU1zYnVrNXFxd1cyQklyMzE2NElCX3M0VnFuYjZIZ2U5aEhLYnViQ3M3WWdqWVlEbkh1ZG9hVUQ0TFhzUVZTTEF1V0Rsa2YwSmpRYUNiVF9BUzl4Z3FUMmplNXZwRWUyVHVVdDR6dFh4YXg0blQ4cHlLVWxzeUhz?oc=5",
+          "publishedAt": "2026-12-17T10:30:00.000Z",
+          "topic": "vendor",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "vendor-1797554399619-1-5",
+          "title_en": "Cloudflare公式パートナーのドーモ、WordPressサイト・静的サイトをサーバーを持たない構成へ移す「サーバーレス・セキュアサイト移行サービス」を開始 (2026年12月17日掲載) - ライブドアニュース",
+          "title": "Cloudflare公式パートナーのドーモ、WordPressサイト・静的サイトをサーバーを持たない構成へ移す「サーバーレス・セキュアサイト移行サービス」を開始",
+          "summary": "ドーモがWordPressなどのWebサイトをサーバーレス構成へ移行する「サーバーレス・セキュアサイト移行サービス」の提供を開始しました。オリジンサーバーをなくすことでサイバー攻撃リスクを激減させ、安全な運用を実現します。",
+          "importance": "中",
+          "keywords": [
+            "Cloudflare",
+            "サーバーレス",
+            "Webセキュリティ"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "ライブドアニュース",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QNFp1WHczRDFKVzdJd19ueHRFT2x2R2xOUFFiUEtrYWgzS3lfTGltUXZEaER6ZFVZeUxYRW5IRDJPSTFraThqOXJfbnF5SzBfeVFHb01nYVJqcFVsTXBZbGFR?oc=5",
+          "publishedAt": "2026-12-17T03:40:00.000Z",
+          "topic": "vendor",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "vendor-1797554399619-1-7",
+          "title_en": "EDR導入の前に「アンチウイルス製品の入れ替え」から始めるという選択肢：ゼロトラストへの道も一歩から - TechTargetジャパン",
+          "title": "EDR導入の前に「アンチウイルス製品の入れ替え」から始めるという選択肢：ゼロトラストへの道も一歩から",
+          "summary": "セキュリティ対策において高機能なEDRを導入する前段階として、従来のアンチウイルス製品を次世代型に刷新するアプローチを提案しています。段階的な対策の更新により、ゼロトラストセキュリティに向けた現実的かつ着実な基盤構築が可能になります。",
+          "importance": "中",
+          "keywords": [
+            "EDR",
+            "アンチウイルス",
+            "ゼロトラスト"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "TechTargetジャパン",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ONnc1Mm5pSWlIRkJsNFR2Tk1FZWt0U015N0tHVTVEbEdMelQ3RFlnam1HamxhYTFURUlpYnRKN1A0V0tPa183d2JmclgtbVVnZlFoWkJLUDVxZ1cwVHdnVTVwN0Y0NWpqX2VrcVdNUmM?oc=5",
+          "publishedAt": "2026-12-16T01:00:00.000Z",
+          "topic": "vendor",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "vendor-1797554461285-2-0",
+          "title_en": "なぜCrowdStrikeはZscalerを440億ドルで買うのか？ - TechTargetジャパン",
+          "title": "なぜCrowdStrikeはZscalerを440億ドルで買収するのか？",
+          "summary": "CrowdStrikeによるZscalerの440億ドル規模に及ぶ大型買収の背景や狙いを解説する記事です。サイバーセキュリティ業界における大手ベンダー同士の統合が市場に与える影響が注目されています。",
+          "importance": "中",
+          "keywords": [
+            "CrowdStrike",
+            "Zscaler",
+            "買収"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "TechTargetジャパン",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFb1AxcXg3Y0l5a1ZkOUplc2U5cFNKMUdGYVhjTGxmeWF4RHBZTGVZRzBJYTkyZzlPZVpFcjBwdkx3Qk03QnNxUkxHUXZreGduV3hSSEJjZTlpTjZIM2FDN2NNZmpoM3Zoc0F5Q3Q3MDQ?oc=5",
+          "publishedAt": "2026-12-02T08:00:00.000Z",
+          "topic": "vendor",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "vendor-1797554461285-2-1",
+          "title_en": "米パロアルト・ネットワークス、AIハッキング脅威でサイバーセキュリティ需要高まり「ラウンドテーブル100」首位維持 - BigGo ファイナンス",
+          "title": "米パロアルト・ネットワークス、AIハッキング脅威によるセキュリティ需要増で「ラウンドテーブル100」首位を維持",
+          "summary": "AIを活用したハッキング脅威の急速な拡大に伴い、企業のサイバーセキュリティ需要が高まっています���この需要増を背景に、米パロアルト・ネットワークスが「ラウンドテーブル100」で首位を維持しました。",
+          "importance": "中",
+          "keywords": [
+            "パロアルト・ネットワークス",
+            "AIハッキング",
+            "市場動向"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "BigGo ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wV2VLdW55SlFFcTZENlpnaTdjdU5Mb01aRWlnSTdQcV9DTjRxNkM3Nlc1ckwtbE8zOU5yUURibXJURTlWWnZvaU1wQnpEUFRScWpVWDBZdm1tNWV3d3Vzb3liT0JRbjdlZHJuSzhvaVh2Q0Mx?oc=5",
+          "publishedAt": "2026-11-30T08:00:00.000Z",
+          "topic": "vendor",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "vendor-1797554461285-2-2",
+          "title_en": "Cato Networks、AIエージェントによる有害な操作を実行前に阻止するAgentSenseを発表 - Unite.AI",
+          "title": "Cato Networks、AIエージェントによる有害操作を実行前に阻止する「AgentSense」を発表",
+          "summary": "Cato Networksが、AIエージェントの安全な運用を支援するセキュリティ機能「AgentSense」を発表しました。本製品はAIエージェントによる有害な操作を実行前にリアルタイムで検知・阻止します。",
+          "importance": "中",
+          "keywords": [
+            "Cato Networks",
+            "AIエージェント",
+            "AgentSense"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUjJ1czQ3NmtTd0ZJbXhlT0hYLWh1QVlxckd2Wkw1Zld6S1Uyd2p6X2dvb0poVGpkMHR2ZDBrR3h5WkhFeFQ4MXAtT3h1dE9DWmxwTW1QOUt3Z0pMWkFoVnctQ2xZWGZxZEF5dUc3dGR1aTdmSTFySEM0UUs1TVBxdA?oc=5",
+          "publishedAt": "2026-11-17T08:00:00.000Z",
+          "topic": "vendor",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "vendor-1797554461285-2-3",
+          "title_en": "“AIで守り、AIを守る” AI時代に必要なセキュリティ実践論 - ビジネス+IT",
+          "title": "“AIで守り、AIを守る” AI時代に必要なセキュリティ実践論",
+          "summary": "AIの普及に伴い、セキュリティ対策にAIを組み込む視点とAIシステム自体を攻撃から保護する視点の両立が重要視されています。AI時代において組織が取り組むべきセキュリティの具体的な実践論を解説しています。",
+          "importance": "中",
+          "keywords": [
+            "AIセキュリティ",
+            "セキュリティ実践論",
+            "サイバー防御"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "ビジネス+IT",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fYmk0YXhfWTF3WXdMVHNWOTlrb1o0cmM0NWtUM3R6WEYweUgxay05RzYyWUR6NzdlRVZLb29wLV8zeDZHd1RDT1hkcw?oc=5",
+          "publishedAt": "2026-10-15T07:00:00.000Z",
+          "topic": "vendor",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "vendor-1797554461285-2-4",
+          "title_en": "NTTPC「InfoSphere(R)」、 網屋「フルマネージドSASE Verona」との連携販売を強化 - Newscast.jp",
+          "title": "NTTPC「InfoSphere」、網屋「フルマネージドSASE Verona」との連携販売を強化",
+          "summary": "NTTPCの「InfoSphere」と網屋の「フルマネージドSASE Verona」が連携販売を強化しました。企業の安全なリモートアクセス環境構築やネットワークとセキュリティの一元管理の推進を目指します。",
+          "importance": "中",
+          "keywords": [
+            "NTTPC",
+            "網屋",
+            "SASE"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "Newscast.jp",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pSzV2Ql9vZ2dLVHZLdmM1c2xSSmoxeEhzTTJMS185a0xGZktUQ1kwTnpPVzkzc0tpQVpPTXc2UGpYU3JxYjc1ZjA2cTNoelk?oc=5",
+          "publishedAt": "2026-10-14T07:00:00.000Z",
+          "topic": "vendor",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "asm-1797554461285-2-6",
+          "title_en": "GMOインターネットへのサイバー攻撃、お名前.com・ConoHa WINGの復旧進捗率は20％で12時間横ばい PHPの脆弱性対策で緊急メンテナンスも実施|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+          "title": "GMOインターネットへのサイバー攻撃でサービス復旧が難航、PHP脆弱性対策の緊急メンテナンスも実施",
+          "summary": "GMOインターネットがサイバー攻撃を受けた影響で、「お名前.com」や「ConoHa WING」の復旧作業が20％で難航しています。攻撃対処と���行してPHPの脆弱性に対応するための緊急メンテナンスも実施されています。",
+          "importance": "高",
+          "keywords": [
+            "サイバー攻撃",
+            "GMOインターネット",
+            "障害復旧"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQlRJUndPbE1CT2xMZGhSM3ZEUzcwQTJMSXJjLTVOM2xvb2tpTmtIa1FnS3ZSVmZYckN6c0xLSVJoUjhVRVZlYXlIUW5YRmxmS3NyN3REbHJmNktuWDA3SzM2aHpUckJjZnJ4OXBFNzV5NzZvWXlfQ3Azb3NYRmVKN2kwM1pldnc3S3JYU1IzRlhBNE5pZHBpN2tRLTljd3hSY2c?oc=5",
+          "publishedAt": "2026-12-17T23:21:29.000Z",
+          "topic": "asm",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "asm-1797554461285-2-7",
+          "title_en": "PHPに重大な脆弱性5件、SQLインジェクション（CVE-2026-151070）や遠隔コード実行の恐れ 15件を修正、PHP 8.2～8.6の更新を公開|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+          "title": "PHPにSQLインジェクションや遠隔コード実行の重大な脆弱性、修正アップデートを公開",
+          "summary": "PHPにおいてSQLインジェクション（CVE-2026-151070）や遠隔コード実行の恐れがある重大な脆弱性が発見されました。影響を受けるPHP 8.2〜8.6向けに修正プログラムが公開されたため、速やかなアップデートが推奨されています。",
+          "importance": "高",
+          "keywords": [
+            "PHP",
+            "脆弱性",
+            "セキュリティパッチ"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "合同会社ロケットボーイズ",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVEpLSHkxSkRrU0hkSjJhcjl1Vkx2RThJVTQwdFBlMk1IeHhnR3Fyb3J5d2pCaFlNNEpMYmJOQXJ0OWNnR0oyUDBXdlFkQ2RadzlLb3VYOGpUMDM0Z1F4ZFdraW53VkFXMHl2ZEpjbHJkS2k5TzNMQ29tVWJWWGFhRWVUampSWXQ2Vzl4cXd2R0lVcEVFQ2h5dVF2clowaHd5dzF0TmN3WQ?oc=5",
+          "publishedAt": "2026-12-17T14:26:10.000Z",
+          "topic": "asm",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "asm-1797554595606-3-0",
+          "title_en": "脆弱性の発見から修正、再診断まで任せられる セキュリティサービス「TRUST SECURITY PACK」の提供を開始 - Infoseek",
+          "title": "脆弱性の発見から修正、再診断まで任せられるセキュリティサービス「TRUST SECURITY PACK」の提供を開始",
+          "summary": "脆弱性の発見から修正作業、診断後の再確認までを一貫して支援する「TRUST SECURITY PACK」の提供が開始された。セキュリティ対策の運用負荷を軽減し、継続的なリスク管理を実現する。",
+          "importance": "中",
+          "keywords": [
+            "TRUST SECURITY PACK",
+            "脆弱性診断",
+            "セキュリティサービス"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "Infoseek",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlcmtQVnF5TmRVZ21Wd2htRm8xbzhpOEZ4SjJfTHJKc3BpQTkyUC1yZER2cV9jQWU2b0MxczZJQTVGRGJxMkk0NUhZeWt1NGV3UU95QXhYRl9veVd6T3A0MkVnOERXS2pnU2duVlpyeUJOdw?oc=5",
+          "publishedAt": "2026-12-17T07:45:24.000Z",
+          "topic": "asm",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "asm-1797554595606-3-1",
+          "title_en": "NEC、マルチクラウドの設定ミスと脆弱性を検出するCNAPP「Cloudbase」を販売 - IT Leaders",
+          "title": "NEC、マルチクラウドの設定ミスと脆弱性を検出するCNAPP「Cloudbase」を販売",
+          "summary": "NECがマルチクラウド環境に対応したCNAPPソリューション「Cloudbase」の取り扱いを開始した。クラウド上の設定ミスやセキュリティ脆弱性を自動検出し、リスク可視化と対策を強化する。",
+          "importance": "中",
+          "keywords": [
+            "NEC",
+            "Cloudbase",
+            "CNAPP"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "IT Leaders",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KaXZCR2l5YW0zbEtlS21CN0x1M1h0eUFMQnJONFV1X1lZbjFLUTJ0M2h1dmpCaGRIYlduV1FLdl9TRF9RY0NxN3F6UXZFSlJSN0w0?oc=5",
+          "publishedAt": "2026-12-17T04:55:54.000Z",
+          "topic": "asm",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "asm-1797554595606-3-2",
+          "title_en": "Trust株式会社、ソースコードからAIで脆弱性を診断する「Webアプリケーション脆弱性診断サービス」を提供開始 - 朝日新聞",
+          "title": "Trust株式会社、ソースコードからAIで脆弱性を診断する「Webアプリケーション脆弱性診断サービス」を提供開始",
+          "summary": "Trust株式会社がAI技術を活用し、ソースコードから直接脆弱性を検出するWebアプリケーション診断サービスの提供を開始した。開発プロセスの早期段階で効率的にセキュリティ上の問題を特定できる。",
+          "importance": "中",
+          "keywords": [
+            "AI脆弱性診断",
+            "ソースコード診断",
+            "Webアプリケーション"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FbUh5WTFqNDF0NWxsNUZpZi05YjdZWnBMdjhKR09ncWNncEN4Y0Rtcy1vWnZsZDRtSFpGRU1ZbjNKaXRaRkhER1FFYmFJMWxZRUlJdWNnc1V5MWc?oc=5",
+          "publishedAt": "2026-12-16T21:09:32.000Z",
+          "topic": "asm",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "asm-1797554595606-3-3",
+          "title_en": "アタックサーフェス管理市場が56.7％増 ITRが指摘する「可視化の次」の役割 - ITmedia",
+          "title": "アタックサーフェス管理市場が56.7％増 ITRが指摘する「可視化の次」の役割",
+          "summary": "ITRの調査によると、アタックサーフェス管理（ASM）市場が前年比56.7％増と急成長を記録している。デジタル資産の単なる可視化を超え、リスク対応の優先順位付けや標準化といった次のフェーズが求められている。",
+          "importance": "中",
+          "keywords": [
+            "アタックサー���ェス管理",
+            "ASM",
+            "市場動向"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BQm9Na1FwX0ZxSDF1UnBqbzhvV21TM1B4N1FSOGtVcWowUVRWWUNybUtwcGVkN3hOYjFELVd1eWNxQ2hXTVhTMnJEbmdOUnkwT3JRZVNCRFY4NDZfU21TQ2ZFeld4Mi0tTWJLZzZzeEdNVVlF?oc=5",
+          "publishedAt": "2026-12-10T23:00:00.000Z",
+          "topic": "asm",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "asm-1797554595606-3-4",
+          "title_en": "攻撃対象領域管理（ASM）市場、2035年に100億米ドル規模へ拡大予測｜サイバー攻撃の高度化とデジタル資産の可視化需要が成長を後押し - Newscast.jp",
+          "title": "攻撃対象領域管理（ASM）市場、2035年に100億米ドル規模へ拡大予測｜サイバー攻撃の高度化とデジタル資産の可視化需要が成長を後押し",
+          "summary": "攻撃対象領域管理（ASM）のグローバル市場が、2035年までに100億米ドル規模へ拡大するとの予測が発表された。高度化するサイバー攻撃への対抗やデジタル資産の全体像把握に対する需要の高まりが市場成長を牽引している。",
+          "importance": "中",
+          "keywords": [
+            "攻撃対象領域管理",
+            "ASM",
+            "市場予測"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "Newscast.jp",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GUVdFajl4Rlo1UEJfWXkwRUs0N01weS05dUVlaHRKNnJoMHpUaW9CSTJXb0FuSE1UNnpoQWl5QVhSQ2s0bFBvekR4THR4MVU?oc=5",
+          "publishedAt": "2026-11-24T08:00:00.000Z",
+          "topic": "asm",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "asm-1797554595606-3-5",
+          "title_en": "ユナイテッド・スーパーマーケット・ホールディングス株式会社が Securify で実践する、現業部門を巻き込んだ継続的リスク管理 - ScanNetSecurity",
+          "title": "ユナイテッド・スーパーマーケット・ホールディングスがSecurifyで実践する、現業部門を巻き込んだ継続的リスク管理",
+          "summary": "ユナイテッド・スーパーマーケット・ホールディングスが脆弱性管理ツール「Securify」を導入した事例が紹介されている。開発・運用の現業部門を巻き込んだ運用体制を構築し、継続的なサイバーリスク管理を実践している。",
+          "importance": "中",
+          "keywords": [
+            "Securify",
+            "リスク管理",
+            "導入事例"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "ScanNetSecurity",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52QjdjcXhiX3ltOVN1MjBhVVdWWjRtUnJGUzBMS2t5djRoMmlDOXgxZ3FMeWI5UlZCcm5EWUlQdmdiZzdOeW5ySWVVVzc1TVAyZTFpc3ZjaXB3UnpWUjFuWHNZTGZhLUN0QUJHNw?oc=5",
+          "publishedAt": "2026-11-17T08:00:00.000Z",
+          "topic": "asm",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "ai-1797554764007-4-0",
+          "title_en": "【ＡＩ半導体の省電力化に新技術】産総研、次世代トランジスタ開発が前進、日本の半導体製造装置大手３社が支える研究基盤 - https://kabu-ir.com/",
+          "title": "【AI半導体の省電力化に新技術】産総研、次世代トランジスタ開発が前進、日本の半導体製造装置大手3社が支える研究基盤",
+          "summary": "産業技術総合研究所（産総研）が、AI半導体の省電力化に向けた次世代トランジスタの開発で前進を見せました。本研究基盤は日本の半導体製造装置大手3社によって支えられており、さらなる技術革新が期待されています。",
+          "importance": "中",
+          "keywords": [
+            "AI半導体",
+            "省電力化",
+            "次世代トランジスタ"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "https://kabu-ir.com/",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aT1J5X3p2aU5SZm1DdzRLYkZrdGc1UmphLVF0Q3BNaDhSekQxUjIwa2t2VFFCTHk4TE9XNDUtdXNWc2g0YXNuY0l1ZFpZZWIxaTFsRA?oc=5",
+          "publishedAt": "2026-12-17T10:20:31.000Z",
+          "topic": "ai",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "ai-1797554764007-4-3",
+          "title_en": "機械学習で患者の状態変化を提示する血行動態モニタリングプラットフォーム：医療機器ニュース - MONOist",
+          "title": "機械学習で患者の状態変化を提示する血行動態モニタリングプラットフォーム",
+          "summary": "患者の状態変化を可視化・提示する機械学習技術を活用した血行動態モニタリングプラットフォームが発表されました。医療現場における迅速な意思決定や患者ケアの向上をサポートする新技術として注目されています。",
+          "importance": "中",
+          "keywords": [
+            "機械学習",
+            "血行動態",
+            "医療機器"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "MONOist",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BcTZOcG1Bc0k2SWVTQ05jNzRvQ3EzSXRDdnRCc2ROaXViVnE2ZS1PdWFSZXFUQzl6b25xZXJfZDdfMFBpQkhlb2J5UzFqRVFtZGlKNHk3Skp0bV82eFNuZW8zOGpDa3NqZjZ0SUlSMA?oc=5",
+          "publishedAt": "2026-09-08T07:00:00.000Z",
+          "topic": "ai",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "ai-1797554764007-4-4",
+          "title_en": "GPUサーバーオンプレミス導入で加速するクリエイティブ×機械学習の創作支援機能研究｜ペイントアプリ「CLIP STUDIO PAINT」を手がけるセルシスの挑戦 - NTTPCコミュニケーションズ",
+          "title": "GPUサーバーのオンプレミス導入で加速するクリエイティブ×機械学習の創作支援機能研究｜セルシスの挑戦",
+          "summary": "ペイントアプリ「CLIP STUDIO PAINT」を手がけるセルシスが、GPUサーバーのオンプレミス導入を実施しました。これにより、機械学習を活用した創作支援機能の研究開発がさらに加速しています。",
+          "importance": "中",
+          "keywords": [
+            "GPUサーバー",
+            "機械学習",
+            "セルシス"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "NTTPCコミュニケーションズ",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fNlppSldGckdIWW5vS19wVlI2QXlmQlc2SlE4Qmw1c3dOR2J6NVE5QkFLN0dYdzdyZ0Y0VHRlQU5FUzBOOTJNWmRQek12eTJUaTViczc3dk1zaG1MQkVKb0dxQzE?oc=5",
+          "publishedAt": "2026-04-20T07:00:00.000Z",
+          "topic": "ai",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "cloud-1797554764007-4-5",
+          "title_en": "IDCFクラウド障害、194組織のデータが取り出し可能に 侵入経路は特定 - 日経クロステック Active",
+          "title": "IDCFクラウド障害、194組織のデータが取り出し可能に 侵入経路は特定",
+          "summary": "IDCFクラウドで発生した障害により影響を受けていた194組織のデータが取り出し可能な状態になりました。また、セキュリティ上の問題となった侵入経路の特定も完了したと報じられています。",
+          "importance": "高",
+          "keywords": [
+            "IDCFクラウド",
+            "クラウド障害",
+            "侵入経路特定"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "日経クロステック Active",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJbktQcmFrSmxwbE9RRUhBZmtmd2dtTFhPa0prLTB5X0RSUk1lNlY2ZHVpcEdSWjF4V2FKVVBQeWNwZzYyTWdMYkNIRHA3cDFxSUpXQkozaXY2Z1V2MURJSmpHSVR1TjZaM1E?oc=5",
+          "publishedAt": "2026-12-17T20:00:00.000Z",
+          "topic": "cloud",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "cloud-1797554764007-4-6",
+          "title_en": "オラクル、お客様のAI導入を加速するOracle Cloud Universal Creditsの提供を開始 - ニコニコニュース",
+          "title": "オラクル、お客様のAI導入を加速するOracle Cloud Universal Creditsの提供を開始",
+          "summary": "オラクルが企業顧客のAI導入を推進・加速させるため、「Oracle Cloud Universal Credits」の提供を開始しました。柔軟なクラウド利用権の提供を通じて、多角的なAIプロジェクトの迅速な展開を支援します。",
+          "importance": "中",
+          "keywords": [
+            "オラクル",
+            "Oracle Cloud",
+            "AI導入"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "ニコニコニュース",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TaFgxZTdBVmJPQndUUzQ2X3JPWGoxdzdzaldqeG9Ua3I1Q1NocGZGZWRvTEhOMWNvREJaQkZNOHF5UlBCUWpGbG12ejNlQUNSSkpvTGhrdV92ajRCdHJBOHJqSkhOSHJs?oc=5",
+          "publishedAt": "2026-12-17T16:45:13.000Z",
+          "topic": "cloud",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "cloud-1797554894811-5-0",
+          "title_en": "日本国内のソフトウェアとクラウドサービスの市場規模、2029年には約6兆4000億円に。基幹業務アプリケーション市場が高成長を見込む。ITRが予想 - Publickey",
+          "title": "日本国内のソフトウェアおよびクラウドサービス市場規模、2029年には約6兆4000億円に達するとITRが予測",
+          "summary": "ITRの調査によると、日本国内のソフトウェアおよびクラウドサービス市場規模は2029年に約6兆4000億円に拡大する見込みです。特に基幹業務アプリケーション市場において高い成長率が期待されています。デジタル変革の推進に伴い、今後もクラウド移行が加速すると予測されています。",
+          "importance": "中",
+          "keywords": [
+            "クラウドサービス",
+            "市場規模",
+            "ITR"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "Publickey",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11MWxjYnRac0ZvX203U3c5OU9JN2VILVRkOXRBSkZWcEgzYVRxenlySjlfRm1wUldiRzZuS0FfRlNpbUVhZm5CMWxuOVJMOVNuRUNXamwwOVhVenAtN0JpUA?oc=5",
+          "publishedAt": "2026-12-15T14:10:19.000Z",
+          "topic": "cloud",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "cloud-1797554894811-5-1",
+          "title_en": "【第二報】当社が利用するクラウドサービス委託先への不正アクセスに伴うお取引先、当社従業員および当社サービスご利用の求職者様（ワーカー様）の一部情報漏えいについて｜ニュース - 株式会社タイミー",
+          "title": "タイミー、クラウド委託先への不正アクセスにより取引先や従業員等の情���が漏えいしたと発表（第二報）",
+          "summary": "株式会社タイミーは、利用するクラウドサービス委託先が不正アクセスを受けた件について第二報を公表しました。お取引先、自社従業員、およびサービス利用求職者の一部個人情報が漏えいしたことが確認されています。同社は影響を受ける対象者への対応とセキュリティ体制の強化を進めています。",
+          "importance": "高",
+          "keywords": [
+            "タイミー",
+            "不正アクセス",
+            "情報漏えい"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "株式会社タイミー",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xV2kzLXIyRTl5SGFGckhBOUxaZndzTUhaV0tlMzlIbEdJMHpqUDJDX0JZWTd6QWZ4X25JUmt1U05OUWttakZTZE5RT1Bld01lLWwwdw?oc=5",
+          "publishedAt": "2026-12-11T07:35:41.000Z",
+          "topic": "cloud",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "cloud-1797554894811-5-2",
+          "title_en": "アプリごとの「OAuth再実装」は不要に AWSが外部認証を統合する新機能「AWS IAM Credential Broker」が登場 - ITmedia",
+          "title": "AWS、アプリごとのOAuth再実装を不要にする新機能「AWS IAM Credential Broker」を発表",
+          "summary": "AWSは、外部認証を統合管理する新機能「AWS IAM Credential Broker」を公開しました。本機能により、開発者はアプリケーションごとにOAuth認証を再実装する必要がなくなります。外部IDプロバイダーとの連携開発コストの削減とセキュリティの向上が期待されます。",
+          "importance": "中",
+          "keywords": [
+            "AWS",
+            "OAuth",
+            "認証"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NYWhUWkRnS2RXeUtMUnBlVml3SVZ4LXQ1Wm5heVZabXA5enFXdEhlSXYwa3B4bjVXNHFBWV9oN1lWYjJ4ZlpSS1pLTmUtN0IwS09BYlJSSHpScTlFRXFFWndycmktQmZlaUdDUktzSFNNdw?oc=5",
+          "publishedAt": "2026-12-02T08:00:00.000Z",
+          "topic": "cloud",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "network-1797554894811-5-4",
+          "title_en": "中国、Palo Alto Networks製品のサイバーセキュリティ審査を開始 - eSecurity Planet",
+          "title": "中国当局、Palo Alto Networks製品に対するサイバーセキュリティ審査を開始",
+          "summary": "中国政府がセキュリティ大手Palo Alto Networksの製品を対象としたサイバーセキュリティ審査を開始しました。国家安全保障やデータセキュリティ管理への影響を評価する狙いがあるとみられます。米中間の技術摩擦に伴う規制リスクとして注目されています。",
+          "importance": "高",
+          "keywords": [
+            "Palo Alto Networks",
+            "中国",
+            "サイバーセキュリティ審査"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "eSecurity Planet",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmtLTUZQRUozcGh4X1JERjRpMXdGWG0tSW1oSC1FUF9mVi13R3RwaVd0WDFFT0R2T0RBalNNbXlRTy1BTm51cGFObXRWeGMzRzdtQ0VjRVpiUVNpUTA3X01lNTNMUUZFekpSS2JaWjVmRHdzUlh1a2w5QzVKZ3lOMmQxN21fbFFKMGhnY3JsMXk3VWl2b29mb2psWXIxcFdLalY1RzVR?oc=5",
+          "publishedAt": "2026-12-11T08:00:00.000Z",
+          "topic": "network",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "network-1797554894811-5-5",
+          "title_en": "Palo Alto、ゼロトラスト2.0を発表 現行ソリューションは不十分と指摘 - eSecurity Planet",
+          "title": "Palo Alto Networksが「ゼロトラスト2.0」を発表、現行ソリューションの不十分さを指摘",
+          "summary": "Palo Alto Networksは、従来のゼロトラストモデルの課題を解決する「ゼロトラスト2.0」を発表しました。既存のセキュリティ製品では高度化するサイバー脅威に対応しきれないと指摘しています。アクセス制御と脅威対策をより包括的に統合した次世代アプローチを提案しています。",
+          "importance": "中",
+          "keywords": [
+            "Palo Alto Networks",
+            "ゼロトラスト",
+            "セキュリティ"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "eSecurity Planet",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOXFUU2RtWW1wbV9xb3lGU3AyMGFOMXd5SDlCaGdvMzFRWF92Qzh1OWFxc2xvOTAyazM1enVvckQ5V1ZvQ2dsbjRHMkNPNktsd1BJekR1MEFnTlZrWTkwSkJqbmptS25wZWFhSDFnYkdUS200VmctWU1iSUlzbm0wQzFTS2VVRlpNUWpYYzNCcnFqenBt?oc=5",
+          "publishedAt": "2026-12-11T08:00:00.000Z",
+          "topic": "network",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "network-1797554946550-6-0",
+          "title_en": "Palo Alto Networksの調査、AIツールへの機密データ流出リスクを指摘 - remio",
+          "title": "Palo Alto Networksの調査、AIツールへの機密データ流出リスクを指摘",
+          "summary": "Palo Alto Networksの調査により、企業におけるAIツールの利用に伴う機密データの流出リスクが浮き彫りとなりました。AIツールの急速な普及に伴い、適切なデータ管理とセキュリティ対策の徹底が求められています。",
+          "importance": "高",
+          "keywords": [
+            "Palo Alto Networks",
+            "AIツール",
+            "データ流出"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "remio",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVzl2WkY0TEV2U2lyZEN2QzZLSzZTak5EU2Nzb2dSRzdOZDFXR2QwTDdEdzRzbFRNZDI0UnFkdVI1RHRaX2dZS2o4bTVYZXVLeTFTdWRBX2lORjMxZGJWUWEwaDhQOGM2SFBHMU1la0VCVTBIa19TSnNxTHQ1VVhickExN0ZmZEk?oc=5",
+          "publishedAt": "2026-12-03T08:00:00.000Z",
+          "topic": "network",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "network-1797554946550-6-1",
+          "title_en": "11〜12月のNAS・ネットワーク機器新製品まとめ 家庭の2.5GbE化ならバッファロー「LSW-2G5」 - インターネットコム",
+          "title": "11〜12月のNAS・ネットワーク機器新製品まとめ 家庭の2.5GbE化ならバッファロー「LSW-2G5」",
+          "summary": "11月から12月にかけて発表されたNASやネットワーク機器の���製品情報がまとめられています。家庭内ネットワークの2.5GbE化を推進する選択肢として、バッファローのスイッチングハブ「LSW-2G5」などが紹介されています。",
+          "importance": "中",
+          "keywords": [
+            "NAS",
+            "ネットワーク機器",
+            "バッファロー"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "インターネットコム",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XQXVhVS00MUdUZUN5ZndyS0t5VDNBVjJBUWtDamZzZVZGLVZZaHpVTzJKcDBjQXVScFJLcVp2MzhjVDhpQ3VYWlMzTmdWVGZTZkFUMDdzOVRDcUJQYmlpdUdWOVBDTi0wcTlhSUdvUdIBdEFVX3lxTE5fQTNGN0oxOUVJUi13UGNmcXM5YUM3SmQzUHdyRmpxODhZWmNJQXBnbVlzOTZyYXJXWE5nR1pReGItOFUyMlBLLUZwLUoyMEk5S0RQNDdEdGV1cGlqb0tMdnY2UnpVZzBQQXZnZ1hOS3gzSHpo?oc=5",
+          "publishedAt": "2026-12-02T05:00:00.000Z",
+          "topic": "network",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "network-1797554946550-6-2",
+          "title_en": "アルファネット、AIとホワイトハッカーによる「AI ネットワーク脆弱性診断サービス」を提供開始 - Infoseek",
+          "title": "アルファネット、AIとホワイトハッカーによる「AI ネットワーク脆弱性診断サービス」を提供開始",
+          "summary": "アルファネットがAI技術とホワイトハッカーの知見を融合した新たなネットワーク脆弱性診断サービスの提供を開始しました。高度化するサイバー攻撃に対応し、効率的かつ高精度なセキュリティ診断を実現します。",
+          "importance": "中",
+          "keywords": [
+            "アルファネット",
+            "ホワイトハッカー",
+            "脆弱性診断"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "Infoseek",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83eFlzTFZjWkZQNmhZTmZMd2ppcVNRbkkxTmwzQTdsdWRhU2ppUVB0bDBvSjhmQ1Z6R1RobDRFSEtRWWd3RXFvT1ltUXdoZUFMSXVaWmsydWFJOTJzaWNwNjJIZ3RWdlV0Mm1DSWFqYjJWUQ?oc=5",
+          "publishedAt": "2026-12-01T08:00:00.000Z",
+          "topic": "network",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "enterprise-1797554946550-6-3",
+          "title_en": "三菱ケミカル、年12万件の請求書業務を自動化 決め手は既存システムとの「つなぎ込み」 - ITmedia",
+          "title": "三菱ケミカル、年間12万件の請求書業務を自動化 決め手は既存システムとの「つなぎ込み」",
+          "summary": "三菱ケミカルが年間12万件におよぶ請求書処理業務の自動化を達成しました。既存の社内システムとスムーズに連携させる「つなぎ込み」が、プロジ���クト成功の鍵となったことが明かされています。",
+          "importance": "中",
+          "keywords": [
+            "三菱ケミカル",
+            "請求書業務自動化",
+            "システム連携"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PRGhjWDNwSDlxcEc4ZlQyclI1SkY1SHRjWjA4emlQUWd1Skczd0dlbTdrUGo2dVFrdHJDamczdl9qS3RJaEVGbV90S2ZvVTYxOUwwVWw1akllZ3U1OHZOQnJwTGFkTDFmUTB6ZGxMak94azRt?oc=5",
+          "publishedAt": "2026-12-17T22:00:00.000Z",
+          "topic": "enterprise",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "enterprise-1797554946550-6-6",
+          "title_en": "パソナグループ、20年来の基幹業務システムを刷新中 クラウド基盤にOCI採用 - EnterpriseZine",
+          "title": "パソナグループ、20年来の基幹業務システムを刷新中 クラウド基盤にOCI採用",
+          "summary": "パソナグループが約20年間にわたり運用してきた基幹業務システムの刷新を進めています。新たなクラウドインフラ基盤としてOracle Cloud Infrastructure（OCI）を採用し、業務基盤の強化を図っています。",
+          "importance": "中",
+          "keywords": [
+            "パソナグループ",
+            "基幹システム",
+            "OCI"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "EnterpriseZine",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuWTQtUnFmMXJvbGhiUzVMSkpYNzZFQVBZRG4ycUM3d0FjN2N0Z2RudlpUSkVKUHdOOGdwV3RKTTQyei13Um5qdVQxdVVrYmxXVFlGTFdR?oc=5",
+          "publishedAt": "2026-12-15T06:14:00.000Z",
+          "topic": "enterprise",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "enterprise-1797554946550-6-7",
+          "title_en": "Gartner、エージェント型AIによってエンタープライズ・アプリケーション向け支出の2,340億ドルがリスクにさらされるとの見解を発表 | 編集部が読み解く! 3行でわかるテックニュース - thinkit.co.jp",
+          "title": "Gartner、エージェント型AIにより2,340億ドル規模のエンタープライズアプリ支出がリスクに直面と予測",
+          "summary": "Gartnerは、自律的にタスクを実行するエージェント型AIの台頭により、エンタープライズ・アプリケーション向け支出の2,340億ドルが影響を受けるとの予測を発表しました。従来のソフトウェア市場やIT投資戦略に変化をもたらす可能性が指摘されています。",
+          "importance": "中",
+          "keywords": [
+            "Gartner",
+            "エージェント型AI",
+            "エンタープライズアプリ"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "thinkit.co.jp",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rUTBlLWVIbDdQZ3lpVXdVZjA5WS00S3VhY3o4T1FtZ2JpcFRHUWJrTlVwYzJEZXJkeFhSeHZCWGZtOHZaY3lkSEtvVQ?oc=5",
+          "publishedAt": "2026-12-09T11:29:39.000Z",
+          "topic": "enterprise",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "enterprise-1797555110607-7-0",
+          "title_en": "HENNGE、企業向けのネットワークアクセス制御サービス「HENNGE Mesh Network」に海外から国内SaaSへの接続や固定IPの新機能を提供 - INTERNET Watch",
+          "title": "HENNGE、企業向けネットワークアクセス制御サービス「HENNGE Mesh Network」において海外からの国内SaaS接続や固定IPなどの新機能を提供",
+          "summary": "HENNGEは、企業向けネットワークアクセス制御サービス「HENNGE Mesh Network」の新機能を発表しました。海外拠点から国内SaaSへのセキュアな接続機能や固定IPアドレス対応が追加され、企業のグローバルな安全利用を支援します。",
+          "importance": "中",
+          "keywords": [
+            "HENNGE",
+            "アクセス制御",
+            "SaaS"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "INTERNET Watch",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwVXNzOG50d0JaQ3BpZW9MR3dTb3FvWXRFcjJBRU9ydEtNNEFWcVplT0RlbnRNUDlsWHk1NjJheTIwRDZFRnowTmU1QXBJTk5aZkVZV1YzV1p1R1JzMFVmSUxRYlJocnZRNmg4?oc=5",
+          "publishedAt": "2026-12-08T08:00:00.000Z",
+          "topic": "enterprise",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "enterprise-1797555110607-7-1",
+          "title_en": "情報システム・DX推進部門向け｜Claude Codeで進める社内FDE育成の進め方レポート【2026年12月版】 - PR TIMES",
+          "title": "情報システム・DX推進部門向け｜Claude Codeで進める社内FDE育成の進め方レポート【2026年12月版】",
+          "summary": "情報システムおよびDX推進部門を対象に、Claude Codeを活用した社内FDE（エンジニア）育成に関する活用レポートが公開されました。生成AIを用いた人材育成とDX施策の実践的な進め方が紹介されています。",
+          "importance": "中",
+          "keywords": [
+            "Claude Code",
+            "DX推進",
+            "FDE育成"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "PR TIMES",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zRTFWUkF6TkZZSDdTUG5CVFl3WjVHbG1HTEFTZVZTWU1WN2Q2dUtLdWZfRFAzbHlybUtxcTdxTXdYUzJtcG82cHNoMk9falRvU3F5bmlBR2JrbUVmY0JzQUoxZVZkdW5BQWc?oc=5",
+          "publishedAt": "2026-12-04T08:00:00.000Z",
+          "topic": "enterprise",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "vendor-1797554399619-1-3",
+          "title_en": "ソリトンシステムズ【3040】 バランスシート - ストレイナー",
+          "title": "ソリトンシステムズ【3040】 バランスシート",
+          "summary": "ITセキュリティベンダーであるソリトンシステムズのバランスシート（貸借対照表）データです。同社の資産・負債・純資産の状況など財務基盤を示しています。",
+          "importance": "低",
+          "keywords": [
+            "ソリトンシステムズ",
+            "バランスシート",
+            "財務情報"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "ストレイナー",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RVHFGUHdmU3Y5VjhqM3g4WVJ0dTF5TkQ4Ylo5QnNfN3M5RERqenczRVM0aFJmQnZ2elJNSlQ4TVVGUmxZVDNveDgwaXdtWmdyYndWMUtQRkE3dVB6SkI5LVRueF93VEQ3dVlwLVlKalE1Uk1Q?oc=5",
+          "publishedAt": "2026-12-17T13:19:41.000Z",
+          "topic": "vendor",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "vendor-1797554399619-1-6",
+          "title_en": "Cloudflare Clef 2：リポジトリの事実 vs 未確認の主張 - OrcaRouter",
+          "title": "Cloudflare Clef 2：リポジトリの事実 vs 未確認の主張",
+          "summary": "Cloudflareのオープンソースプロジェクト「Clef 2」に関するリポジトリの実態と未確認の情報・主張を整理・分析した解説記事です。実際のコードベースの仕様とネット上の噂のギャップを検証しています。",
+          "importance": "低",
+          "keywords": [
+            "Cloudflare",
+            "Clef 2",
+            "オープンソース"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GbHozc19DNlhvTUctRjBXeDI0amtlRV95WFBfSDdkRkI1dXBfQlZHRTVXOTJqNFU3QURuZGJGNHJqejJlb0NOR29kMzlUMEF1Mm1mcTFBTXA2S1E0N3BxenNPOA?oc=5",
+          "publishedAt": "2026-12-17T03:31:08.000Z",
+          "topic": "vendor",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "vendor-1797554461285-2-5",
+          "title_en": "国内最大のネットワークとセキュリティの祭典、Interop26に出展しました。 - 株式会社マクニカ",
+          "title": "国内最大級のネットワーク・セキュリティ展示会「Interop26」にマクニカが出展",
+          "summary": "株式会社マクニカが、国内最大級のネットワークおよびセキュリティのイベント「Interop26」に出展しました。最新のセキュリティソリューションやネットワーク技術の展示・紹介を行いました。",
+          "importance": "低",
+          "keywords": [
+            "マクニカ",
+            "Interop",
+            "展示会"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "株式会社マクニカ",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUWlHMlpIaTB1ZmE4ankwcDlCaktXQU14OE5KT0Z1T0RZTE9CcUZLclZSU19IaVhYOVhBOWRBY1BOaVRjMVNkSFhjbXlUakV0b00wR0o4cUx6RjJ6NlptaGhseF9VTHFhcEVVcllKcUR4YVJyRkVsTGZ0aTdQZW1HVDRBTzVoX0R1ak1iZlRJQnh1UQ?oc=5",
+          "publishedAt": "2026-09-07T11:50:23.000Z",
+          "topic": "vendor",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "ai-1797554595606-3-6",
+          "title_en": "AIエージェント開発会社カオスマップ2026を公開｜30社を5カテゴリーに分類。生成AIを導入している企業は44.0%に - 山陽新聞",
+          "title": "AIエージェント開発会社カオスマップ2026を公開｜30社を5カテゴリーに分類、生成AI導入率は44.0%に",
+          "summary": "2026年版のAIエージェント開発企業カオスマップが公表され、主要30社が5つの領域に分類整理された。あわせて企業の生成AI導入率が44.0%に達している実態調査データも公開されている。",
+          "importance": "低",
+          "keywords": [
+            "AIエージェント",
+            "カオスマップ",
+            "生成AI導入率"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "山陽新聞",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PZGJkaGRobHNtaV83dWxPRnZHNDJqMjFRdnJoLUlqVzVaelFZQy13WTRPTHEwYjNsdDZLQWhucVZTUUtjcnItc09iWXVMd0RsUVE?oc=5",
+          "publishedAt": "2026-12-17T18:23:08.000Z",
+          "topic": "ai",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "ai-1797554595606-3-7",
+          "title_en": "建設・不動産の6割が生成AIを導入。それでも7割が「情報が埋もれて見つからない」経験 - ニコニコニュース",
+          "title": "建設・不動産の6割が生成AIを導入、それでも7割が「情報が埋もれて見つからない」経験",
+          "summary": "建設・不動産業界の約6割が生成AIを導入済みである一方、約7割の利用者が「必要な社内情報が埋もれて見つからない」課題に直面している。AI導入に伴うデータ管理や検索性の改善が今後の課題として挙げられている。",
+          "importance": "低",
+          "keywords": [
+            "生成AI",
+            "建設・不動産",
+            "利用実態調査"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "ニコニコニュース",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aSkxSMGt1SVVyd2h3b3ZtMm43UzV3MEhJV0hrM2huT3NGM19tLUF1RG9CWGlSZEJfWllHbmxuUmZMcFVIbXAyYkxkc3Q5Z0ZOVVRxZGdGSGhCYXZ3bTdIeVFDTkhyNmpQ?oc=5",
+          "publishedAt": "2026-12-17T11:00:31.000Z",
+          "topic": "ai",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "ai-1797554764007-4-1",
+          "title_en": "生成AIの導入が進むほど「事例」、情報収集段階では「ツール」。情報ニーズは活用段階で変わる――WEELがアンケート結果を公開 - PR TIMES",
+          "title": "生成AIの導入が進むほど「事例」、情報収集段階では「ツール」。情報ニーズは活用段階で変わる――WEELが��ンケート結果を公開",
+          "summary": "株式会社WEELが生成AIの活用に関するアンケート調査結果を公開しました。初期の情報収集段階ではツールの情報が求められる一方、導入が進むにつれて具体的な活用事例へのニーズが高まることが明らかになりました。",
+          "importance": "低",
+          "keywords": [
+            "生成AI",
+            "活用事例",
+            "アンケート調査"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "PR TIMES",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ORFlRQnVMUWdpZ3dEU0l3MnJHS3dLcFktUEZtM0d5NXBublVjQkJEcENDTE5ISGlzaG9LRkdVeWtPbXg0UktRLVROT0NScDVwX3BUeFpYb2hKTnFiS1NFcEJIT0l3WXlZd3c?oc=5",
+          "publishedAt": "2026-12-17T03:00:02.000Z",
+          "topic": "ai",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "ai-1797554764007-4-2",
+          "title_en": "ChatGPT登場前、何がAIの転機になったのか『MITテクノロジーレビュー［日本版］』が創刊10周年記念番組を12月15日から配信 - PR TIMES",
+          "title": "ChatGPT登場前、何がAIの転機になったのか『MITテクノロジーレビュー［日本版］』が創刊10周年記念番組を12月15日から配信",
+          "summary": "『MITテクノロジーレビュー［日本版］』が創刊10周年を記念した特別番組を12月15日より配信します。番組ではChatGPTが登場する前のAI分野における歴史的な転機や技術革新について振り返ります。",
+          "importance": "低",
+          "keywords": [
+            "MITテクノロジーレビュー",
+            "ChatGPT",
+            "10周年記念番組"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "PR TIMES",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FdHRMTjFPWFdQZTdmbktOdkJldVhwVV84eWxwcE41RnlfQmt5Sm1PSl9WbmZYSDB6dENfVjJmSU5UYURfcmhOUnZscVZkZ2hxWW1MWkhUbWY5YmEyM2ZETC1MWGRWbGRybHc?oc=5",
+          "publishedAt": "2026-12-15T03:40:04.000Z",
+          "topic": "ai",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "cloud-1797554764007-4-7",
+          "title_en": "日本のクラウド型量子コンピューティング市場の規模・シェア・動向、および2026年～2036年の予測 - ニコニコニュース",
+          "title": "日本のクラウド型量子コンピューティング市場の規模・シェア・動向、および2026年～2036年の予測",
+          "summary": "日本におけるクラウド型量子コンピューティング市場の規模、シェア、最新動向に関する調査レポートが公開されました。本レポートでは2026年から2036年までの長期的な市場予測が分析されています。",
+          "importance": "低",
+          "keywords": [
+            "量子コンピューティング",
+            "クラウド型",
+            "市場予測"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "ニコニコニュース",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNdHl5REllM3dpekoyRE9JUlRnYkpLdEVLZ3ExUUpOcmhkUnE1OTNfYTN3b28tLS1sWUtRVWhyelhON251eXJOZXptN202T2FXdE85VE8xV3FCWkVlWG1NYW51UU5uT01RVC1sVlRIY1pseEE?oc=5",
+          "publishedAt": "2026-12-17T08:36:17.000Z",
+          "topic": "cloud",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "cloud-1797554894811-5-3",
+          "title_en": "Oracle AI Database@Azure, Google Cloud, AWS：技術記事一覧 | oracle4engineer - Oracle Blogs",
+          "title": "Azure、Google Cloud、AWS対応の「Oracle AI Database」に関する技術記事一覧が公開",
+          "summary": "Oracle Blogsにて、各種主要ク���ウド基盤上で動作する「Oracle AI Database」の技術記事一覧が掲載されました。Azure、Google Cloud、AWSと連携したデータベース構築や運用技術についてまとめられています。マルチクラウド環境でのAI活用を検討するエンジニア向けの情報が提供されています。",
+          "importance": "低",
+          "keywords": [
+            "Oracle",
+            "マルチクラウド",
+            "データベース"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "Oracle Blogs",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLVhMMFgyNk9HOGl0dzdLNGFSeFpudEVEWThXbWJwaEZRVk5GYXozNTZwbFhEOFBmZ2RtbUlyaXZIM3lKMjZMU3RfYU92bWpYQmVzU0V6RFlGQVVTUk1VYmFZejdjaVZQLU5nUENWRkI5eVc1UThBay1NcngwVGh1MHBWckNSdUx0NWpyTHBpcw?oc=5",
+          "publishedAt": "2026-11-16T08:00:00.000Z",
+          "topic": "cloud",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "network-1797554894811-5-6",
+          "title_en": "ソフトウェア定義広域ネットワーク（SD-WAN）市場は、2026年に115億2000万米ドル、2036年には884億1000万米ドルに達すると予測されている。 - ドリームニュース",
+          "title": "SD-WAN市場規模、2036年には884億1000万米ドルに達すると予測",
+          "summary": "ソフトウェア定義広域ネットワーク（SD-WAN）市場に関する予測レポートが発表されました。市場規模は2026年の115億2000万米ドルから、2036年には884億1000万米ドルに拡大すると見込まれています。企業のクラウド移行や分散拠点間通信の需要増が市場成長を牽引しています。",
+          "importance": "低",
+          "keywords": [
+            "SD-WAN",
+            "市場予測",
+            "ネットワーク"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "ドリームニュース",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCbjhFdFl2UTh2STRhWnd0Z09QR08xLUVFUzcydkU3bnE4dlNGSnNUV1hGWDhXMUk0T21VTDlOSGh2Sm1JMnM2V053NnMtcGpDQ3o4?oc=5",
+          "publishedAt": "2026-12-11T05:30:00.000Z",
+          "topic": "network",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "network-1797554894811-5-7",
+          "title_en": "ウェブアプリケーションファイアウォール市場の規模、シェア、分析 2035 - Market Research Future",
+          "title": "2035年までのウェブアプリケーションファイアウォール（WAF）市場規模・シェア分析レポート",
+          "summary": "Market Research Futureがウェブアプリケーションファイアウォール（WAF）市場の分析結果を公表しました。2035年までの市場規模、シェア推移、および成長要因が詳しく分析されています。Webアプリケーションに対するサイバー攻撃の増加に伴い、WAF需要の堅調な拡大が予想されています。",
+          "importance": "低",
+          "keywords": [
+            "WAF",
+            "市場分析",
+            "セキュリティ"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "Market Research Future",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbldyallNU2JmSmFlX2ZNUnFaaGc4djBteVZFbFp6VjhtYlMtUHM0bU9nM053QmpNOFhNTVo1RTNzeHoyM1V5dlNQOTJrYVJVZnoyUVFtekl1ckVUdnByWnJqMWpyVHpyQzV5N09BR2xicV9aRXdDMWkzd19TLTVCc2N5OTZreFJwaXZWZg?oc=5",
+          "publishedAt": "2026-12-06T08:00:00.000Z",
+          "topic": "network",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "enterprise-1797554946550-6-4",
+          "title_en": "1000人調査で見えた企業法務の現状と課題、住友商事など大手企業の事例も紹介 - 日経クロステック Active",
+          "title": "1000人調査で見えた企業法務の現状と課題、住友商事など大手企業の事例も紹介",
+          "summary": "法務担当者1,000人を対象とした調査により、企業法務におけるデジタル化の動向や抱える課題が明らかになりました。住友商事など大手企業における業務改革の具体的な取り組み事例も取り上げられています。",
+          "importance": "低",
+          "keywords": [
+            "企業法務",
+            "住友商事",
+            "調査レポート"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "日経クロステック Active",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kMDl5X2pmR3BydzBvMGRlWXBlbHliUnJKMlpzRG5wMkZ2VlhQQm9xTEdqazVscTNRekVSN0l6cHhvYXdFcDVKaFQya0IxNzhnX3F4S0FlVFpaS05kWXZSMmZsbHZGQQ?oc=5",
+          "publishedAt": "2026-12-16T15:00:00.000Z",
+          "topic": "enterprise",
+          "upCount": 0,
+          "downCount": 0
+        },
+        {
+          "id": "enterprise-1797554946550-6-5",
+          "title_en": "【AI導入の費用と効果を公開調査8件で分析】効果が出た企業の91.6%は業務の効率化、売上・利益の向上は3.9%｜ネクストスケール調べ - 山陽新聞",
+          "title": "AI導入の費用と効果を公開調査8件で分析、効果実感企業の91.6%が業務効率化と回答",
+          "summary": "ネクストスケールが公開調査8件を分析した結果、AI導入で効果を得た企業の91.6%が「業務効率化」を理由に挙げていることがわかりました。一方で、売上や利益の向上に繋がった企業は3.9%にとどまる現状が示されています。",
+          "importance": "低",
+          "keywords": [
+            "AI導入",
+            "業務効率��",
+            "調査分析"
+          ],
+          "is_followup": false,
+          "progress": null,
+          "source": "山陽新聞",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54ajUxdG1tWTZaMnkyODhtS3ZqbDVwSVEwSGhBN25vLUVsZDgtTG5aRGNuYWh2QnRpSDdLcE1pQTNUam5VTldJTm9lOEFGRGVLOVE?oc=5",
+          "publishedAt": "2026-12-15T20:43:14.000Z",
+          "topic": "enterprise",
+          "upCount": 0,
+          "downCount": 0
+        }
+      ]
     }
   },
-  "lastUpdated": "2026-12-17T01:53:35.727Z"
+  "lastUpdated": "2026-12-18T00:51:50.607Z"
 }
