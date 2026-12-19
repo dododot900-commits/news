@@ -2,18 +2,25 @@
   "topic": "ai",
   "articles": [
     {
-      "title": "AIエージェント開発会社カオスマップ2026を公開｜30社を5カテゴリーに分類。生成AIを導入している企業は44.0%に - 山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PZGJkaGRobHNtaV83dWxPRnZHNDJqMjFRdnJoLUlqVzVaelFZQy13WTRPTHEwYjNsdDZLQWhucVZTUUtjcnItc09iWXVMd0RsUVE?oc=5",
-      "description": "AIエージェント開発会社カオスマップ2026を公開｜30社を5カテゴリーに分類。生成AIを導入している企業は44.0%に&nbsp;&nbsp;山陽新聞",
-      "source": "山陽新聞",
-      "publishedAt": "2026-12-17T18:23:08.000Z"
+      "title": "シクミとイシンが提携、不動産の定型業務に生成ＡＩを使う支援を紹介 - とれまがニュース",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41Rzl0ZUZ0aUVsVmRFOXMwaEJIN0huZ2lRQkF4NnM3NXFJMjRfbFZ1NFJlUUpYaWJ2YVJfclBPeVV2LWE2cElFNExaMFFuY2xMa2NEX0Foa1JBb0NQZ3BoUmhDY2dLOGc?oc=5",
+      "description": "シクミとイシンが提携、不動産の定型業務に生成ＡＩを使う支援を紹介&nbsp;&nbsp;とれまがニュース",
+      "source": "とれまがニュース",
+      "publishedAt": "2026-12-18T09:30:18.000Z"
     },
     {
-      "title": "建設・不動産の6割が生成AIを導入。それでも7割が「情報が埋もれて見つからない」経験 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aSkxSMGt1SVVyd2h3b3ZtMm43UzV3MEhJV0hrM2huT3NGM19tLUF1RG9CWGlSZEJfWllHbmxuUmZMcFVIbXAyYkxkc3Q5Z0ZOVVRxZGdGSGhCYXZ3bTdIeVFDTkhyNmpQ?oc=5",
-      "description": "建設・不動産の6割が生成AIを導入。それでも7割が「情報が埋もれて見つからない」経験&nbsp;&nbsp;ニコニコニュース",
-      "source": "ニコニコニュース",
-      "publishedAt": "2026-12-17T11:00:31.000Z"
+      "title": "国内生成AI／AIエージェント市場規模は2027年に2000億円を突破へ - ZDNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5velRiZF8tSTVETEFweUREbW1kd01fZExsVHlUYUtlXzN1V19FZVotdnpkWjAwOXBYVHBaT3llaGlsZGYxbWhkY0g3REtvaHlpX044?oc=5",
+      "description": "国内生成AI／AIエージェント市場規模は2027年に2000億円を突破へ&nbsp;&nbsp;ZDNET Japan",
+      "source": "ZDNET Japan",
+      "publishedAt": "2026-12-18T08:59:00.000Z"
+    },
+    {
+      "title": "【矢野経済研究所プレスリリース】国内生成AI／AIエージェントに関する調査を実施（2026年） 2026年ユーザ企業の投資額における生成AI／AIエージェント市場規模は1,790億3,000万円と推計 - ドリームニュース",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3UXpRcGlJaEFQcWpUZkp6aVJrSFZ0ank3U1ByQ1FrNU93cERRRlhFSjFfaTg4VHBESmxjanpJbVZkbVhPZXBxdkc0MmV2MTN1TnZV?oc=5",
+      "description": "【矢野経済研究所プレスリリース】国内生成AI／AIエージェントに関する調査を実施（2026年） 2026年ユーザ企業の投資額における生成AI／AIエージェント市場規模は1,790億3,000万円と推計&nbsp;&nbsp;ドリームニュース",
+      "source": "ドリームニュース",
+      "publishedAt": "2026-12-18T05:30:00.000Z"
     },
     {
       "title": "【ＡＩ半導体の省電力化に新技術】産総研、次世代トランジスタ開発が前進、日本の半導体製造装置大手３社が支える研究基盤 - https://kabu-ir.com/",
@@ -21,27 +28,6 @@
       "description": "【ＡＩ半導体の省電力化に新技術】産総研、次世代トランジスタ開発が前進、日本の半導体製造装置大手３社が支える研究基盤&nbsp;&nbsp;https://kabu-ir.com/",
       "source": "https://kabu-ir.com/",
       "publishedAt": "2026-12-17T10:20:31.000Z"
-    },
-    {
-      "title": "生成AIの導入が進むほど「事例」、情報収集段階では「ツール」。情報ニーズは活用段階で変わる――WEELがアンケート結果を公開 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ORFlRQnVMUWdpZ3dEU0l3MnJHS3dLcFktUEZtM0d5NXBublVjQkJEcENDTE5ISGlzaG9LRkdVeWtPbXg0UktRLVROT0NScDVwX3BUeFpYb2hKTnFiS1NFcEJIT0l3WXlZd3c?oc=5",
-      "description": "生成AIの導入が進むほど「事例」、情報収集段階では「ツール」。情報ニーズは活用段階で変わる――WEELがアンケート結果を公開&nbsp;&nbsp;PR TIMES",
-      "source": "PR TIMES",
-      "publishedAt": "2026-12-17T03:00:02.000Z"
-    },
-    {
-      "title": "AI製品を作るのはかつてないほど簡単になった。だが、規模を拡大するのはかつてないほど難しい - Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1odnBNd013cGQzbUo2N0szendUdWpleUl1c2d3OWpMUUk3bnVueTVmQXJpcWNDOW1hV2kzQUVRb3ZkZDNVSDMwcENzVU5SOWZiMVprTl9pcGE2Tjd2M0E?oc=5",
-      "description": "AI製品を作るのはかつてないほど簡単になった。だが、規模を拡大するのはかつてないほど難しい&nbsp;&nbsp;Unite.AI",
-      "source": "Unite.AI",
-      "publishedAt": "2026-12-16T22:24:48.000Z"
-    },
-    {
-      "title": "ChatGPT登場前、何がAIの転機になったのか『MITテクノロジーレビュー［日本版］』が創刊10周年記念番組を12月15日から配信 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FdHRMTjFPWFdQZTdmbktOdkJldVhwVV84eWxwcE41RnlfQmt5Sm1PSl9WbmZYSDB6dENfVjJmSU5UYURfcmhOUnZscVZkZ2hxWW1MWkhUbWY5YmEyM2ZETC1MWGRWbGRybHc?oc=5",
-      "description": "ChatGPT登場前、何がAIの転機になったのか『MITテクノロジーレビュー［日本版］』が創刊10周年記念番組を12月15日から配信&nbsp;&nbsp;PR TIMES",
-      "source": "PR TIMES",
-      "publishedAt": "2026-12-15T03:40:04.000Z"
     },
     {
       "title": "米国で見た技術と社会の距離感【前編】 市民に「受容」される自動運転（Science Portal） - Yahoo!ニュース",
@@ -53,9 +39,16 @@
     {
       "title": "三菱UFJ銀行・三菱UFJインフォメーションテクノロジー・レッドハット・日本IBM、AI駆動型開発による金融システム変革に向けた戦略的パートナーシップを締結 - ThinkIT",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xQ2xpZlZQU0lOOVdzeVl2VHFEdVBwZnV5TUw5ak1SQjdFenEwbVF6eEZReENCQmVoQzNyRng4U1pYclR0Uld1RXQ1VQ?oc=5",
-      "description": "三菱UFJ銀行・三菱UFJインフォメーションテクノロジー・レッドハット・日本IBM、AI駆動型開発による金融システム変革に向け��戦略的パートナーシップを締結&nbsp;&nbsp;ThinkIT",
+      "description": "三菱UFJ銀行・三菱UFJインフォメーションテクノロジー・レッドハット・日本IBM、AI駆動型開発による金融システム変革に向けた戦略的パートナーシップを締結&nbsp;&nbsp;ThinkIT",
       "source": "ThinkIT",
       "publishedAt": "2026-12-13T15:02:28.000Z"
+    },
+    {
+      "title": "脳腫瘍の「薬の効き方」をリアルタイムに捉える新技術の開発へ― 日欧国際共同研究「BRAIN-OncoNAM」がHorizon Europeに採択 ― - 時事メディカル",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBkNjdXU2cwRVdUNFB3TVRpTHRRQkpmbVgtRUtMNm1vRC1tclVJZ1gyVzJadWpZd2drTDJBU0x0dXNDM1lLYWY1VmFhLUrSAVJBVV95cUxOVnd1VEQxSHVTMWtuZVE3NmhxYUowMnhNVmhBcmloUElERVNkbzBKNGk2MWJNblJkTjc2aFdoc0Y2YU9BellGalRZTS1DNXFzeHF3?oc=5",
+      "description": "脳腫瘍の「薬の効き方」をリアルタイムに捉える新技術の開発へ― 日欧国際共同研究「BRAIN-OncoNAM」がHorizon Europeに採択 ―&nbsp;&nbsp;時事メディカル",
+      "source": "時事メディカル",
+      "publishedAt": "2026-12-09T08:00:00.000Z"
     },
     {
       "title": "機械学習で患者の状態変化を提示する血行動態モニタリングプラットフォーム：医療機器ニュース - MONOist",
@@ -67,9 +60,16 @@
     {
       "title": "GPUサーバーオンプレミス導入で加速するクリエイティブ×機械学習の創作支援機能研究｜ペイントアプリ「CLIP STUDIO PAINT」を手がけるセルシスの挑戦 - NTTPCコミュニケーションズ",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fNlppSldGckdIWW5vS19wVlI2QXlmQlc2SlE4Qmw1c3dOR2J6NVE5QkFLN0dYdzdyZ0Y0VHRlQU5FUzBOOTJNWmRQek12eTJUaTViczc3dk1zaG1MQkVKb0dxQzE?oc=5",
-      "description": "GPUサーバーオンプレミス導入で加速するクリエイティブ×機械学習の創作支援機能研究｜ペイントアプリ「CLIP STUDIO PAINT���を手がけるセルシスの挑戦&nbsp;&nbsp;NTTPCコミュニケーションズ",
+      "description": "GPUサーバーオンプレミス導入で加速するクリエイティブ×機械学習の創作支援機���研究｜ペイントアプリ「CLIP STUDIO PAINT」を手がけるセルシスの挑戦&nbsp;&nbsp;NTTPCコミュニケーションズ",
       "source": "NTTPCコミュニケーションズ",
       "publishedAt": "2026-04-20T07:00:00.000Z"
+    },
+    {
+      "title": "プラント機器を低コストで実機投入できる： 機械学習を活用した熱流動場予測モデルの構築 - Mitsubishi Heavy Industries, Ltd.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnZzlNUTdGbFQ1eXJadFpMV2U1emdYYWsxNzROa0lBb2JuWkZsMlRTanZUNkVIek5tNXUwTkVWa2JhSi1jUlN5b0hpMm9XcU5wc3c4emFXaXVRUW9XZ0VjdDFrblM0NG5J?oc=5",
+      "description": "プラント機器を低コストで実機投入できる： 機械学習を活用した熱流動場予測モデルの構築&nbsp;&nbsp;Mitsubishi Heavy Industries, Ltd.",
+      "source": "Mitsubishi Heavy Industries, Ltd.",
+      "publishedAt": "2026-02-04T15:09:46.000Z"
     }
   ]
 }
