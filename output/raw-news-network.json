@@ -23,16 +23,9 @@
       "publishedAt": "2026-12-11T13:02:57.000Z"
     },
     {
-      "title": "中国、Palo Alto Networks製品のサイバーセキュリティ審査を開始 - eSecurity Planet",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmtLTUZQRUozcGh4X1JERjRpMXdGWG0tSW1oSC1FUF9mVi13R3RwaVd0WDFFT0R2T0RBalNNbXlRTy1BTm51cGFObXRWeGMzRzdtQ0VjRVpiUVNpUTA3X01lNTNMUUZFekpSS2JaWjVmRHdzUlh1a2w5QzVKZ3lOMmQxN21fbFFKMGhnY3JsMXk3VWl2b29mb2psWXIxcFdLalY1RzVR?oc=5",
-      "description": "中国、Palo Alto Networks製品のサイバーセキュリティ審査を開始&nbsp;&nbsp;eSecurity Planet",
-      "source": "eSecurity Planet",
-      "publishedAt": "2026-12-11T08:00:00.000Z"
-    },
-    {
       "title": "ソフトウェア定義広域ネットワーク（SD-WAN）市場は、2026年に115億2000万米ドル、2036年には884億1000万米ドルに達すると予測されている。 - ドリームニュース",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCbjhFdFl2UTh2STRhWnd0Z09QR08xLUVFUzcydkU3bnE4dlNGSnNUV1hGWDhXMUk0T21VTDlOSGh2Sm1JMnM2V053NnMtcGpDQ3o4?oc=5",
-      "description": "ソフトウェア定義広域ネットワーク（SD-WAN）市���は、2026年に115億2000万米ドル、2036年には884億1000万米ドルに達すると予測されている。&nbsp;&nbsp;ドリームニュース",
+      "description": "ソフトウェア定義広域ネットワーク（SD-WAN）市場は、2026年に115億2000万米ドル��2036年には884億1000万米ドルに達すると予測されている。&nbsp;&nbsp;ドリームニュース",
       "source": "ドリームニュース",
       "publishedAt": "2026-12-11T05:30:00.000Z"
     },
@@ -58,6 +51,13 @@
       "publishedAt": "2026-12-03T08:00:00.000Z"
     },
     {
+      "title": "Palo Alto Networksの調査、AIツールへの機密データ流出リスクを指摘 - remio",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVzl2WkY0TEV2U2lyZEN2QzZLSzZTak5EU2Nzb2dSRzdOZDFXR2QwTDdEdzRzbFRNZDI0UnFkdVI1RHRaX2dZS2o4bTVYZXVLeTFTdWRBX2lORjMxZGJWUWEwaDhQOGM2SFBHMU1la0VCVTBIa19TSnNxTHQ1VVhickExN0ZmZEk?oc=5",
+      "description": "Palo Alto Networksの調査、AIツールへの機密データ流出リスクを指摘&nbsp;&nbsp;remio",
+      "source": "remio",
+      "publishedAt": "2026-12-03T08:00:00.000Z"
+    },
+    {
       "title": "11〜12月のNAS・ネットワーク機器新製品まとめ 家庭の2.5GbE化ならバッファロー「LSW-2G5」 - インターネットコム",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XQXVhVS00MUdUZUN5ZndyS0t5VDNBVjJBUWtDamZzZVZGLVZZaHpVTzJKcDBjQXVScFJLcVp2MzhjVDhpQ3VYWlMzTmdWVGZTZkFUMDdzOVRDcUJQYmlpdUdWOVBDTi0wcTlhSUdvUdIBdEFVX3lxTE5fQTNGN0oxOUVJUi13UGNmcXM5YUM3SmQzUHdyRmpxODhZWmNJQXBnbVlzOTZyYXJXWE5nR1pReGItOFUyMlBLLUZwLUoyMEk5S0RQNDdEdGV1cGlqb0tMdnY2UnpVZzBQQXZnZ1hOS3gzSHpo?oc=5",
       "description": "11〜12月のNAS・ネットワーク機器新製品まとめ 家庭の2.5GbE化ならバッファロー「LSW-2G5」&nbsp;&nbsp;インターネットコム",
@@ -67,7 +67,7 @@
     {
       "title": "アルファネット、AIとホワイトハッカーによる「AI ネットワーク脆弱性診断サービス」を提供開始 - Infoseek",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83eFlzTFZjWkZQNmhZTmZMd2ppcVNRbkkxTmwzQTdsdWRhU2ppUVB0bDBvSjhmQ1Z6R1RobDRFSEtRWWd3RXFvT1ltUXdoZUFMSXVaWmsydWFJOTJzaWNwNjJIZ3RWdlV0Mm1DSWFqYjJWUQ?oc=5",
-      "description": "アルファネット、AIとホワイトハッカーによる「AI ネットワーク脆弱性診断サービス」を提供開始&nbsp;&nbsp;Infoseek",
+      "description": "アルファネット��AIとホワイトハッカーによる「AI ネットワーク脆弱性診断サービス」を提供開始&nbsp;&nbsp;Infoseek",
       "source": "Infoseek",
       "publishedAt": "2026-12-01T08:00:00.000Z"
     }

@@ -2,18 +2,25 @@
   "topic": "asm",
   "articles": [
     {
+      "title": "キヤノンITSがStrobes Security社のCTEMプラットフォーム「Strobes」の提供開始 AIによるリスク分析と攻撃者視点の検証で効果的なセキュリティ対策を支援 - Excite エキサイト",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVQkhjTUdvQTh2T0VUVGNtYzJlMmpCNVJPWkVhV3dmNE56dWZpdEJ6QlFDY3Nsb2R6MW9KY2ZOOW5Cdi0yVnM2aE9vYVJLNGNhTTdPVjlWekMwZ2dKYjdhZ1Q2d196azA5RDJhWXBBV0dKd3lTYWc?oc=5",
+      "description": "キヤノンITSがStrobes Security社のCTEMプラットフォーム「Strobes」の提供開始 AIによるリス��分析と攻撃者視点の検証で効果的なセキュリティ対策を支援&nbsp;&nbsp;Excite エキサイト",
+      "source": "Excite エキサイト",
+      "publishedAt": "2026-12-19T19:10:00.000Z"
+    },
+    {
+      "title": "Trust株式会社、ソースコードからAIで脆弱性を診断する「Webアプリケーション脆弱性診断サービス」を提供開始 - www.tv-tokyo.co.jp",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42LVBteHdDNWJRenZ3SmhxdTZCck5HSm9BRkVKd2xFeWdIYk9adFRHQndCUGdmb1hiNmZObVlweUtpM05aR1Fhby1QMk1uQTdpaXFHcEd5Z3lJUXlIamYyWnlXZjlZUWpjNHRpQnB3?oc=5",
+      "description": "Trust株式会社、ソースコードからAIで脆弱性を診断する「Webアプリケーション脆弱性診断サービス」を提供開始&nbsp;&nbsp;www.tv-tokyo.co.jp",
+      "source": "www.tv-tokyo.co.jp",
+      "publishedAt": "2026-12-19T18:55:36.000Z"
+    },
+    {
       "title": "キヤノンITS、CTEMサービス「Strobes」を提供、AIが攻撃を試して悪用できる脆弱性を特定 - IT Leaders",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56QTh4X1Q1b3dmYUF1RTlSUUZwMEtOU0pLR1o3amowdTdwVGNyYk5tNEpqY3VNRmNXSzNSVGdueXVwN3o5MUpSbWd4NXlmVld0OURB?oc=5",
       "description": "キヤノンITS、CTEMサービス「Strobes」を提供、AIが攻撃を試して悪用できる脆弱性を特定&nbsp;&nbsp;IT Leaders",
       "source": "IT Leaders",
       "publishedAt": "2026-12-18T06:44:07.000Z"
-    },
-    {
-      "title": "包装資材EC「箱マイスター」にサイバー攻撃、15,641件の個人情報漏洩の恐れ 顧客管理用メモも対象、脆弱性悪用か - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0lROUNDLXN5TFJmTl9aQlhsRnkwd1RSODNRYTJYSGxTNHpPdk9XVGR6UWJoS1d3bmdrbkJVVWtHM0wyS2hOZjVqcGJ2SHg5UlowX0ttckl0LXBuQjVZNkRPcEF6OVkybzdRcS1oM0dwS3lIZ2VnVnkxREp5YVlDODAwNVBkdEJSMnpraDNCbnE3RnlORDVrZFd1cFYxQ0ZBZHVIeVBmXzRxVlJfdjNmRE9HSGhYZw?oc=5",
-      "description": "包装資材EC「箱マイスター」にサイバー攻撃、15,641件の個人情報漏洩の恐れ 顧客管理用メモも対象、脆弱性悪用か&nbsp;&nbsp;合同会社ロケットボーイズ",
-      "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-18T06:14:46.000Z"
     },
     {
       "title": "AWSのMedia Resource Managerに認証回避の脆弱性「CVE-2026-152803」、CVSS 9.3 未認証で管理者権限を取得される恐れ|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
@@ -30,32 +37,18 @@
       "publishedAt": "2026-12-18T04:04:31.000Z"
     },
     {
-      "title": "脆弱性管理クラウド「yamory」、2026年セキュリティレポートを公開：時事ドットコム - 時事ドットコム",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YRjUzbllCQlBZem5WbmtmeFRMcHY3YmRUc1Vrb1ZjZ185a2trakNTSVhmLV9DQ2dOMmZ2TDhBNkZxazBwcE41YTVSZTh3eUhzNjQycWZfU3BkRzBwZVRIOVVBUTE1MmlHcjJV?oc=5",
-      "description": "脆弱性管理クラウド「yamory」、2026年セキュリティレポートを公開：時事ドットコム&nbsp;&nbsp;時事ドットコム",
-      "source": "時事ドットコム",
-      "publishedAt": "2026-12-18T03:46:00.000Z"
+      "title": "GMOインターネットへのサイバー攻撃、お名前.com・ConoHa WINGの復旧進捗率は20％で12時間横ばい PHPの脆弱性対策で緊急メンテナンスも実施|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQlRJUndPbE1CT2xMZGhSM3ZEUzcwQTJMSXJjLTVOM2xvb2tpTmtIa1FnS3ZSVmZYckN6c0xLSVJoUjhVRVZlYXlIUW5YRmxmS3NyN3REbHJmNktuWDA3SzM2aHpUckJjZnJ4OXBFNzV5NzZvWXlfQ3Azb3NYRmVKN2kwM1pldnc3S3JYU1IzRlhBNE5pZHBpN2tRLTljd3hSY2c?oc=5",
+      "description": "GMOインターネットへのサイバー攻撃、お名前.com・ConoHa WINGの復旧進捗率は20％で12時間横ばい PHPの脆弱性対策で緊急メンテナンスも実施|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "source": "合同会社ロケットボーイズ",
+      "publishedAt": "2026-12-17T23:21:29.000Z"
     },
     {
-      "title": "キヤノンITSがStrobes - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UdWFVODRXMVdkN3FCal9xQUY4b0dfdFV6M0tvTmNHVjVtZEpXSVlabHoyTmlRUUh6LWhhYl94aEUtU1I3QXUyWWNKa1Y4ZlJFMHZ0Rw?oc=5",
-      "description": "キヤノンITSがStrobes&nbsp;&nbsp;ニコニコニュース",
-      "source": "ニコニコニュース",
-      "publishedAt": "2026-12-18T03:45:38.000Z"
-    },
-    {
-      "title": "生成AIで開発した内製アプリの公開前リスクを診断。NCDCが「無料セキュリティチェック」を提供開始 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrVkZZVTZQUlAydHgxOXQ4WC15ZXZzMDYwbHh3ek9lLVVIRVZMOWxTMXJUZDhfZ2JHUF9KOXNDNTFJSlUzRmlYTzRqYXZrMURvZGxkX241UVllMTdtT1BEY1FkMXpUT1ZY?oc=5",
-      "description": "生成AIで開発した内製アプリの公開前リスクを診断。NCDCが「無料セキュリティチェック」を提供開始&nbsp;&nbsp;ニコニコニュース",
-      "source": "ニコニコニュース",
-      "publishedAt": "2026-12-18T01:30:31.000Z"
-    },
-    {
-      "title": "脆弱性の発見から修正、再診断まで任せられる セキュリティサービス「TRUST SECURITY PACK」の提供を開始 - Infoseek",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlcmtQVnF5TmRVZ21Wd2htRm8xbzhpOEZ4SjJfTHJKc3BpQTkyUC1yZER2cV9jQWU2b0MxczZJQTVGRGJxMkk0NUhZeWt1NGV3UU95QXhYRl9veVd6T3A0MkVnOERXS2pnU2duVlpyeUJOdw?oc=5",
-      "description": "脆弱性の発見から修正、再診断まで任せられる セキュリティサービス「TRUST SECURITY PACK」の提供を開始&nbsp;&nbsp;Infoseek",
-      "source": "Infoseek",
-      "publishedAt": "2026-12-17T07:45:24.000Z"
+      "title": "Node.jsのJSON.parse()に重大な脆弱性（CVE-2026-143945）、認証なしでリモートコード実行の恐れ 26.15.1へ更新を - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObnowTlFZYlZUZHcyZXBNM1dSQ05sbmR1OUI4T2g2R2FqelBiYThvVmh2RWY1aHZCVjd1a3pUckFMaWJkemtvXzgyYm9NX1o4d0VsdVlWcEVFdE1KTmtmSkFaX2l6SVZTTnRWLV9PTF9sX2FEaEhLUFFBSHJ4M2VvaTgyQ3VQRGdqMkdHM24xakVRMkdiZGh5cUYyaw?oc=5",
+      "description": "Node.jsのJSON.parse()に重大な脆弱性（CVE-2026-143945）、認証なしでリモートコード実行の恐れ 26.15.1へ更新を&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "source": "合同会社ロケットボーイズ",
+      "publishedAt": "2026-12-17T23:03:36.000Z"
     },
     {
       "title": "AeyeScan、富士キメラ総研調査のWebアプリケーション脆弱性検査ツールのクラウド市場でベンダーシェア1位 - ScanNetSecurity",
@@ -63,6 +56,13 @@
       "description": "AeyeScan、富士キメラ総研調査のWebアプリケーション脆弱性検査ツールのクラウド市場でベンダーシェア1位&nbsp;&nbsp;ScanNetSecurity",
       "source": "ScanNetSecurity",
       "publishedAt": "2026-12-16T23:00:07.000Z"
+    },
+    {
+      "title": "生成AI×ホワイトハッカーで高速・高精度な脆弱性診断を実現する新プラン「フロンティア診断」を提供開始 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KVUxyeUxGVVRDZmRBNExQN2c0b1pUaWNCQ1ZienhQeV9ZdmRHSGV2anZ0RWpBNzNqTG5JQ25URUlvcXYwRzM3NVJSeXF5Rl9fUjR3QXhvX0VwNENRZEE5NDF6UmJHdDVFRHVoSXBoTkJtZw?oc=5",
+      "description": "生成AI×ホワイトハッカーで高速・高精度な脆弱性診断を実現する新プラン「フロンティア診断」を提供開始&nbsp;&nbsp;Infoseek",
+      "source": "Infoseek",
+      "publishedAt": "2026-12-16T19:40:00.000Z"
     },
     {
       "title": "アタックサーフェス管理市場が56.7％増 ITRが指摘する「可視化の次」の役割：IT調査ピックアップ - ITmedia",
@@ -81,9 +81,16 @@
     {
       "title": "スリーシェイク所属のエンジニアが「Kubestronaut」に認定 - ZDNET Japan",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nQlBhUDR3dGRFa1FWYXZWb2dGRUQ0bm0xNnV1YWQyM2FIYTBXUjdfaGZZMU1lUkRhNHhDam1QbjNtRjBTMWxrTUlYZVA5VnllYjVR?oc=5",
-      "description": "スリーシェイク所属のエンジニアが「Kubestronaut」に認定&nbsp;&nbsp;ZDNET Japan",
+      "description": "スリーシェイク��属のエンジニアが「Kubestronaut」に認定&nbsp;&nbsp;ZDNET Japan",
       "source": "ZDNET Japan",
       "publishedAt": "2026-12-10T01:00:00.000Z"
+    },
+    {
+      "title": "スリーシェイク、「BuriKaigi 2027」にブリスポンサーとして協賛 - ZDNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzX3Q0SFk2VktWUm5kVDRIYjVEZFVVSFlOM05nc1FUUU5VeURvb1J3SjlldGdiWWF2dThucmJMR09laFVmc1lvUFNWeXBPYV9xSHpn?oc=5",
+      "description": "スリーシェイク、「BuriKaigi 2027」にブリスポンサーとして協賛&nbsp;&nbsp;ZDNET Japan",
+      "source": "ZDNET Japan",
+      "publishedAt": "2026-12-08T08:00:00.000Z"
     },
     {
       "title": "攻撃対象領域管理（ASM）市場、2035年に100億米ドル規模へ拡大予測｜サイバー攻撃の高度化とデジタル資産の可視化需要が成長を後押し - Newscast.jp",
@@ -91,13 +98,6 @@
       "description": "攻撃対象領域管理（ASM）市場、2035年に100億米ドル規模へ拡大予測｜サイバー攻撃の高度化とデジタル資産の可視化需要が成長を後押し&nbsp;&nbsp;Newscast.jp",
       "source": "Newscast.jp",
       "publishedAt": "2026-11-24T08:00:00.000Z"
-    },
-    {
-      "title": "ユナイテッド・スーパーマーケット・ホールディングス株式会社が Securify で実践する、現業部門を巻き込んだ継続的リスク管理 - ScanNetSecurity",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52QjdjcXhiX3ltOVN1MjBhVVdWWjRtUnJGUzBMS2t5djRoMmlDOXgxZ3FMeWI5UlZCcm5EWUlQdmdiZzdOeW5ySWVVVzc1TVAyZTFpc3ZjaXB3UnpWUjFuWHNZTGZhLUN0QUJHNw?oc=5",
-      "description": "ユナイテッド・スーパーマーケット・ホールディングス株式会社が Securify で実践する、現業部門を巻き込んだ継続的リスク管理&nbsp;&nbsp;ScanNetSecurity",
-      "source": "ScanNetSecurity",
-      "publishedAt": "2026-11-17T08:00:00.000Z"
     },
     {
       "title": "アタックサーフェスマネジメント（ASM）とは何かを図解、専門家の製品選定のキモとは - ビジネス+IT",

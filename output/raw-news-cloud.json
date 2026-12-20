@@ -2,18 +2,25 @@
   "topic": "cloud",
   "articles": [
     {
+      "title": "NTTドコモ通信障害、ハイブリッドクラウドは機能しなかったのか 石川温のスマホ業界新聞Vol.688 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDFKV2tHdkR1RGRwMlUxOUNweDI2ZlJzZ1dnT0lMdFl4U1hDWnBRVnlvWThNRkFEQ1pRS0k5UEd3STBxVzI5eFNwTWxzRDVsM0FIYnlmWlkxX1F4ci1qYXVrTkFmbGF2U0FLa2ZEa2lua1pJMnhWSzJONWt6RElLMkhIMlI0Qkp5?oc=5",
+      "description": "NTTドコモ通信障害、ハイブリッドクラウドは機能しなかったのか 石川温のスマホ業界新聞Vol.688&nbsp;&nbsp;Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-19T11:31:11.000Z"
+    },
+    {
       "title": "AWSがクラウド投資を拡大、サウジアラビアはAIの本格導入へ移行と幹部が認める - アラブニュース",
       "url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxNcHVHRHFHNzRxME5pbEtWY2h5YVk4Skc1RVdCOWF3M1BoT0JCbWFuc2JUSVJrRHBuaDB5VFM2VmZGMEpMc2p6VE54UkM4X3k1clJYT0hyZ2EtNjI2MzBsU3pKa0RXYTdPRVNsUFhXUEJjcC1CNzBWQ2JyQXo4ckt0dEdOOTR2OHlGS0puQk5iWFl3Z0NTczBkVGhGODZuenp1X3k3SUhaeWJfQ1JfODE4YWVhRk1MY1k0NVkwN09GTEJPQW1nOG13RmZwa2dwSjBoTTlTRWNuVlc0UlNRRzhZNWJnQmQ5OUxXbWE1cFUzS2xkczQzXy1TWW5uQmhOYUNtT3ljWElTUnkyeE1sY21CQW9pUW9QTm8yYXNRczhmR2s1RUREMEowWE1yNkZaWlF0M1RUU1F0MzBDblp5Mk5jdy1Dci1uVkE2WXowa3lYd3JJR28xcW44SjhlVDlhanE1TkxLVmpzLWx3UXBZLW5XQUJtMjNWRnVIaV9FTi1Fajh1RGxXenF1ZmFzNlNvNWJKYXQtOTNISV9uRjYxcDBKbW9NWkM0SlFNLVN3SEwzeFFEc01nU0ZQU3F1REZCWFJTQm1iWXFLN1JFeWF0X3hURzlpLTZ4VDltcEt6UV9rYlVDNDV5d3c?oc=5",
       "description": "AWSがクラウド投資を拡大、サウジアラビアはAIの本格導入へ移行と幹部が認める&nbsp;&nbsp;アラブニュース",
       "source": "アラブニュース",
-      "publishedAt": "2026-12-18T21:26:45.000Z"
+      "publishedAt": "2026-12-18T22:37:11.000Z"
     },
     {
-      "title": "Black Box、AI・クラウド向けのテキサス州データセンター案件を拡大 - Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWUZzWjVYanY5WGF4aGNrS2RuU3NmS0R1TjJzLXdyMXZhclRORGllcGMtZ1lRNWFaSWEwcW5tUE4yM2VmYldPM1ZyUWNUR2c0d2lXcVdkejVIdmFIYTA1UHZCVlJ4OXN1ZTFzNF9IbTM2Sll0eXlTelgzNGJXakRtWnJSVnYtSzlSSS12Ng?oc=5",
-      "description": "Black Box、AI・クラウド向けのテキサス州データセンター案件を拡大&nbsp;&nbsp;Unite.AI",
-      "source": "Unite.AI",
-      "publishedAt": "2026-12-18T07:23:02.000Z"
+      "title": "クラウドネイティブは「退屈」になった ー「CNCFアニュアルサーベイ2025」が映し出すAI時代のインフラ現実 - ThinkIT",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBra2c0Qm85ZGtkUE16Y3h0LVVPajlRbWFiZ3pqTDItdEpHRjkxdEcyY01WUmMzTmVKY3FOa1JrYmlFeHRReFpOa1p1UQ?oc=5",
+      "description": "クラウドネイティブは「退屈」になった ー「CNCFアニュアルサーベイ2025」が映し出すAI時代のインフラ現実&nbsp;&nbsp;ThinkIT",
+      "source": "ThinkIT",
+      "publishedAt": "2026-12-18T12:23:01.000Z"
     },
     {
       "title": "Cortex Framework の新機能: ERP、CRM、エッジデータを使用して Gemini エージェントをより迅速に構築 - Google Cloud",
@@ -23,13 +30,6 @@
       "publishedAt": "2026-12-18T05:42:08.000Z"
     },
     {
-      "title": "総務省と経済産業省、データセンター・クラウドサービスの安全性に係る認証制度の検討を開始 - JAPANSecuritySummit Update",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNMjVDYnNjWk56bVpBeEZ6MWxPX1hvdUs5dEtlMmcwOXNWWS1QSGhjX1k1UkhJUGNWVjJub0FsQ2t4eWNEU3hSZzFxaXNpaEpvNDdaQnlDUU1NUQ?oc=5",
-      "description": "総務省と経済産業省、データセンター・クラウドサービスの安全性に係る認証制度の検討を開始&nbsp;&nbsp;JAPANSecuritySummit Update",
-      "source": "JAPANSecuritySummit Update",
-      "publishedAt": "2026-12-18T04:49:05.000Z"
-    },
-    {
       "title": "日本国内のソフトウェアとクラウドサービスの市場規模、2029年には約6兆4000億円に。基幹業務アプリケーション市場が高成長を見込む。ITRが予想 - Publickey",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11MWxjYnRac0ZvX203U3c5OU9JN2VILVRkOXRBSkZWcEgzYVRxenlySjlfRm1wUldiRzZuS0FfRlNpbUVhZm5CMWxuOVJMOVNuRUNXamwwOVhVenAtN0JpUA?oc=5",
       "description": "日本国内のソフトウェアとクラウドサービスの市場規模、2029年には約6兆4000億円に。基幹業務アプリケーション市場が高成長を見込む。ITRが予想&nbsp;&nbsp;Publickey",
@@ -37,11 +37,11 @@
       "publishedAt": "2026-12-15T14:10:19.000Z"
     },
     {
-      "title": "Google、法人・業務向けAIエージェント「Gemini エージェント」のグローバル展開と新機能を発表 - 窓の杜",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ocVp6ZVB4RTl1SlMtOHVpVDZ4S3BQWXpUVm9DYVlaZ19BMmhaU1VZZXFQN3pQVi1pNWJRcDFKMW1GbXJoYUVyc2pXVFQyWTY0c29vUThSV2NHZ21mMHRaay1UNTNxTmJT?oc=5",
-      "description": "Google、法人・業務向けAIエージェント「Gemini エージェント」のグローバル展開と新機能を発表&nbsp;&nbsp;窓の杜",
-      "source": "窓の杜",
-      "publishedAt": "2026-12-14T07:29:00.000Z"
+      "title": "Google、法人・業務向けAIエージェント「Gemini エージェント」のグローバル展開と新機能を発表（窓の杜） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LZTNlVEZ3SFQwSU03S3FzWlhFSnZTdFhMZnlQVVlsTjBHbHRqeFEzNVpVUC00c3FJQ25Ud05SV2VQd3VFdFFfUVpPR2dhUDI1NDZRZ1M1dE40WDhFcEhNM1lDT3hxQ1JJLXZOSzFkTC1vWlBQZ29zX0p0ek1oSGM?oc=5",
+      "description": "Google、法人・業務向けAIエージェント「Gemini エージェント」のグローバル展開と新機能を発表（窓の杜）&nbsp;&nbsp;Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-14T07:49:00.000Z"
     },
     {
       "title": "HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表。ユーザーは念のため設定や監視の強化を - Publickey",
@@ -51,11 +51,11 @@
       "publishedAt": "2026-12-13T14:22:20.000Z"
     },
     {
-      "title": "【第二報】当社が利用するクラウドサービス委託先への不正アクセスに伴うお取引先、当社従業員および当社サービスご利用の求職者様（ワーカー様）の一部情報漏えいについて｜ニュース - 株式会社タイミー",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xV2kzLXIyRTl5SGFGckhBOUxaZndzTUhaV0tlMzlIbEdJMHpqUDJDX0JZWTd6QWZ4X25JUmt1U05OUWttakZTZE5RT1Bld01lLWwwdw?oc=5",
-      "description": "【第二報】当社が利用するクラウドサービス委託先への不正アクセスに伴うお取引先、当社従業員および当社サービスご利用の求職者様（ワーカー様）の一部情報漏えいについて｜ニュース&nbsp;&nbsp;株式会社タイミー",
-      "source": "株式会社タイミー",
-      "publishedAt": "2026-12-11T07:35:41.000Z"
+      "title": "産業用AIのデータを日本国内で守る“要”に、IFSが日本市場専用クラウドを発表：製造ITニュース - MONOist",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHNWtMY1JVbjJhYnBVTUU5VzF4VVdEN3BRRWhiV2xoMGJ2ZjM1NWJySGI5NzZXYlRrUVdDUlRFdTlVa21LdWtLSENPMXRkZ0tWVDN3YjZLVGJPd1lqcFNvU1E3Q19GMVVxcU1XMkkwWQ?oc=5",
+      "description": "産業用AIのデータを日本国内で守る“要”に、IFSが日本市場専用クラウドを発表：製造ITニュース&nbsp;&nbsp;MONOist",
+      "source": "MONOist",
+      "publishedAt": "2026-12-11T08:00:00.000Z"
     },
     {
       "title": "アプリごとの「OAuth再実装」は不要に AWSが外部認証を統合する新機能「AWS IAM Credential Broker」が登場 - ITmedia",

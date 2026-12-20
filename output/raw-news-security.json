@@ -2,11 +2,46 @@
   "topic": "security",
   "articles": [
     {
-      "title": "PHP、全5系統の更新版を公開 CRITICALの脆弱性5件を含む15件を修正、悪用は未確認 - ビジネス+IT",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zTjhoalFrcFZ2c0phMUdrTHF4eS1McEMwbG15NElpRUc0SHF6ejNFams2TndCLVRhOXl1SklSb29JNVJSSV9zeDBiVzNEWkE0WXZR?oc=5",
-      "description": "PHP、全5系統の更新版を公開 CRITICALの脆弱性5件を含む15件を修正、悪用は未確認&nbsp;&nbsp;ビジネス+IT",
-      "source": "ビジネス+IT",
-      "publishedAt": "2026-12-19T00:04:00.000Z"
+      "title": "漏えいは「会員名簿の本体」の外にも majica・ノジマ・ファミマなど7件で見る、個人情報が残る場所 - innovaTopia",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1leFhzSTRyMmlsV1l0aXVVclFDS2JIa0JlYWpYQzNHanBpa0tTSnZOQVEwSE95dVBoMXdpVnh3enVDcmJES0FwQ0Q1Y2JpN0k1R2JYMFM5bHFkalBwUXVnNUlyVURPVm1HLUU2eGRQbWIzYWs?oc=5",
+      "description": "漏えいは「会員名簿の本体」の外にも majica・ノジマ・ファミマなど7件で見る、個人情報が残る場所&nbsp;&nbsp;innovaTopia",
+      "source": "innovaTopia",
+      "publishedAt": "2026-12-19T23:45:00.000Z"
+    },
+    {
+      "title": "VPN装置SMA 1000の12.4系、認証なしで設定を読まれる欠陥 修正版12.4.3-04052を公開 - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Cem9KbmRkMW1MUmt1UUpYTzNNanJIaldSODkyc1dsWW1nanNjQjNuR29qYkJ0dFVqbVE2dzhodVgza3F5aXdmWTd1Z3FxS21lYTdr?oc=5",
+      "description": "VPN装置SMA 1000の12.4系、認証なしで設定を読まれる欠陥 修正版12.4.3-04052を公開&nbsp;&nbsp;ビジネス+IT",
+      "source": "ビジ���ス+IT",
+      "publishedAt": "2026-12-19T22:45:00.000Z"
+    },
+    {
+      "title": "【解説】年末年始の前に確かめる 止めるもの・更新するもの・連絡先を決めること - innovaTopia",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9obmZDUWlCR29aVkFCNldTeUUxcUlMcWpFUFhESWR5clFUN0d2R1NvZHN4NldWSU53R08xYW5xRG5XcmJiQ2JRYm95bVlKbGlqQTd0ZV9feXJmZzg0cWtfa0Njb0JrQzhFZGhIcUdqM09id2c?oc=5",
+      "description": "【解説】年末年始の前に確かめる 止めるもの・更新するもの・連絡先を決めること&nbsp;&nbsp;innovaTopia",
+      "source": "innovaTopia",
+      "publishedAt": "2026-12-19T22:45:00.000Z"
+    },
+    {
+      "title": "CISA、ミテルとアクロニスの脆弱性10件を「悪用確認」登録 MiCollabは連邦機関に21日までの対処要求 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84bDNsZ29xdGRIMGVqeENJZjJIZ29qNHBsOGlvTUh6SVd6NklPNnpicWRLbC04RldlMXQ2eGRrX2xsQmhlN2VSN3NqYVZ1UTFJd0FwQ25BQWpNUlZLazVJNG02V3E1OHNMdlFmNlVsaTFnRGdT?oc=5",
+      "description": "CISA、ミテルとアクロニスの脆弱性10件を「悪用確認」登録 MiCollabは連邦機関に21日までの対処要求&nbsp;&nbsp;BigGo ファイナンス",
+      "source": "BigGo ファイナンス",
+      "publishedAt": "2026-12-19T15:25:00.000Z"
+    },
+    {
+      "title": "米CISA、ミテルのIP電話・会議基盤の脆弱性8件を悪用確認で登録 アクロニスの2件も（ビジネス＋IT） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92YUMzUkhjZWpEakNZMldUaTN4bnNLa09SamkyX1pzbmtMckJCazdvZWxBa1FfQTFNM0JRelVLMmZTRzJHN3d1T3FqeEVPd3V5R09NQnAzRllWQ180UzFUMXduVkZpc2NCRW9TZ2NPRXZzT3g5Z0ZWMEdwN2NlRVE?oc=5",
+      "description": "米CISA、ミテルのIP電話・会議基盤の脆弱性8件を悪用確認で登録 アクロニスの2件も（ビジネス＋IT）&nbsp;&nbsp;Yahoo!ニュース",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-19T14:55:06.000Z"
+    },
+    {
+      "title": "NHK文化センターが不正アクセスで受講者約121万人分の個人情報漏えいを発表 - サイバーセキュリティ.com",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vcVAtZldoTG5lYkRLOE80Nm5Xdkhicmh0ZFpxMkQ1TVVXZ1I5U2V4cDg2OUE3dUZjMVFOelJPQWVsNWVpb0RfdHVkdmJMNjc5THc?oc=5",
+      "description": "NHK文化センターが不正アクセスで受講者約121万人分の個人情報漏えいを発表&nbsp;&nbsp;サイバーセキュリティ.com",
+      "source": "サイバーセキュリティ.com",
+      "publishedAt": "2026-12-19T08:14:24.000Z"
     },
     {
       "title": "カバヤ食品にサイバー攻撃、「タフグミ」など全商品の出荷停止 受発注や請求書発行にも影響、情報漏洩を調査 - 合同会社ロケットボーイズ",
@@ -16,41 +51,6 @@
       "publishedAt": "2026-12-18T23:10:20.000Z"
     },
     {
-      "title": "Node.js 26系に「緊急」の脆弱性 JSON処理の欠陥、24系・22系は対象外 26.15.1で修正 - innovaTopia",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SX0JQUXhEMGtmX0dmNkJVS3lDYzRHUHdvNm1VQ0dNOVN6TE9WWUJJNFd3QkNEVTNfM0dvZ183UmstNnNQNll0N1FGbVhuSmdfNjBwT09HX0JoNlc1X1ZTMjlLS3RjSHNmemZ3WXNBUUxvLXM?oc=5",
-      "description": "Node.js 26系に「緊急」の脆弱性 JSON処理の欠陥、24系・22系は対象外 26.15.1で修正&nbsp;&nbsp;innovaTopia",
-      "source": "innovaTopia",
-      "publishedAt": "2026-12-18T22:30:00.000Z"
-    },
-    {
-      "title": "日本訪問歯科協会、1万9,129件のメールアドレスなどが漏洩のおそれ メール配信サービス「メール商人」への不正アク���スで - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORC1uRmd4RUdHaF93Q2dJRWtrdnRJbS1BUXpjdWRjUGstbTVlRGo2VFVsNk5vQ1M0RzQtcGh3V1hjOEptejQ4ZktaZUhQT3VzUzE2LWtMRWF5MkJWUm1BaDRlSDJZTGZHT3dlOVU4YTNZanFtR0p5NXk4Vmo5UDBLVzFoano4RkU1dVlGLUYyYzhNaTJHRFNSN3UtdENSdFpBR19IeTZIcjZWREtnNTRCT3lST1F5QXVjUkl1eWhETQ?oc=5",
-      "description": "日本訪問歯科協会、1万9,129件のメールアドレスなどが漏洩のおそれ メール配信サービス「メール商人」への不正アクセスで&nbsp;&nbsp;合同会社ロケットボーイズ",
-      "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-18T22:00:32.000Z"
-    },
-    {
-      "title": "Chromeの新しいセキュリティアップデート：12月の重大な脆弱性を修正するビルドはどれか？ - eSecurity Planet",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcWRwSlVISWpVVzdMVU55OW9wRVF2NUs5dnQxM2lscVFnYUdKdEEzNFhuemdtWXN6NkMxaUxQUm9OelhTQVBTU1V1ckNBMVVSMlY3TVZkRGVvWWtvQWgtUWVURnNma0x3dE9kOXl4NkJ3b2tXOUppYVdSY3dsbmN4bHFHVDRnNlhOc25PcVFBaGtNSU1aNmc?oc=5",
-      "description": "Chromeの新しいセキュリティアップデート：12月の重大な脆弱性を修正するビルドはどれか？&nbsp;&nbsp;eSecurity Planet",
-      "source": "eSecurity Planet",
-      "publishedAt": "2026-12-18T20:52:29.000Z"
-    },
-    {
-      "title": "暗号の寿命は20年ではなく2年になる | Jeetu Patel｜MTS - BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmYjBKcUxPVDZjM1VXTXoxRlZhcmVwSHNrc2pfX3Bxb01zcEUzSFJQWUZUcUQ0Y2pISHdfTlJEeXZKcW9rdGlhSVluWl9tR2RseGxteFhzN04wRElSVFE?oc=5",
-      "description": "暗号の寿命は20年ではなく2年になる | Jeetu Patel｜MTS&nbsp;&nbsp;BigGo ファイナンス",
-      "source": "BigGo ファイナンス",
-      "publishedAt": "2026-12-18T19:18:52.000Z"
-    },
-    {
-      "title": "千値練の公式通販「センチネルストア」にサイバー攻撃、13,374名の個人情報が漏洩 注文情報も流出、システム開発時の設定不備が原因|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNmtwdEo5amtubFM3RzVoN1JkUWZzZEx6UUdMUjhDZ3oyNDZodHR2MlkzeGhHRWdRNXlROFc2dGV2ZU1sZmtPdFVZSW5RSGV3SnJDR1hoOG5HbzRMN21SRmJZNTBGOGpYSHNubnFoSko1Z3daZnJfMzF0T2Nid09mU3hGcFI1LUx6N0UydW9XY0xTMWtCNllZZ1UwQ2lSWHd3c3pfOE5B?oc=5",
-      "description": "千値練の公式通販「センチネルストア」にサイバー攻撃、13,374名の個人情報が漏洩 注文情報も流出、システム開発時の設定不備が原因|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
-      "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-18T09:15:24.000Z"
-    },
-    {
       "title": "アスクル中間期、前年のランサムウェア攻撃の影響で増収増益に - 通販通信ECMO",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11aFIzdUFEb25INkIwZTIzWlFRY0ROZ0s2dExzLW9peUF2NUVKdzloeWVOM2ZiYWRXeWJ3RWE5b0tRSGV2N3h5S01TVE5KWm9PdkdCOUt3?oc=5",
       "description": "アスクル中間期、前年のランサムウェア攻撃の影響で増収増益に&nbsp;&nbsp;通販通信ECMO",
@@ -58,18 +58,18 @@
       "publishedAt": "2026-12-18T01:00:00.000Z"
     },
     {
+      "title": "LGエナジーソリューション、ランサムウェア攻撃の疑いで全工場をシャットダウン - 亜州日報",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tYzR5bDlWSE9HUHY2Rk5DS252d3VGSUJMa21xUVN1ZnZxeEhFVGxjLW1YMGFWV3p5UnR3VG53Sl9Yb3NoSHI2UXVNZXBIOFQwblJ6Q3QxNUZ6aGpt?oc=5",
+      "description": "LGエナジーソリューション、ランサムウェア攻撃の疑いで全工場をシャットダウン&nbsp;&nbsp;亜州日報",
+      "source": "亜州日報",
+      "publishedAt": "2026-12-17T23:20:00.000Z"
+    },
+    {
       "title": "「エンジン始動に８万５０００円払え」…現実となった「自動車狙ったランサムウェア」 : 経済 - ハンギョレ新聞",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MVHJUM3k4VzRFZUJLRk12SGtIZFN4SklqQUlVM0ZLMEIwZzdQRFk0S0RoNUxqOW9QYU5RUGVnZHlaRWk4dXl0djRYeFlDUk5uaW9qeGEzaUs2Z2pE?oc=5",
       "description": "「エンジン始動に８万５０００円払え」…現実となった「自動車狙ったランサムウェア」 : 経済&nbsp;&nbsp;ハンギョレ新聞",
       "source": "ハンギョレ新聞",
       "publishedAt": "2026-12-17T20:38:00.000Z"
-    },
-    {
-      "title": "アスクル、中間営業黒字に転換 ランサムウェアによる前年同期の落ち込みが追い風 - Tokyo Brief",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZEJULTVIWUdPdXdxWEt2ZWc3YXdBX2tuNURveXlpbmZWWlB2aUl1YTlDa18ybkxQMkpQZkxDdF9fNVdQcXZkTEtNOTN5NTh5Z2hSb3FhYnFUV2dZWUFRSzZKb3RKckxRV3NnSGVfQTJhNzZWYWoyNHFfN2RuUXVWR2RrNE5penpE?oc=5",
-      "description": "アスクル、中間営業黒字に転換 ランサムウェアによる前年同期の落ち込みが追い風&nbsp;&nbsp;Tokyo Brief",
-      "source": "Tokyo Brief",
-      "publishedAt": "2026-12-17T17:21:48.000Z"
     }
   ]
 }
