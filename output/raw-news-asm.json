@@ -2,18 +2,39 @@
   "topic": "asm",
   "articles": [
     {
-      "title": "生成AIゲートウェイ「LiteLLM」に重大脆弱性、認証不要で管理者権限奪取の恐れ 最大CVSS 9.9 - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSTF1QURhLWpoYUlpMkFfYXFmdG1wZHc5S3JfQXluTUs5Y0VPS3IxczdEblpsUkx0bVlLRVZKTzl4S2VvallpY0syUWVXZlp0T3NrSHM5cktpdzBtb2ZOS2otdl85RlVCMDJfWk1NcUNUYUlmVmxGd3czVkJfRU1RMXlvdzdSSmZTM2VwXzNpcTd2eGRwakprNTlXTWxaSU5zbzUw?oc=5",
-      "description": "生成AIゲートウェイ「LiteLLM」に重大脆弱性、認証不要で管理者権限奪取の恐れ 最大CVSS 9.9&nbsp;&nbsp;合同会社ロケットボーイズ",
-      "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-23T01:00:00.000Z"
+      "title": "NEC、「PostgreSQLパッチサービス」に脆弱性対策特化型メニュー「Patch-D」を追加 - クラウド Watch",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jdm1oeDVfa01URjNKYU1vR3BuTmxZV2hsWTZjVHFIaUNLd21ORTZKRkxuYUtOejl3aVYxMFEtcTA0VnZ6OWt0VDZ4dzZkWWU4cnlmLUhvbDlTMGRwVzFtZlNPWFVQdFk?oc=5",
+      "description": "NEC、「PostgreSQLパッチサービス」に脆弱性対策特化型メニュー「Patch-D」を追加&nbsp;&nbsp;クラウド Watch",
+      "source": "クラウド Watch",
+      "publishedAt": "2026-12-24T00:00:00.000Z"
     },
     {
-      "title": "Ubuntuの仮想化基盤LXDで31件のセキュリティ勧告に対応、重大9件・最大CVSS 9.9 ホストのroot権限奪取の恐れ - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNenpBd1NGZ0ZDeHdLYnlpN2dxYzJTLUhnVlR0emQ1UFBmMy1GSUdicTc4M3lZTVQ5MGRtcHlRUGVqZmJUSmszX0hib1dZTDJyRXJrTXJCb0FTUndWY28teXUzeWxIckczbmZfamtseldvS09CckNzUS1helh6azY2OWhBUDZuSWJkWUU3MGUxMzRDbGtKU3lCbHdUazg?oc=5",
-      "description": "Ubuntuの仮想化基盤LXDで31件のセキュリティ勧告に対応、重大9件・最大CVSS 9.9 ホストのroot権限奪取の恐れ&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "title": "Web標準化団体W3Cにサイバー攻撃、全アカウントのパスワードをリセット HTML検証ツールの脆弱性を悪用 - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeEwzbEY1VUw5YkNxMjFKb0VyVFdJTXRuVzl5ZTk3NkdWYnVSTC1tX0pMeE4xcnp4UHY5cEJ4OW04RGw0QnotczRZVGtJNElrNHFVQ0g2c1Y4Y0JoYlhoNUE1dEwwOUdNWXZHRGhHRF9fc09BNFlVNnhKYjBjd00zaGFiWUkwU3RRTnhUNm55SjRiNmpGUGR3UTFRUEUyaTloYnpQZHRpRjh0ZFBEUW1aTDBn?oc=5",
+      "description": "Web標準化団体W3Cにサイバー攻撃、全アカウントのパスワードをリセット HTML検証ツールの脆弱性を悪用&nbsp;&nbsp;合同会社ロケットボーイズ",
       "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-22T22:00:00.000Z"
+      "publishedAt": "2026-12-23T23:27:54.000Z"
+    },
+    {
+      "title": "VMware ESXi・vCenterなど13件の脆弱性を修正、最大CVSS 9.3 仮想マシン脱出やバックアップ経由の侵害リスク - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSXdwdklwa0RMQlZ3QjJTY08wRXFvMzlacEhDc052Zm5ncng0Yi1wMElJeUJJeXlhR2VUNlQtRmdLWEF0ZTMxSmtfZHlJLTJYY3BRNEtVdFZlZ0tFLXN1MXpabXR3bXRvSERjYk95azE2N1loQko5NHNKQ3h0Y2xDVUd4bHFwRmFpbXduVkhQeTBiMVdUVnU4QWVXTGVwTXJWb3dZMV9sWDdIY216TVZaYw?oc=5",
+      "description": "VMware ESXi・vCenterなど13件の脆弱性を修正、最大CVSS 9.3 仮想マシン脱出やバックアップ経由の侵害リスク&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "source": "合同会社ロケットボーイズ",
+      "publishedAt": "2026-12-23T22:15:00.000Z"
+    },
+    {
+      "title": "専門家が手動で数か月かかる脆弱性診断をAIで約2～4週間に短縮 - 株式会社インプレス",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sMWIydzMtR1JMT1Iyc0lHUFdUNXliNktpTU15SDlFQzFqTDFwWGxRaHA2NW1tUk9MTGFxcVRzTW1rTHJOZVlCUWhxSkNCdk9ucm0wTUdsZDhDMXdIaFprd3Ytbw?oc=5",
+      "description": "専門家が手動で数か月かかる脆弱性診断をAIで約2～4週間に短縮&nbsp;&nbsp;株式会社インプレス",
+      "source": "株式会社インプレス",
+      "publishedAt": "2026-12-23T06:38:41.000Z"
+    },
+    {
+      "title": "内部情報を活用した「グレーボックス型Webアプリケーション脆弱性診断」提供開始 | 兵庫関連のプレスリリース - 神戸新聞",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wYjAxTWh3UTc1cVRTVFl6UUNfUTZuWlhCaE9uNmYwbW10RWxWMkUwMEZ1YVBYZ2sxTDVUY1U2UjdWYk4tazM4dUw2UkJSNmdUOVlnRmI5ZXNJX1pUNTMzejNBc1NWOWF4elpyc2J5MA?oc=5",
+      "description": "内部情報を活用した「グレーボックス型Webアプリケーション脆弱性診断」提供開始 | 兵庫関連のプレスリリース&nbsp;&nbsp;神戸新聞",
+      "source": "神戸新聞",
+      "publishedAt": "2026-12-23T02:00:00.000Z"
     },
     {
       "title": "キヤノンITSがStrobes Security社のCTEMプラットフォーム「Strobes」の提供開始 AIによるリスク分析と攻撃者視点の検証で効果的なセキュリティ対策を支援 - Excite エキサイト",
@@ -23,32 +44,11 @@
       "publishedAt": "2026-12-22T20:10:00.000Z"
     },
     {
-      "title": "経産相、AIで模擬攻撃する140人前後の政府チーム「WISH」をIPAに発足、先に弱点を探す - ビジネス+IT",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByT0FqdERaN0w4NEhXT3B6bS1XMHlMaF9NSEFWNzNiM2lNcGNOeDJnNUltOG4zcDFpTi1yTl92NTJ5enRzU20ySzEwQ1RnUV90alRR?oc=5",
-      "description": "経産相、AIで模擬攻撃する140人前後の政府チーム「WISH」をIPAに発足、先に弱点を探す&nbsp;&nbsp;ビジネス+IT",
-      "source": "ビジネス+IT",
-      "publishedAt": "2026-12-22T18:43:00.000Z"
-    },
-    {
-      "title": "SB OAI Japan、脆弱性診断が「情報セキュリティサービス基準」に適合 - ZDNET Japan",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tX1NrdzgtSjczc2JLQmEySG9mR3Z3NGZGQ1dyWngyUmdIOXlKQ3ZNM1BlZ1ZHbFB1ZExEcldiOXNJVHJOV2pjQ2QxR1B3Um5mZHlR?oc=5",
-      "description": "SB OAI Japan、脆弱性診断が「情報セキュリティサービス基準」に適合&nbsp;&nbsp;ZDNET Japan",
-      "source": "ZDNET Japan",
-      "publishedAt": "2026-12-22T08:04:00.000Z"
-    },
-    {
-      "title": "脆弱性診断サービス、「セキュリティ診断」ニューフェイス部門で1位 - Dellows News",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5uWjdNa1lENVB5ZDJQbFZwekFyX2lqdmxxQy1say1QNV9VbnpyOUlaNGVaQmd3S1BkczBPMXQ5MEJuYTRIbENz?oc=5",
-      "description": "脆弱性診断サービス、「セキュリティ診断」ニューフェイス部門で1位&nbsp;&nbsp;Dellows News",
-      "source": "Dellows News",
-      "publishedAt": "2026-12-22T08:00:02.000Z"
-    },
-    {
-      "title": "スリーエーコンサルティングの脆弱性診断が『ITトレンド 年間ランキング2026』セキュリティ診断カテゴリーのニューフェイス部門で第1位を獲得！ - Infoseek",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJclBLWjNULWx1bkMtUmpGZGNHUmdSZjVZaFp5S3h1WEJadERoT1NlTGd4RFFtaVV2eUNUWUg1eEd4WTRteGJPVXQyeTNMQWxQVk42ZmhhM1YyM1A5YUoxVWczVkJnc1JiTU5vNXZyQ0EtZw?oc=5",
-      "description": "スリーエーコンサルティングの脆弱性診断が『ITトレンド 年間ランキング2026』セキュリティ診断カテゴリーのニューフェイス部門で第1位を獲得！&nbsp;&nbsp;Infoseek",
-      "source": "Infoseek",
-      "publishedAt": "2026-12-22T08:00:00.000Z"
+      "title": "スリーエーコンサルティングの脆弱性診断が『ITトレンド - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1WTlkejV4LVFhXzQ4VlVkeTdYc1R5b3M2Ql9aUEtJNGl2ZEJ1UDVlT3UzV1BFV05ldGlZWnExaFNoZV9Oekp5SV9DakxPR0thb1h0VA?oc=5",
+      "description": "スリーエーコンサルティングの脆弱性診断が『ITトレンド&nbsp;&nbsp;ニコニコニュース",
+      "source": "ニコニコニュース",
+      "publishedAt": "2026-12-22T19:48:30.000Z"
     },
     {
       "title": "キヤノンITS、悪用されうる脆弱性や攻撃経路を可視化しリスクを優先度付けするCTEM基盤「Strobes」を提供 - クラウド Watch",
@@ -72,13 +72,6 @@
       "publishedAt": "2026-12-11T08:00:00.000Z"
     },
     {
-      "title": "スリーシェイク所属のエンジニアが「Kubestronaut」に認定 - ZDNET Japan",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nQlBhUDR3dGRFa1FWYXZWb2dGRUQ0bm0xNnV1YWQyM2FIYTBXUjdfaGZZMU1lUkRhNHhDam1QbjNtRjBTMWxrTUlYZVA5VnllYjVR?oc=5",
-      "description": "スリーシェイク所属のエンジニアが「Kubestronaut」に認定&nbsp;&nbsp;ZDNET Japan",
-      "source": "ZDNET Japan",
-      "publishedAt": "2026-12-10T08:00:00.000Z"
-    },
-    {
       "title": "攻撃対象領域管理（ASM）市場、2035年に100億米ドル規模へ拡大予測｜サイバー攻撃の高度化とデジタル資産の可視化需要が成長を後押し - Newscast.jp",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GUVdFajl4Rlo1UEJfWXkwRUs0N01weS05dUVlaHRKNnJoMHpUaW9CSTJXb0FuSE1UNnpoQWl5QVhSQ2s0bFBvekR4THR4MVU?oc=5",
       "description": "攻撃対象領域管理（ASM）市場、2035年に100億米ドル規模へ拡大予測｜サイバー攻撃の高度化とデジタル資産の可視化需要が成長を後押し&nbsp;&nbsp;Newscast.jp",
@@ -86,10 +79,10 @@
       "publishedAt": "2026-11-24T08:00:00.000Z"
     },
     {
-      "title": "統合セキュリティプラットフォーム「Securify」、Japan IT Week／Japan DX & AX Week【関西】2026 に出展 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2dDVNbFg0bnZWSWUxRVczVkxlOUE2eEp0YmE4dEttZy02Njc4YmU1VFc5UTVxa1dmVFJ4RVdSaEYwSWN0dXN1dHJaU09YSFZHOUQtNXItRi1uTGdBeHNyTXBiZEFHU3dBNXVv?oc=5",
-      "description": "統合セキュリティプラットフォーム「Securify」、Japan IT Week／Japan DX & AX Week【関西】2026 に出展&nbsp;&nbsp;PR TIMES",
-      "source": "PR TIMES",
+      "title": "統合セキュリティプラットフォーム「Securify」、 Japan IT Week／Japan DX & AX Week【関西】2026 に出展 - ZDNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93WUhMZW9JdUJJRnh1VExHV05WamJOQ2NQZFZMOHllSWNxTnpKcWI2TGwwWEdjTzNMWFpqcFp4dlpfXzVYbUFBWExWdGhvaGV2ZHRB?oc=5",
+      "description": "統合セキュリティプラットフォーム「Securify」、 Japan IT Week／Japan DX & AX Week【関西】2026 に出展&nbsp;&nbsp;ZDNET Japan",
+      "source": "ZDNET Japan",
       "publishedAt": "2026-11-11T08:00:00.000Z"
     },
     {
@@ -102,9 +95,16 @@
     {
       "title": "政府・関係機関による不正アクセスへの注意喚起を受け、Securify「外部公開システム 点検プラン」の無償提供を開始 - PR TIMES",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYV1dkLWowbDhOdnA0ZFJZQmozVTdqS1JzeG1HYnIwR1ZMc2JnY2Z6b1l1YkR5UE0wbWxzTGV5aXhVU29lTS1meDAwTUZUcWVNMkNieXF3NFZZVjNmeFI1Z2hUVExtaHAxYmc?oc=5",
-      "description": "政府・関係機関による不正アクセスへの注意喚起を受け、Securify「外部公開システム 点検プラン」の無償提供を開始&nbsp;&nbsp;PR TIMES",
+      "description": "政府・関係機関による不正アクセスへの注意喚起を受け、Securify「外部公開システム 点検プ��ン」の無償提供を開始&nbsp;&nbsp;PR TIMES",
       "source": "PR TIMES",
       "publishedAt": "2026-10-23T07:00:00.000Z"
+    },
+    {
+      "title": "Securify、「ITreview Grid Award 2026 Fall」の脆弱性診断ツール/サービス総合部門で最高位の「Leader」を11期連続受賞 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nM3NlZFNFakl3S05sUW0tTEZUcFNqbmhHQmQ4MHllbGIwLVpIMTdYdUUtX2RZRWRJUUZHU3dVcUp6a1VuRnp2TjlYY0hwTGxRWEJBSFVsc1lCazNMbkZnZUw5YVZqTEUwZ3c?oc=5",
+      "description": "Securify、「ITreview Grid Award 2026 Fall」の脆弱性診断ツール/サービス総合部門で最高位の「Leader」を11期連続受賞&nbsp;&nbsp;PR TIMES",
+      "source": "PR TIMES",
+      "publishedAt": "2026-10-14T07:00:00.000Z"
     }
   ]
 }

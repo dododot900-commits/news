@@ -16,17 +16,10 @@
       "publishedAt": "2026-12-18T16:30:18.000Z"
     },
     {
-      "title": "GlobalProtectを妨害可能なPAN-OSのバグにPalo Alto Networksがパッチを適用 - eSecurity Planet",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRS1JNXlqZE0xN3RxSWFTTkR4aW1oVnBGWHV1anh6elRKa09ZOFJWbXJnMEktYktPZ3J6QjZjdDR3Z0d6R01JY0R0cm10WFFTOTZwNS1NdlYxV0s2VHlXTzBta05XanpYQ0IxeFBNZjRVbVpIX1A0S1lKNmhqNzJQMXpfb2xIX3RSUFlyWDJkckJ5Y0xkWVRqQ2NKV3FWNE5VSmxmWTNxRFhVUUEwbDFKTU5tTklGUQ?oc=5",
-      "description": "GlobalProtectを妨害可能なPAN-OSのバグにPalo Alto Networksがパッチを適用&nbsp;&nbsp;eSecurity Planet",
+      "title": "Palo Alto、ゼロトラスト2.0を発表 現行ソリューションは不十分と指摘 - eSecurity Planet",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOXFUU2RtWW1wbV9xb3lGU3AyMGFOMXd5SDlCaGdvMzFRWF92Qzh1OWFxc2xvOTAyazM1enVvckQ5V1ZvQ2dsbjRHMkNPNktsd1BJekR1MEFnTlZrWTkwSkJqbmptS25wZWFhSDFnYkdUS200VmctWU1iSUlzbm0wQzFTS2VVRlpNUWpYYzNCcnFqenBt?oc=5",
+      "description": "Palo Alto、ゼロトラスト2.0を発表 現行ソリューションは不十分と指摘&nbsp;&nbsp;eSecurity Planet",
       "source": "eSecurity Planet",
-      "publishedAt": "2026-12-18T08:00:00.000Z"
-    },
-    {
-      "title": "NemesIIS: Microsoft IIS および .NET Framework における認証不要の重大な脆弱性の積極的な悪用 (12月11日更新) - Unit 42",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vQlFKQUVjaVc4ME9hMXdkV1E1QldMcDE4eklHZ1laYkRiby1vQTY3dll4MGlVT2hJdFE0YXVhZ3daVF9NTEdIMWZXak84djlwaF81VHRCNVVwVzdiT1BEcFJYVUZFS2UtVzlpT1RoWFJ4dw?oc=5",
-      "description": "NemesIIS: Microsoft IIS および .NET Framework における認証不要の重大な脆弱性の積極的な悪用 (12月11日更新)&nbsp;&nbsp;Unit 42",
-      "source": "Unit 42",
       "publishedAt": "2026-12-11T08:00:00.000Z"
     },
     {
@@ -34,6 +27,13 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUkkyRnRibmNvMHJHc0hpeTBUT2RQMUlVNW01ZjN1SXlvMXBVSzlFWHV1SEtoWEZmZzZZYkNuOE9jS3JycWRYZ3R4SWw3NGg2STFBR0t5R2dwV2FjYkJjUnZ5QmZ4X0pURmpqYlB3VHhLbXY3MFVLODNxdjdyQWJMMW9iOHJFeUxfQzRjV3NSUjhkN3VH?oc=5",
       "description": "Palo Alto PAN-OSのSAML脆弱性CVE-2026-0342、すでに悪用&nbsp;&nbsp;Pasquale Pillitteri",
       "source": "Pasquale Pillitteri",
+      "publishedAt": "2026-12-11T08:00:00.000Z"
+    },
+    {
+      "title": "NemesIIS: Microsoft IIS および .NET Framework における認証不要の重大な脆弱性の積極的な悪用 (12月11日更新) - Unit 42",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vQlFKQUVjaVc4ME9hMXdkV1E1QldMcDE4eklHZ1laYkRiby1vQTY3dll4MGlVT2hJdFE0YXVhZ3daVF9NTEdIMWZXak84djlwaF81VHRCNVVwVzdiT1BEcFJYVUZFS2UtVzlpT1RoWFJ4dw?oc=5",
+      "description": "NemesIIS: Microsoft IIS および .NET Framework における認証不要の重大な脆弱性の積極的な悪用 (12月11日更新)&nbsp;&nbsp;Unit 42",
+      "source": "Unit 42",
       "publishedAt": "2026-12-11T08:00:00.000Z"
     },
     {
