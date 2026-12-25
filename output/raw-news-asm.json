@@ -2,25 +2,11 @@
   "topic": "asm",
   "articles": [
     {
-      "title": "NEC、「PostgreSQLパッチサービス」に脆弱性対策特化型メニュー「Patch-D」を追加 - クラウド Watch",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jdm1oeDVfa01URjNKYU1vR3BuTmxZV2hsWTZjVHFIaUNLd21ORTZKRkxuYUtOejl3aVYxMFEtcTA0VnZ6OWt0VDZ4dzZkWWU4cnlmLUhvbDlTMGRwVzFtZlNPWFVQdFk?oc=5",
-      "description": "NEC、「PostgreSQLパッチサービス」に脆弱性対策特化型メニュー「Patch-D」を追加&nbsp;&nbsp;クラウド Watch",
-      "source": "クラウド Watch",
-      "publishedAt": "2026-12-24T00:00:00.000Z"
-    },
-    {
-      "title": "Web標準化団体W3Cにサイバー攻撃、全アカウントのパスワードをリセット HTML検証ツールの脆弱性を悪用 - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeEwzbEY1VUw5YkNxMjFKb0VyVFdJTXRuVzl5ZTk3NkdWYnVSTC1tX0pMeE4xcnp4UHY5cEJ4OW04RGw0QnotczRZVGtJNElrNHFVQ0g2c1Y4Y0JoYlhoNUE1dEwwOUdNWXZHRGhHRF9fc09BNFlVNnhKYjBjd00zaGFiWUkwU3RRTnhUNm55SjRiNmpGUGR3UTFRUEUyaTloYnpQZHRpRjh0ZFBEUW1aTDBn?oc=5",
-      "description": "Web標準化団体W3Cにサイバー攻撃、全アカウントのパスワードをリセット HTML検証ツールの脆弱性を悪用&nbsp;&nbsp;合同会社ロケットボーイズ",
-      "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-23T23:27:54.000Z"
-    },
-    {
-      "title": "VMware ESXi・vCenterなど13件の脆弱性を修正、最大CVSS 9.3 仮想マシン脱出やバックアップ経由の侵害リスク - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSXdwdklwa0RMQlZ3QjJTY08wRXFvMzlacEhDc052Zm5ncng0Yi1wMElJeUJJeXlhR2VUNlQtRmdLWEF0ZTMxSmtfZHlJLTJYY3BRNEtVdFZlZ0tFLXN1MXpabXR3bXRvSERjYk95azE2N1loQko5NHNKQ3h0Y2xDVUd4bHFwRmFpbXduVkhQeTBiMVdUVnU4QWVXTGVwTXJWb3dZMV9sWDdIY216TVZaYw?oc=5",
-      "description": "VMware ESXi・vCenterなど13件の脆弱性を修正、最大CVSS 9.3 仮想マシン脱出やバックアップ経由の侵害リスク&nbsp;&nbsp;合同会社ロケットボーイズ",
-      "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-23T22:15:00.000Z"
+      "title": "SORAMICHI、Webサイトと顧客管理を横断して診断する「CXサイトドック」を提供開始 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsWHc2dGdqVFgxWjd1VWRCTS1pM1BEUHBLVVctcFhoMTZNRENPWnZWVW9GUDNUNWZKQ2NxT2FxY2hOSkdycHNnc05laG1PMHAwbXZBT0oxdTROMzMwd1ZxWGh3eUZSeXo2MElmNWpYLUhaQQ?oc=5",
+      "description": "SORAMICHI、Webサイトと顧客管理を横断して診断する「CXサイトドック」を提供開始&nbsp;&nbsp;Infoseek",
+      "source": "Infoseek",
+      "publishedAt": "2026-12-24T15:15:43.000Z"
     },
     {
       "title": "専門家が手動で数か月かかる脆弱性診断をAIで約2～4週間に短縮 - 株式会社インプレス",
@@ -38,17 +24,17 @@
     },
     {
       "title": "キヤノンITSがStrobes Security社のCTEMプラットフォーム「Strobes」の提供開始 AIによるリスク分析と攻撃者視点の検証で効果的なセキュリティ対策を支援 - Excite エキサイト",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IdmV2ODduc3pHNHVkRENJUHhsWE5WUF9jNWoxR0ltdnpVUGs5UDR6WlFaUkZuQm9VT2wwSml3Yks3Xzd3M3hzTzJqak1MaVgyM2VKUXVHVnVxS1ZOcVB4S0tITXJtdkhoVmNnZjBBeDZNa0Zv?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95cjBkYkRWaWpsdm5EVjNfX3Rfc1BJWTFNdXh1d2d2MzM5VktrenhxR2lmMU02bHNfU0JkLVdQNXM2LUdHT2NRem01LV9UVTRPdE1ITjdVMHJFMlU0MGxzUzlWUmxQV2o1NFN3c3ZVMXR5OGxP?oc=5",
       "description": "キヤノンITSがStrobes Security社のCTEMプラットフォーム「Strobes」の提供開始 AIによるリスク分析と攻撃者視点の検証で効果的なセキュリティ対策を支援&nbsp;&nbsp;Excite エキサイト",
       "source": "Excite エキサイト",
-      "publishedAt": "2026-12-22T20:10:00.000Z"
+      "publishedAt": "2026-12-22T14:10:00.000Z"
     },
     {
-      "title": "スリーエーコンサルティングの脆弱性診断が『ITトレンド - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1WTlkejV4LVFhXzQ4VlVkeTdYc1R5b3M2Ql9aUEtJNGl2ZEJ1UDVlT3UzV1BFV05ldGlZWnExaFNoZV9Oekp5SV9DakxPR0thb1h0VA?oc=5",
-      "description": "スリーエーコンサルティングの脆弱性診断が『ITトレンド&nbsp;&nbsp;ニコニコニュース",
-      "source": "ニコニコニュース",
-      "publishedAt": "2026-12-22T19:48:30.000Z"
+      "title": "シェイク シャック創業者に学ぶ、「可もなく不可もない人材」を採用してはいけない理由と「51対49のルール」 - NewsPicks",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wbi1xX2RnOHdnQzgtRHRxVlZGbzRrWW12VThnUEdnRi1DcENReFZmX3RDQm9HOUl4T1d1N2tKaGRadFlIZk5mREtnb2k?oc=5",
+      "description": "シェイク シャック創業者に学ぶ、「可もなく不可もない人材」を採用してはいけない理由と「51対49のルール」&nbsp;&nbsp;NewsPicks",
+      "source": "NewsPicks",
+      "publishedAt": "2026-12-21T21:00:00.000Z"
     },
     {
       "title": "キヤノンITS、悪用されうる脆弱性や攻撃経路を可視化しリスクを優先度付けするCTEM基盤「Strobes」を提供 - クラウド Watch",
@@ -58,11 +44,18 @@
       "publishedAt": "2026-12-21T08:15:00.000Z"
     },
     {
-      "title": "キヤノンITS、悪用されうる脆弱性や攻撃経路を可視化しリスクを優先度付けするCTEM基盤「Strobes」を提供 - au Webポータル",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zUG1hV1h4bGx0bUhVN3JqNHJPblN4S0tDbDRKbjlGbXl4WjJhNi1laVQtMm5Xa3MxOXJSZGtpeDVpOXRVWXo1Sl94YUpmZUZETWNXR3lYUDdvOXZnb3F0ajBjdmYzT01rUGxLeXZR?oc=5",
-      "description": "キヤノンITS、悪用されうる脆弱性や攻撃経路を可視化しリスクを優先度付けするCTEM基盤「Strobes」を提供&nbsp;&nbsp;au Webポータル",
-      "source": "au Webポータル",
-      "publishedAt": "2026-12-21T08:15:00.000Z"
+      "title": "DeviceTotal、Janus netKeeper、Cynergy CTEM ～ネットワーク機器、OT/IoT機器、シャドーITを含めた企業ネットワーク全域を守る - アイマガジン",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFcnNnQWlOTXg0NkE4c1V5QWRiRnVxUnJwZzMybGtjWDFSUXJQMmI3Y2JLMWpPUWRPYWVqWGppNVZaT3dyaUh4STdSOXM5Mll1VmFJcDlKS0dlUUZ0bWJLWmg2SQ?oc=5",
+      "description": "DeviceTotal、Janus netKeeper、Cynergy CTEM ～ネットワーク機器、OT/IoT機器、シャドーITを含めた企業ネットワーク全域を守る&nbsp;&nbsp;アイマガジン",
+      "source": "アイマガジン",
+      "publishedAt": "2026-12-20T11:36:06.000Z"
+    },
+    {
+      "title": "キヤノンITS、CTEMサービス「Strobes」を提供、AIが攻撃を試して悪用できる脆弱性を特定 - IT Leaders",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56QTh4X1Q1b3dmYUF1RTlSUUZwMEtOU0pLR1o3amowdTdwVGNyYk5tNEpqY3VNRmNXSzNSVGdueXVwN3o5MUpSbWd4NXlmVld0OURB?oc=5",
+      "description": "キヤノンITS、CTEMサービス「Strobes」を��供、AIが攻撃を試して悪用できる脆弱性を特定&nbsp;&nbsp;IT Leaders",
+      "source": "IT Leaders",
+      "publishedAt": "2026-12-18T06:44:07.000Z"
     },
     {
       "title": "アタックサーフェス管理市場が56.7％増 ITRが指摘する「可視化の次」の役割：IT調査ピックアップ - ITmedia",
@@ -93,17 +86,24 @@
       "publishedAt": "2026-11-06T08:00:00.000Z"
     },
     {
+      "title": "攻撃対象領域管理（ASM）市場、2035年に100億米ドル規模へ拡大予測｜サイバー攻撃の高度化とデジタル資産の可視化需要が成長を後押し - アニメ！アニメ！",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSWVRaaFZTUjBiWS0wcnVOU01zVV9tRWkzekstTlZjclNoa1ktcUhXRk4tRmdnYkJxSm5hZTF5V3VjRDVEanBkejBLZzAtU1Z3TmZnT1p6cFB3V1Q3aXl0N1JtZVBtRXM4TWs1Zw?oc=5",
+      "description": "攻撃対象領域管理（ASM）市場、2035年に100億米ドル規模へ拡大予測｜サイバー攻撃の高度化とデジタル資産の可視化需要が成長を後押し&nbsp;&nbsp;アニメ！アニメ！",
+      "source": "アニメ！アニメ！",
+      "publishedAt": "2026-11-04T08:00:00.000Z"
+    },
+    {
       "title": "政府・関係機関による不正アクセスへの注意喚起を受け、Securify「外部公開システム 点検プラン」の無償提供を開始 - PR TIMES",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYV1dkLWowbDhOdnA0ZFJZQmozVTdqS1JzeG1HYnIwR1ZMc2JnY2Z6b1l1YkR5UE0wbWxzTGV5aXhVU29lTS1meDAwTUZUcWVNMkNieXF3NFZZVjNmeFI1Z2hUVExtaHAxYmc?oc=5",
-      "description": "政府・関係機関による不正アクセスへの注意喚起を受け、Securify「外部公開システム 点検プ��ン」の無償提供を開始&nbsp;&nbsp;PR TIMES",
+      "description": "政府・関係機関による不正アクセスへの注意喚起を受け、Securify「外部公開システム 点検プラン」の無償提供を開始&nbsp;&nbsp;PR TIMES",
       "source": "PR TIMES",
       "publishedAt": "2026-10-23T07:00:00.000Z"
     },
     {
-      "title": "Securify、「ITreview Grid Award 2026 Fall」の脆弱性診断ツール/サービス総合部門で最高位の「Leader」を11期連続受賞 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nM3NlZFNFakl3S05sUW0tTEZUcFNqbmhHQmQ4MHllbGIwLVpIMTdYdUUtX2RZRWRJUUZHU3dVcUp6a1VuRnp2TjlYY0hwTGxRWEJBSFVsc1lCazNMbkZnZUw5YVZqTEUwZ3c?oc=5",
-      "description": "Securify、「ITreview Grid Award 2026 Fall」の脆弱性診断ツール/サービス総合部門で最高位の「Leader」を11期連続受賞&nbsp;&nbsp;PR TIMES",
-      "source": "PR TIMES",
+      "title": "スリーシェイクのSecurifyが「ITreview Grid Award 2026 Fall」で脆弱性診断部門のLeaderを11期連続受賞 - ニュースメディアVOIX",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zYjlGRjZmdnZpMHRvQ1l2eTFMOXZiOExvS2lwTC1DQm1mSUZFWTlpZzRGMFduUDRNYnA3NDlPcExDYlRfeXNsdEZfcnI5M3NTRGZodDhZbUZJTzh1R294MDRDbldDNnBsZVNTcw?oc=5",
+      "description": "スリーシェイクのSecurifyが「ITreview Grid Award 2026 Fall」で脆弱性診断部門のLeaderを11期連続受賞&nbsp;&nbsp;ニュースメディアVOIX",
+      "source": "ニュースメディアVOIX",
       "publishedAt": "2026-10-14T07:00:00.000Z"
     }
   ]
