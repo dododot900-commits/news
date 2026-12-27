@@ -1,4 +1,75 @@
 {
   "topic": "security",
-  "articles": []
+  "articles": [
+    {
+      "title": "Adminerに深刻度9.8の脆弱性、パスワード設定では防げず公式Dockerイメージも影響 - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ncnVZTk5aUzZSTDVFWWRpRy11RlRJY3hFX3ZfQ0xZVXhNcW81UTdLOW1XT2J3TmFmQzNGS0xLTk1mUktacmNnX1FHSTRsWUNrQWtJ?oc=5",
+      "description": "Adminerに深刻度9.8の脆弱性、パスワード設定では防げず公式Dockerイメージも影響&nbsp;&nbsp;ビジネス+IT",
+      "source": "ビジネス+IT",
+      "publishedAt": "2026-12-27T00:46:00.000Z"
+    },
+    {
+      "title": "アパレルのコーエン（coen）、通販の業務システムに不正アクセス 会員情報漏洩の恐れ、サイト・アプリは運営継続 - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVkk2Q3NELWtDUDBIa3FpOUI3VGZLUUdsYzVPeTNnTkhFaU5mZV9keEg1cjFFenlNdnB6M29jSDJQZ1VFTzhrTmR4SmFWeGlkYUhISTliOERFYXdENnBNT0Y3ZzM1bjV4bDFfYlJVMWx6OGZWMVpWaDc1TU1EamduMFVBUGdGWVFlcWl0NmV5elZLeDRoNmVlTUlvLVdFLXRkSmJYNGFzYjZzYjcwcEx0NXpBZw?oc=5",
+      "description": "アパレルのコーエン（coen）、通販の業務システムに不正アクセス 会員情報漏洩の恐れ、サイト・アプリは運営継続&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "source": "合同会社ロケットボーイズ",
+      "publishedAt": "2026-12-26T23:45:00.000Z"
+    },
+    {
+      "title": "オリエンタルランドなど3社が委託先eventosの不正アクセスで個人情報漏えいの可能性 - サイバーセキュリティ.com",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lNWZpaVdRS05NZFN6MHA0R2ZCanlOOUhYOUIxZEFaRHlSY2N1UXNpUXNUWG5uNmZXQW9kbkhwa2N2RF9pZVljaFR4NXVQZk5kUXc?oc=5",
+      "description": "オリエンタルランドなど3社が委託先eventosの不正アクセスで個人情報漏えいの可能性&nbsp;&nbsp;サイバーセキュリティ.com",
+      "source": "サイバーセキュリティ.com",
+      "publishedAt": "2026-12-26T23:44:39.000Z"
+    },
+    {
+      "title": "東京ガスファシリティサービス、委託先へのランサム攻撃で個人情報約65万5千件流出の恐れ - サイバーセキュリティ.com",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uQW5aSWVmVnBUQ2swd0VFVGxpYzFLY0RGclEwSjJBencwUzN2QnNhMVRHNkJGZU5uTDExNDlLdDlnSUdGeGxWVjVheDlkRXdfUXc?oc=5",
+      "description": "東京ガスファシリティサービス、委託先へのランサム攻撃で個人情報約65万5千件流出の恐れ&nbsp;&nbsp;サイバーセキュリティ.com",
+      "source": "サイバーセキュリティ.com",
+      "publishedAt": "2026-12-26T23:33:33.000Z"
+    },
+    {
+      "title": "Grafanaの脆弱性CVE-2026-142621、Viewer権限で悪用可能 - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOck5Nc242QTZKd0VfdWxwSTV1MWRGRFFndlRwRjZHNzBBMEFGdlpDb0k2Q1pncDhHWUhydDNiQUg3UWtzc2lTMUpjSDNKbkI2TXZ2RXdtdGdJQVYycFJOVnM2djhhcFlYWDBJTVA3MGwxcTFNYVl4S1dBazM5Zk9zSVlBM0p4bVdER1IxdlVn?oc=5",
+      "description": "Grafanaの脆弱性CVE-2026-142621、Viewer権限で悪用可能&nbsp;&nbsp;Pasquale Pillitteri",
+      "source": "Pasquale Pillitteri",
+      "publishedAt": "2026-12-26T20:05:47.000Z"
+    },
+    {
+      "title": "WordPressのアップロード系プラグインに攻撃、更新すべきバージョン - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUGQ2Q3RvekRqR2wwRy14N3I1U1JfWVdHRVdXOGlSTnhma0xZMVIzUjVlV09nQ0V6ZVl3OVV6dko4a0t0STFPUG5LVTlwSWgtRkxKVDdVWF9EeTRsRkE1cTN1dHYyQUlCNFlPRFJ0elVqZnkwRU4yLURqTVBOZTFLRHpubkJmMEs4OVFjNG5EYjFUUTB6V2c?oc=5",
+      "description": "WordPressのアップロード系プラグインに攻撃、更新すべきバージョン&nbsp;&nbsp;Pasquale Pillitteri",
+      "source": "Pasquale Pillitteri",
+      "publishedAt": "2026-12-26T14:11:06.000Z"
+    },
+    {
+      "title": "ホビー通販「あみあみ」、佐川急便へのサイバー攻撃で個人情報漏洩の恐れ 6月21日～9月30日出荷の電子送り状が対象 - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNklpdUhJUkh0SVhtMnMzUVhSczNybHpxYV9xeGNMVklLTEIzX3MtbVRUdm1zcXU0ekliSWtqZ1ZuaFF4R2NQWFNKbnQwaHhzN29Vc19KSVdDT1I4RnpZRWlnbjBZNTJzMUdzaHNXemFKWnFKY3Y2d0hwQjVWbldVa0pXUU02amY2WVVZX3lqWkpTNnQwdkRwZEsyM0prbThveEZONQ?oc=5",
+      "description": "ホビー通販「あみあみ」、佐川急便へのサイバー攻撃で個人情報漏洩の恐れ 6月21日～9月30日出荷の電子送り状が対象&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "source": "合同会社ロケットボーイズ",
+      "publishedAt": "2026-12-26T12:00:00.000Z"
+    },
+    {
+      "title": "Mirth Connect Launcherに深刻な脆弱性4件、1.6.0まで影響 - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUTdUaTdMVVAzbzRXZExORzBtM1ZHTWQ0S1JPb3JCVmJNTERlUGNBRlROMXE5ZDhsay03RkdMT2c3dzRKNFR6N3pGZ3h2TVNmTTJ4Z3ZndHpOVDRZVU94NGZHOEJjUXJ0c1BGdWREWFBOZFpfelVDRUxROXVGdndpcmFXcG5rMUc0Nm8xaG44WjJVUQ?oc=5",
+      "description": "Mirth Connect Launcherに深刻な脆弱性4件、1.6.0まで影響&nbsp;&nbsp;Pasquale Pillitteri",
+      "source": "Pasquale Pillitteri",
+      "publishedAt": "2026-12-26T09:22:36.000Z"
+    },
+    {
+      "title": "東京ガス系受付代行にサイバー攻撃、個人情報65万件流出の恐れ 委託先クラウドに侵入 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mYTd6b1loMDlUV2tfZndhOUlsRkt6US11Njd2SGw4UDRWdnVBcmpUNkdkTGhhMzBjTjN6T2pkUVhPMjEzbFV1c0NWXzlJZS1hSEJCR19kcUEzUXV4anZodmp0SVZ2MHE2RVpxUzI4bGRoZEQy?oc=5",
+      "description": "東京ガス系受付代行にサイバー攻撃、個人情報65万件流出の恐れ 委託先クラウドに侵入&nbsp;&nbsp;BigGo ファイナンス",
+      "source": "BigGo ファイナンス",
+      "publishedAt": "2026-12-26T09:05:00.000Z"
+    },
+    {
+      "title": "AI攻撃・ランサムウェア攻撃・サーバー攻撃・フィッシング詐欺の無力化可能性へ！！最先端の成立点セキュリティ理論 株式会社Kトラストが越智今治農業協同組合（JAおちいまばり）とライセンス事業推進業務提携 - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TTWlmTEpieGF1dnZ4UDlNU2xkS0lad3k0UThQNW5hSVRfTmU1ZVprS0g2ZnZtRmNfYWU4QVhHeXltR3Itb3M0MWprU3p1Nlc2Umc?oc=5",
+      "description": "AI攻撃・ランサムウェア攻撃・サーバー攻撃・フィッシング詐欺の無力化可能性へ！！最先端の成立点セキュリティ理論 株式会社Kトラストが越智今治農業協同組合（JAおちいまばり）とライセンス事業推進業務提携&nbsp;&nbsp;山陽新聞",
+      "source": "山陽新聞",
+      "publishedAt": "2026-12-26T08:54:02.000Z"
+    }
+  ]
 }
