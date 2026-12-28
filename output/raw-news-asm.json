@@ -2,11 +2,18 @@
   "topic": "asm",
   "articles": [
     {
-      "title": "脆弱性診断サービス、「セキュリティ診断」ニューフェイス部門で1位 - Dellows News",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5uWjdNa1lENVB5ZDJQbFZwekFyX2lqdmxxQy1say1QNV9VbnpyOUlaNGVaQmd3S1BkczBPMXQ5MEJuYTRIbENz?oc=5",
-      "description": "脆弱性診断サービス、「セキュリティ診断」ニューフェイス部門で1位&nbsp;&nbsp;Dellows News",
-      "source": "Dellows News",
-      "publishedAt": "2026-12-26T08:53:16.000Z"
+      "title": "Red Hat OpenStack Services on OpenShiftにCVSS9.9の脆弱性（CVE-2026-156546）、クラスター管理者権限を取得される恐れ｜セキュリティニュース - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNE9Dc09YRW9uQU5tSFM4VlFpS2NTTmowZlZOalZVaGYycWRRM1dhd1BCU2lIaHZ5Qnotdll2VTN6VVYtZmhoZU9FLWtGbFhxakJteUtjN1FfUmFGQlVkUUNCOVMxWFZ0ZUJQc01zTk5vei0wck1aMXV6WlpRMVJUY3BRN1A3UHRHWDJIZllZcjNUMmJXNW9MQXhyUDlXUDhiSmJMVVJrVkdXQjdQWWNWaVppZmY4S19DQmpxclg4OA?oc=5",
+      "description": "Red Hat OpenStack Services on OpenShiftにCVSS9.9の脆弱性（CVE-2026-156546）、クラスター管理者権限を取得される恐れ｜セキュリティニュース&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "source": "合同会社ロケットボーイズ",
+      "publishedAt": "2026-12-27T20:00:00.000Z"
+    },
+    {
+      "title": "Adminer 6.3.4が重大な脆弱性を修正、ただしDockerイメージはなお脆弱のまま - Meteora Web",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd2NXNnBUdnl0dE81cjhZQUdjRHJaeTdCNFJsSkRsRmVmWEhMdXNXMWJ2djdYVEJTdy03em10ZjlDSFJBOWNRZGsxMnptaUlxd1hjcnJHeVFhaS1jSU9HLV90NmU4SkJUdUNOekpWVnFVc1c0dk5PSTBkZVRWY1NqNm00Q2g0OXVzR0RlMzVUOWt1VW5sOEZNSVNhZw?oc=5",
+      "description": "Adminer 6.3.4が重大な脆弱性を修正、ただしDockerイメージはなお脆弱のまま&nbsp;&nbsp;Meteora Web",
+      "source": "Meteora Web",
+      "publishedAt": "2026-12-26T11:35:09.000Z"
     },
     {
       "title": "「AI×専門家」の3層ハイブリッド型Webサイト脆弱性診断サービスを刷新・提供開始 - valuepress",
@@ -23,32 +30,25 @@
       "publishedAt": "2026-12-25T11:06:02.000Z"
     },
     {
-      "title": "OSSのWAF「ModSecurity」に71件のセキュリティ修正、WAF回避やサービス妨害の恐れ 2.9.17・3.0.19を公開 - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVEhUeENOSXhxZ2Z0Znd6elpCUWpPSk5oc2R6VWZGcGJDRU8wOEI5N0xpUmdaNDZ3dWI5b1ppLXNJMFRVdGxkMlFEVDNNOTRzWkJLQlFUYzBCSnUxcDBEeTZURDVjcGwyNC15c0JxcHJiQjh2SDE5bFYteS16UDNDU3NmS3pYVTN2VzFVYlE5TVN0RTJ3TXR2OUxnOU10blZCX0JLMHJ3?oc=5",
-      "description": "OSSのWAF「ModSecurity」に71件のセキュリティ修正、WAF回避やサービス妨害の恐れ 2.9.17・3.0.19を公開&nbsp;&nbsp;合同会社ロケットボーイズ",
-      "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-25T01:30:00.000Z"
+      "title": "SB OAI JapanのAI脆弱性診断、経産省の「情報セキュリティサービス基準」に適合 - ビジネスネットワーク",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBieXNZUnpXRm4ydXJvOGw4UFJvOFhKSnFIQ25pb0QtS0xwWHpEdjVCR28zMnlybkJodTRqWUxfYUM4LVpTX1k0WV9yallHd1ZIbEZV?oc=5",
+      "description": "SB OAI JapanのAI脆弱性診断、経産省の「情報セキュリティサービス基準」に適合&nbsp;&nbsp;ビジネスネットワーク",
+      "source": "ビ��ネスネットワーク",
+      "publishedAt": "2026-12-25T01:23:57.000Z"
     },
     {
-      "title": "SB C&S、SB OAI Japanの脆弱性診断を再販へ まず「侵入可否診断」から - ビジネスネットワーク",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11OGJHU3U3TlN4MUs1REJub0lMc2tkLXE0NWZtSE5JNVIwb1B6VHprMUZha21JUF9WYXE3WUNFeU8zM1Y1M3lSMHk1WEZ4MWdQc3Rr?oc=5",
-      "description": "SB C&S、SB OAI Japanの脆弱性診断を再販へ まず「侵入可否診断」から&nbsp;&nbsp;��ジネスネットワーク",
-      "source": "ビジネスネットワーク",
-      "publishedAt": "2026-12-25T01:28:58.000Z"
-    },
-    {
-      "title": "専門家が手動で数か月かかる脆弱性診断をAIで約2～4週間に短縮 - 株式会社インプレス",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sMWIydzMtR1JMT1Iyc0lHUFdUNXliNktpTU15SDlFQzFqTDFwWGxRaHA2NW1tUk9MTGFxcVRzTW1rTHJOZVlCUWhxSkNCdk9ucm0wTUdsZDhDMXdIaFprd3Ytbw?oc=5",
-      "description": "専門家が手動で数か月かかる脆弱性診断をAIで約2～4週間に短縮&nbsp;&nbsp;株式会社インプレス",
-      "source": "株式会社インプレス",
-      "publishedAt": "2026-12-23T06:38:41.000Z"
+      "title": "SB OAI JapanとSB C＆S、AIセキュリティ診断の再販で協業 まず侵入可否診断から - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81cHVRTEd1OGFEcTItVG9rTWJ0TGVsT0ZsM09ERlJMaU9GU3VRTnYwVXByc3puVzhJbXl3LUJmYUJOOWJqLUNoOUJhUldLREZpLUZtVnRoWkpZOTN3WFpYZzV1eVpabDhXUEdiY29QS0EzWUxq?oc=5",
+      "description": "SB OAI JapanとSB C＆S、AIセキュリティ診断の再販で協業 まず侵入可否診断から&nbsp;&nbsp;BigGo ファイナンス",
+      "source": "BigGo ファイナンス",
+      "publishedAt": "2026-12-24T22:55:00.000Z"
     },
     {
       "title": "キヤノンITSがStrobes Security社のCTEMプラットフォーム「Strobes」の提供開始 AIによるリスク分析と攻撃者視点の検証で効果的なセキュリティ対策を支援 - Excite エキサイト",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95cjBkYkRWaWpsdm5EVjNfX3Rfc1BJWTFNdXh1d2d2MzM5VktrenhxR2lmMU02bHNfU0JkLVdQNXM2LUdHT2NRem01LV9UVTRPdE1ITjdVMHJFMlU0MGxzUzlWUmxQV2o1NFN3c3ZVMXR5OGxP?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IdmV2ODduc3pHNHVkRENJUHhsWE5WUF9jNWoxR0ltdnpVUGs5UDR6WlFaUkZuQm9VT2wwSml3Yks3Xzd3M3hzTzJqak1MaVgyM2VKUXVHVnVxS1ZOcVB4S0tITXJtdkhoVmNnZjBBeDZNa0Zv?oc=5",
       "description": "キヤノンITSがStrobes Security社のCTEMプラットフォーム「Strobes」の提供開始 AIによるリスク分析と攻撃者視点の検証で効果的なセキュリティ対策を支援&nbsp;&nbsp;Excite エキサイト",
       "source": "Excite エキサイト",
-      "publishedAt": "2026-12-22T14:10:00.000Z"
+      "publishedAt": "2026-12-22T20:10:00.000Z"
     },
     {
       "title": "シェイク シャック創業者に学ぶ、「可もなく不可もない人材」を採用してはいけない理由と「51対49のルール」 - NewsPicks",

@@ -23,6 +23,13 @@
       "publishedAt": "2026-12-24T09:16:22.000Z"
     },
     {
+      "title": "GlobalProtectを妨害可能なPAN-OSのバグにPalo Alto Networksがパッチを適用 - eSecurity Planet",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRS1JNXlqZE0xN3RxSWFTTkR4aW1oVnBGWHV1anh6elRKa09ZOFJWbXJnMEktYktPZ3J6QjZjdDR3Z0d6R01JY0R0cm10WFFTOTZwNS1NdlYxV0s2VHlXTzBta05XanpYQ0IxeFBNZjRVbVpIX1A0S1lKNmhqNzJQMXpfb2xIX3RSUFlyWDJkckJ5Y0xkWVRqQ2NKV3FWNE5VSmxmWTNxRFhVUUEwbDFKTU5tTklGUQ?oc=5",
+      "description": "GlobalProtectを妨害可能なPAN-OSのバグにPalo Alto Networksがパッチを適用&nbsp;&nbsp;eSecurity Planet",
+      "source": "eSecurity Planet",
+      "publishedAt": "2026-12-24T08:00:00.000Z"
+    },
+    {
       "title": "無料版「Nessus」でネットワーク上の機器に潜む脆弱性を調べる - ZDNET Japan",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QdTN2RWhlbHlEeGk4RVFaSFMyZV9ON3pGbW5kRzQzVXFLLWl3X3M3bzd4eG5RMVdYZy1mbnBsbmZkZDNha3d2RTlhOEpNVWtfVnc0?oc=5",
       "description": "無料版「Nessus」でネットワーク上の機器に潜む脆弱性を調べる&nbsp;&nbsp;ZDNET Japan",
@@ -35,13 +42,6 @@
       "description": "DeviceTotal、Janus netKeeper、Cynergy CTEM ～ネットワーク機器、OT/IoT機器、シャドーITを含めた企業ネットワーク全域を守る&nbsp;&nbsp;アイマガジン",
       "source": "アイマガジン",
       "publishedAt": "2026-12-20T11:36:06.000Z"
-    },
-    {
-      "title": "Sundar Pichai Unveils Gemini Titanium, a “Frontier Cybersecurity Model.” Palo Alto Has a New Kind of Rival - TIKR.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdmFzTVZ0RVZCQTRTd1RicHUwTnQxWkNEZDhGZlZwU2otaE9UVFBwT3NKNWtTS3F6bEFSaExjSnd5YVBhdzliX1ItUHFfS3NoZmxzcDJMNTNrRUJrWkJQNFdHX0FhZ3liem5LcnU3S3pFcUw0YXdUTWlON0lVeEExWGVmTHBDSWs?oc=5",
-      "description": "Sundar Pichai Unveils Gemini Titanium, a “Frontier Cybersecurity Model.” Palo Alto Has a New Kind of Rival&nbsp;&nbsp;TIKR.com",
-      "source": "TIKR.com",
-      "publishedAt": "2026-12-18T16:30:18.000Z"
     },
     {
       "title": "ウェブアプリケーションファイアウォール市場の規模、シェア、分析 2035 - Market Research Future",
@@ -58,10 +58,10 @@
       "publishedAt": "2026-12-11T08:00:00.000Z"
     },
     {
-      "title": "Palo Alto、ゼロトラスト2.0を発表 現行ソリューションは不十分と指摘 - eSecurity Planet",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOXFUU2RtWW1wbV9xb3lGU3AyMGFOMXd5SDlCaGdvMzFRWF92Qzh1OWFxc2xvOTAyazM1enVvckQ5V1ZvQ2dsbjRHMkNPNktsd1BJekR1MEFnTlZrWTkwSkJqbmptS25wZWFhSDFnYkdUS200VmctWU1iSUlzbm0wQzFTS2VVRlpNUWpYYzNCcnFqenBt?oc=5",
-      "description": "Palo Alto、ゼロトラスト2.0を発表 現行ソリューションは不十分と指摘&nbsp;&nbsp;eSecurity Planet",
-      "source": "eSecurity Planet",
+      "title": "Palo Alto PAN-OSのSAML脆弱性CVE-2026-0342、すでに悪用 - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUkkyRnRibmNvMHJHc0hpeTBUT2RQMUlVNW01ZjN1SXlvMXBVSzlFWHV1SEtoWEZmZzZZYkNuOE9jS3JycWRYZ3R4SWw3NGg2STFBR0t5R2dwV2FjYkJjUnZ5QmZ4X0pURmpqYlB3VHhLbXY3MFVLODNxdjdyQWJMMW9iOHJFeUxfQzRjV3NSUjhkN3VH?oc=5",
+      "description": "Palo Alto PAN-OSのSAML脆弱性CVE-2026-0342、すでに悪用&nbsp;&nbsp;Pasquale Pillitteri",
+      "source": "Pasquale Pillitteri",
       "publishedAt": "2026-12-11T08:00:00.000Z"
     },
     {

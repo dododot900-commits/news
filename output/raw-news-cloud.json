@@ -2,6 +2,20 @@
   "topic": "cloud",
   "articles": [
     {
+      "title": "クラウドキャッチアップまとめ（2026年12月28日）｜がちもとさん - Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1VSXRNOWpja296bzNGMWFIbW1UNmpwUlhaOThHUDdiQkk0cjRZMEdoVzdKMjNnbnpGUHFN?oc=5",
+      "description": "クラウドキャッチアップまとめ（2026年12月28日）｜がちもとさん&nbsp;&nbsp;Howl.link",
+      "source": "Howl.link",
+      "publishedAt": "2026-12-28T00:02:47.000Z"
+    },
+    {
+      "title": "Google AntigravityがフルスタックWebアプリを直接公開できる新機能追加 - X",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwdVhhNVI3R216YlMxc3FPd3JNZnJqWHdEVGI5NnZ4cEZNaWpoSURiUVlQS190Y1k2bVNTMUFNTTNlLUViT01xbGRCX2EtdHc5RG9jdmNKRQ?oc=5",
+      "description": "Google AntigravityがフルスタックWebアプリを直接公開できる新機能追加&nbsp;&nbsp;X",
+      "source": "X",
+      "publishedAt": "2026-12-27T14:51:25.000Z"
+    },
+    {
       "title": "「インフラエンジニアに残される仕事」は何か？ AI時代にこそ問われる技術力 - ITmedia",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE51VlU0WjFuYlA3NE0xelRYSkF5LVpTSU5ZbTRlSmg4Tkd5RkU3SVB6VzlIODRQSTNKSkJaOHFiaEsxQ1VTMFpOdjVLV0s3ano1YnRVOWJ2clFUdkJ5cXp1YWtMWHJXOWZ5YVk5YzZZc05tUQ?oc=5",
       "description": "「インフラエンジニアに残される仕事」は何か？ AI時代にこそ問われる技術力&nbsp;&nbsp;ITmedia",
@@ -56,20 +70,6 @@
       "description": "Cortex Framework の新機能: ERP、CRM、エッジデータを使用して Gemini エージェントをより迅速に構築&nbsp;&nbsp;Google Cloud",
       "source": "Google Cloud",
       "publishedAt": "2026-12-18T05:42:08.000Z"
-    },
-    {
-      "title": "Oracle AI Database@Azure, Google Cloud, AWS：技術記事一覧 | oracle4engineer - Oracle Blogs",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLVhMMFgyNk9HOGl0dzdLNGFSeFpudEVEWThXbWJwaEZRVk5GYXozNTZwbFhEOFBmZ2RtbUlyaXZIM3lKMjZMU3RfYU92bWpYQmVzU0V6RFlGQVVTUk1VYmFZejdjaVZQLU5nUENWRkI5eVc1UThBay1NcngwVGh1MHBWckNSdUx0NWpyTHBpcw?oc=5",
-      "description": "Oracle AI Database@Azure, Google Cloud, AWS：技術記事一覧 | oracle4engineer&nbsp;&nbsp;Oracle Blogs",
-      "source": "Oracle Blogs",
-      "publishedAt": "2026-12-16T08:00:00.000Z"
-    },
-    {
-      "title": "Google、法人・業務向けAIエージェント「Gemini エージェント」のグローバル展開と新機能を発表 - 窓の杜",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ocVp6ZVB4RTl1SlMtOHVpVDZ4S3BQWXpUVm9DYVlaZ19BMmhaU1VZZXFQN3pQVi1pNWJRcDFKMW1GbXJoYUVyc2pXVFQyWTY0c29vUThSV2NHZ21mMHRaay1UNTNxTmJT?oc=5",
-      "description": "Google、法人・業務向けAIエージェント「Gemini エージェント」のグローバル展開と新機能を発表&nbsp;&nbsp;窓の杜",
-      "source": "窓の杜",
-      "publishedAt": "2026-12-14T08:00:00.000Z"
     }
   ]
 }
