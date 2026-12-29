@@ -2,18 +2,39 @@
   "topic": "asm",
   "articles": [
     {
-      "title": "Red Hat OpenStack Services on OpenShiftにCVSS9.9の脆弱性（CVE-2026-156546）、クラスター管理者権限を取得される恐れ｜セキュリティニュース - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNE9Dc09YRW9uQU5tSFM4VlFpS2NTTmowZlZOalZVaGYycWRRM1dhd1BCU2lIaHZ5Qnotdll2VTN6VVYtZmhoZU9FLWtGbFhxakJteUtjN1FfUmFGQlVkUUNCOVMxWFZ0ZUJQc01zTk5vei0wck1aMXV6WlpRMVJUY3BRN1A3UHRHWDJIZllZcjNUMmJXNW9MQXhyUDlXUDhiSmJMVVJrVkdXQjdQWWNWaVppZmY4S19DQmpxclg4OA?oc=5",
-      "description": "Red Hat OpenStack Services on OpenShiftにCVSS9.9の脆弱性（CVE-2026-156546）、クラスター管理者権限を取得される恐れ｜セキュリティニュース&nbsp;&nbsp;合同会社ロケットボーイズ",
-      "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-27T20:00:00.000Z"
+      "title": "脆弱性管理クラウド「yamory」、セキュリティ評価プラットフォーム「Assured」運営の株式会社アシュアードが「情報セキュリティワークショップ in 越後湯沢 2024」に協賛 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yQU5KTE8yRU1ZM18tUTBmck1XRlUtMy1VNm4xUHlNQk5KMkJNdW9QY2xJX3B4Mmx4U2hDaUpIOUhmdDBjY2EwTDFFaUdSTkNxU1FWOExiTEU4dVNrT09DSDNGeXo3S21vTzk0?oc=5",
+      "description": "脆弱性管理クラウド「yamory」、セキュリティ評価プラットフォーム「Assured」運営の株式会社アシュアードが「情報セキュリティワークショップ in 越後湯沢 2024」に協賛&nbsp;&nbsp;PR TIMES",
+      "source": "PR TIMES",
+      "publishedAt": "2026-12-28T09:58:19.000Z"
     },
     {
-      "title": "Adminer 6.3.4が重大な脆弱性を修正、ただしDockerイメージはなお脆弱のまま - Meteora Web",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd2NXNnBUdnl0dE81cjhZQUdjRHJaeTdCNFJsSkRsRmVmWEhMdXNXMWJ2djdYVEJTdy03em10ZjlDSFJBOWNRZGsxMnptaUlxd1hjcnJHeVFhaS1jSU9HLV90NmU4SkJUdUNOekpWVnFVc1c0dk5PSTBkZVRWY1NqNm00Q2g0OXVzR0RlMzVUOWt1VW5sOEZNSVNhZw?oc=5",
-      "description": "Adminer 6.3.4が重大な脆弱性を修正、ただしDockerイメージはなお脆弱のまま&nbsp;&nbsp;Meteora Web",
-      "source": "Meteora Web",
-      "publishedAt": "2026-12-26T11:35:09.000Z"
+      "title": "サイバーセキュリティクラウド、国内WAF運用監視サービス市場で 2年連続売上金額シェアNo.1を獲得 - 株式会社サイバーセキュリティクラウド",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ITkJXMF93SnNTTld3TnFVcDJXUnFkNDdNeWItcV9wR2E4NEJwc05oektWWmZfT2dCeHc5NVZyTWJDWU1EU193TlBXdHNRTTZfTERXaXNsa3NHdw?oc=5",
+      "description": "サイバーセキュリティクラウド、国内WAF運用監視サービス市場で 2年連続売上金額シェアNo.1を獲得&nbsp;&nbsp;株式会社サイバーセキュリティクラウド",
+      "source": "株式会社サイバーセキュリティクラウド",
+      "publishedAt": "2026-12-28T03:24:05.000Z"
+    },
+    {
+      "title": "スリーシェイク代表・吉田が「PIVOT」に出演。辻伸弘氏と語る「AI時代のサイバー防御」 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wVEhwSEd3WDBscktuVjJGVzU5bHRmdXg4b002d19iNVc3UlJoVTJEUi1sdTIxMFhhcHh4aFZDalk3Z0hTYlFIZTdjUGpYNmZOQVNNZzBOWVYzRHBXRW9VYnZXbFJ3Qk5RTW9RZzFZeElZYlk?oc=5",
+      "description": "スリーシェイク代表・吉田が「PIVOT」に出演。辻伸弘氏と語る「AI時代のサイバー防御」&nbsp;&nbsp;ニコニコニュース",
+      "source": "ニコニコニュース",
+      "publishedAt": "2026-12-28T02:45:25.000Z"
+    },
+    {
+      "title": "スリーシェイク吉田氏出演のサイバー防御動画が公開 - Dellows News",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8zRm1hQzRkanlGVWltSk5CV3BCT1NxRHFrT2FjeHk0QlJUSGFDbmVuTXAyUGlmUWZ0QkJIU05iVlNJdzVRQ1o4?oc=5",
+      "description": "スリーシェイク吉田氏出演のサイバー防御動画が公開&nbsp;&nbsp;Dellows News",
+      "source": "Dellows News",
+      "publishedAt": "2026-12-28T01:07:54.000Z"
+    },
+    {
+      "title": "Linuxの管理者権限は「偽の返事」で奪える 24年間見逃された脆弱性を技術解説：バージョンさえ上げれば安全？ - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xc25BakJQWmM4MUM4c3ROMklidUJ3bmEzaFc4c1FlQ2pobHpzU1pOcmxvUDFKMUU0YXR5eERaX0RZMnc4eE96OXRydFNXZnpnemNJcE9DalpyTU84bjdzZ1V6cWZQd19rR0xJaG1RcGhBZw?oc=5",
+      "description": "Linuxの管理者権限は「偽の返事」で奪える 24年間見逃された脆弱性を技術解説：バージョンさえ上げれば安全？&nbsp;&nbsp;ITmedia",
+      "source": "ITmedia",
+      "publishedAt": "2026-12-27T23:15:00.000Z"
     },
     {
       "title": "「AI×専門家」の3層ハイブリッド型Webサイト脆弱性診断サービスを刷新・提供開始 - valuepress",
@@ -23,25 +44,18 @@
       "publishedAt": "2026-12-26T01:00:00.000Z"
     },
     {
-      "title": "AIで急増する脆弱性、「基本の穴」を突かれる企業―アシュアード調査 - IT Leaders",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FRHdqRlB5UjVSX3RxcDVVSWliS3MwOGNVNTk0cFVQV3BsUFZvMldUYWVFRC1Rbjl4WGZjZTh4Nll1YWhsVkllS2luR3lKazAxZ0I0?oc=5",
-      "description": "AIで急増する脆弱性、「基本の穴」を突かれる企業―アシュアード調査&nbsp;&nbsp;IT Leaders",
-      "source": "IT Leaders",
-      "publishedAt": "2026-12-25T11:06:02.000Z"
-    },
-    {
-      "title": "SB OAI JapanのAI脆弱性診断、経産省の「情報セキュリティサービス基準」に適合 - ビジネスネットワーク",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBieXNZUnpXRm4ydXJvOGw4UFJvOFhKSnFIQ25pb0QtS0xwWHpEdjVCR28zMnlybkJodTRqWUxfYUM4LVpTX1k0WV9yallHd1ZIbEZV?oc=5",
-      "description": "SB OAI JapanのAI脆弱性診断、経産省の「情報セキュリティサービス基準」に適合&nbsp;&nbsp;ビジネスネットワーク",
-      "source": "ビ��ネスネットワーク",
-      "publishedAt": "2026-12-25T01:23:57.000Z"
-    },
-    {
       "title": "SB OAI JapanとSB C＆S、AIセキュリティ診断の再販で協業 まず侵入可否診断から - BigGo ファイナンス",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81cHVRTEd1OGFEcTItVG9rTWJ0TGVsT0ZsM09ERlJMaU9GU3VRTnYwVXByc3puVzhJbXl3LUJmYUJOOWJqLUNoOUJhUldLREZpLUZtVnRoWkpZOTN3WFpYZzV1eVpabDhXUEdiY29QS0EzWUxq?oc=5",
       "description": "SB OAI JapanとSB C＆S、AIセキュリティ診断の再販で協業 まず侵入可否診断から&nbsp;&nbsp;BigGo ファイナンス",
       "source": "BigGo ファイナンス",
       "publishedAt": "2026-12-24T22:55:00.000Z"
+    },
+    {
+      "title": "内部情報を活用した「グレーボックス型Webアプリケーション脆弱性診断」提供開始 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tdnVMNmRfaDU0clZCUmtmX0lkWUVEbDRHMHRMczE3RzlSLWRySWNscGZCLXV6UGI0NDloRl8wVW1IVEtWdExoYzM5Y3lBaGdpMzBfTHlQOFhHanBKVUQ1UTBhZGFVUEhTNWhBTUdJQ0h4UE0?oc=5",
+      "description": "内部情報を活用した「グレーボックス型Webアプリケーション脆弱性診断」提供開始&nbsp;&nbsp;ニコニコニュース",
+      "source": "ニコニコニュース",
+      "publishedAt": "2026-12-23T08:48:16.000Z"
     },
     {
       "title": "キヤノンITSがStrobes Security社のCTEMプラットフォーム「Strobes」の提供開始 AIによるリスク分析と攻撃者視点の検証で効果的なセキュリティ対策を支援 - Excite エキサイト",
@@ -51,7 +65,7 @@
       "publishedAt": "2026-12-22T20:10:00.000Z"
     },
     {
-      "title": "シェイク シャック創業者に学ぶ、「可もなく不可もない人材」を採用してはいけない理由と「51対49のルール」 - NewsPicks",
+      "title": "シェイク シャック創業者に学ぶ、「可もなく不可もない��材」を採用してはいけない理由と「51対49のルール」 - NewsPicks",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wbi1xX2RnOHdnQzgtRHRxVlZGbzRrWW12VThnUEdnRi1DcENReFZmX3RDQm9HOUl4T1d1N2tKaGRadFlIZk5mREtnb2k?oc=5",
       "description": "シェイク シャック創業者に学ぶ、「可もなく不可もない人材」を採用してはいけない理由と「51対49のルール」&nbsp;&nbsp;NewsPicks",
       "source": "NewsPicks",
@@ -86,25 +100,11 @@
       "publishedAt": "2026-11-24T08:00:00.000Z"
     },
     {
-      "title": "統合セキュリティプラットフォーム「Securify」、 Japan IT Week／Japan DX & AX Week【関西】2026 に出展 - ZDNET Japan",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93WUhMZW9JdUJJRnh1VExHV05WamJOQ2NQZFZMOHllSWNxTnpKcWI2TGwwWEdjTzNMWFpqcFp4dlpfXzVYbUFBWExWdGhvaGV2ZHRB?oc=5",
-      "description": "統合セキュリティプラットフォーム「Securify」、 Japan IT Week／Japan DX & AX Week【関西】2026 に出展&nbsp;&nbsp;ZDNET Japan",
-      "source": "ZDNET Japan",
-      "publishedAt": "2026-11-11T08:00:00.000Z"
-    },
-    {
       "title": "アタックサーフェスマネジメント（ASM）とは何かを図解、専門家の製品選定のキモとは - ビジネス+IT",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtZmFvZDBlU05EakZiclhudjdDZEVtUEdUMWxHZjVObnhUd0dlZ1R1T1NmdkpUcjh4STVDdzdYZTFYQlJEU1NpWUhpRld0Um4tWlFR?oc=5",
       "description": "アタックサーフェスマネジメント（ASM）とは何かを図解、専門家の製品選定のキモとは&nbsp;&nbsp;ビジネス+IT",
       "source": "ビジネス+IT",
       "publishedAt": "2026-11-06T08:00:00.000Z"
-    },
-    {
-      "title": "政府・関係機関による不正アクセスへの注意喚起を受け、Securify「外部公開システム 点検プラン」の無償提供を開始 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYV1dkLWowbDhOdnA0ZFJZQmozVTdqS1JzeG1HYnIwR1ZMc2JnY2Z6b1l1YkR5UE0wbWxzTGV5aXhVU29lTS1meDAwTUZUcWVNMkNieXF3NFZZVjNmeFI1Z2hUVExtaHAxYmc?oc=5",
-      "description": "政府・関係機関による不正アクセスへの注意喚起を受け、Securify「外部公開システム 点検プラン」の無償提供を開始&nbsp;&nbsp;PR TIMES",
-      "source": "PR TIMES",
-      "publishedAt": "2026-10-23T07:00:00.000Z"
     }
   ]
 }
