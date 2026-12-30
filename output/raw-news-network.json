@@ -2,6 +2,13 @@
   "topic": "network",
   "articles": [
     {
+      "title": "脆弱性ではなくトーク術で突破：かつてFBIに家宅捜索された少年が企業ファイアウォールを回避する手口 - 深潮TechFlow",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSzlwN1h4c2VISnV6MmU3TWZ2OU9nNUx5eU5nZ3ROOUhiUGlkZExhcVNCRkx1VjMyQlQtUmVGbVlGdGt0OWJvQkpiZXFrZzlReWJPa0RTNWxGRnFGYTFYUk43cFgxYjZsaTgwdFJHMElNaXd3V0NhcWxxN0hMN0JCVDlZdFpDQQ?oc=5",
+      "description": "脆弱性ではなくトーク術で突破：かつてFBIに家宅捜索された少年が企業ファイアウォールを回避する手口&nbsp;&nbsp;深潮TechFlow",
+      "source": "深潮TechFlow",
+      "publishedAt": "2026-12-29T12:22:39.000Z"
+    },
+    {
       "title": "GlobalProtectを妨害可能なPAN-OSのバグにPalo Alto Networksがパッチを適用 - eSecurity Planet",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRS1JNXlqZE0xN3RxSWFTTkR4aW1oVnBGWHV1anh6elRKa09ZOFJWbXJnMEktYktPZ3J6QjZjdDR3Z0d6R01JY0R0cm10WFFTOTZwNS1NdlYxV0s2VHlXTzBta05XanpYQ0IxeFBNZjRVbVpIX1A0S1lKNmhqNzJQMXpfb2xIX3RSUFlyWDJkckJ5Y0xkWVRqQ2NKV3FWNE5VSmxmWTNxRFhVUUEwbDFKTU5tTklGUQ?oc=5",
       "description": "GlobalProtectを妨害可能なPAN-OSのバグにPalo Alto Networksがパッチを適用&nbsp;&nbsp;eSecurity Planet",
@@ -16,11 +23,25 @@
       "publishedAt": "2026-12-26T06:48:36.000Z"
     },
     {
+      "title": "ネットワークセキュリティファイアウォールのメーカー別シェアと動向 - pando.life",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBlVGJlREUzdXEwanVYeFkwYUdKNW4yQl8tbi1SclZ3bF9zaURPWXN1dGdmWVpUclh5eU44YUgxRnRicGFWbkJfTDZB?oc=5",
+      "description": "ネットワークセキュリティファイアウォールのメーカー別シェアと動向&nbsp;&nbsp;pando.life",
+      "source": "pando.life",
+      "publishedAt": "2026-12-25T10:03:10.000Z"
+    },
+    {
       "title": "無料版「Nessus」でネットワーク上の機器に潜む脆弱性を調べる - ZDNET Japan",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QdTN2RWhlbHlEeGk4RVFaSFMyZV9ON3pGbW5kRzQzVXFLLWl3X3M3bzd4eG5RMVdYZy1mbnBsbmZkZDNha3d2RTlhOEpNVWtfVnc0?oc=5",
       "description": "無料版「Nessus」でネットワーク上の機器に潜む脆弱性を調べる&nbsp;&nbsp;ZDNET Japan",
       "source": "ZDNET Japan",
       "publishedAt": "2026-12-24T00:55:00.000Z"
+    },
+    {
+      "title": "ファイアウォールソフトウェア・製品おすすめ12選！比較表と選び方・価格を解説 - サイバーセキュリティ.com",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjdzV4dnEyNjJjTHNpMUJ1TGhmMXgzYTdyeG9vaFg4NmNtTUlGeG1PZzY2WTFQMnY0SXIxaG9zdjhzaFBfTndVYmdhbjNuVnQ5c0pB?oc=5",
+      "description": "ファイアウォールソフトウェア・製品おすすめ12選！比較表と選び方・価格を解説&nbsp;&nbsp;サイバーセキュリティ.com",
+      "source": "サイバーセキュリティ.com",
+      "publishedAt": "2026-12-21T08:00:00.000Z"
     },
     {
       "title": "DeviceTotal、Janus netKeeper、Cynergy CTEM ～ネットワーク機器、OT/IoT機器、シャドーITを含めた企業ネットワーク全域を守る - アイマガジン",
@@ -44,32 +65,11 @@
       "publishedAt": "2026-12-11T08:00:00.000Z"
     },
     {
-      "title": "Palo Alto PAN-OSのSAML脆弱性CVE-2026-0342、すでに悪用 - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUkkyRnRibmNvMHJHc0hpeTBUT2RQMUlVNW01ZjN1SXlvMXBVSzlFWHV1SEtoWEZmZzZZYkNuOE9jS3JycWRYZ3R4SWw3NGg2STFBR0t5R2dwV2FjYkJjUnZ5QmZ4X0pURmpqYlB3VHhLbXY3MFVLODNxdjdyQWJMMW9iOHJFeUxfQzRjV3NSUjhkN3VH?oc=5",
-      "description": "Palo Alto PAN-OSのSAML脆弱性CVE-2026-0342、すでに悪用&nbsp;&nbsp;Pasquale Pillitteri",
-      "source": "Pasquale Pillitteri",
-      "publishedAt": "2026-12-11T08:00:00.000Z"
-    },
-    {
       "title": "12月のネットワーク機器新製品まとめ 有線LANをもう1本増やすならバッファロー「LSW-GT-3US/BK」 - インターネットコム",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaNUt3c3JlME1kamhURm1RVmU1NFM3ZEs3bU1xRndHSDZEOTNMd3FLcjFOYTJSV3RVbWRUdm1kbkc1cV9JNWJkemdCcUE0TTJ3S0ZIQVNFazY3eUlzMUVYVGZLN0dlS1nSAWxBVV95cUxOQmFsekVCQWlqc20tOU5mOTFlYmNObG9YcnF6dUJlSlp4NS1HZllzS1B4UkNLTlN0Qmd2dVBNb2pYNGFuQmtmcjcyNVVBb3JIaTBCek1nWThsODJMTnBmQ1FDM3RqSVFxejBYdS0?oc=5",
       "description": "12月のネットワーク機器新製品まとめ 有線LANをもう1本増やすならバッファロー「LSW-GT-3US/BK」&nbsp;&nbsp;インターネットコム",
-      "source": "イン��ーネットコム",
+      "source": "インターネットコム",
       "publishedAt": "2026-12-10T08:00:00.000Z"
-    },
-    {
-      "title": "アルファネット、AIとホワイトハッカーによる「AI ネットワーク脆弱性診断サービス」を提供開始 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDRlBlMXhUZ0ZoS2tCd1ktVUpxSDljY0RvZE5NUW9ESHNIRDZGNXlrRVc5blBJcmNLWGpRWU5HWlMzVlZwdFdlQmFSSEFxazRuV0h4dmc1ZGNGYVczWmwtdVJvbzNOOWYtbU9F?oc=5",
-      "description": "アルファネット、AIとホワイトハッカーによる「AI ネットワーク脆弱性診断サービス」を提供開始&nbsp;&nbsp;PR TIMES",
-      "source": "PR TIMES",
-      "publishedAt": "2026-12-01T08:00:00.000Z"
-    },
-    {
-      "title": "DellのネットワークOS「Enterprise SONiC」に重大な脆弱性(CVE-2026-103782 他)、CVSS最大9.9 独自コードの13件をバージョン4.6.1で修正|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcFlxZFMwUGl4M3lXbkFVdkdSN3dkT2YzLUY1aHp3Wk8yc3ZDQnIyY0lvcWRCSV9GWThnVWh4VVFtaGlfSnhaX2pNaGswY0E3ZGR5LUtnZnhsMUJ5UWdGd04wdGtOUkNEeFNfQUFvNldYNjQ2T3pnVk9DR3RrU2kwQjU3TjQwN01OQlY3dVpVajRnSW5yUlhkcw?oc=5",
-      "description": "DellのネットワークOS「Enterprise SONiC」に重大な脆弱性(CVE-2026-103782 他)、CVSS最大9.9 独自コードの13件をバージョン4.6.1で修正|セキュリティニュースのセキュリティ対策Lab&nbsp;&nbsp;合同会社ロケットボーイズ",
-      "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-11-27T08:00:00.000Z"
     }
   ]
 }

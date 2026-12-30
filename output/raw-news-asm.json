@@ -2,6 +2,27 @@
   "topic": "asm",
   "articles": [
     {
+      "title": "HaloPSAのゼロデイ脆弱性「Halo2Shell」、PoC公開後に悪用を確認 自社運用の利用者に侵害調査を要請 - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PQzBaYjhVcjhkT2t0SnMySmltT2VlTDVkaVFqbXhXQ3BwamlaS1BJcUxGaXl5SXFZSnpVSVVTeU9peDF1OTVuVzdWWG4wbHFoVWMxNFRUWTlpWDR4d0k3SlM2MmdjMmZadkZJczBzQUlrRVppaWc?oc=5",
+      "description": "HaloPSAのゼロデイ脆弱性「Halo2Shell」、PoC公開後に悪用を確認 自社運用の利用者に侵害調査を要請&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "source": "合同���社ロケットボーイズ",
+      "publishedAt": "2026-12-29T22:00:00.000Z"
+    },
+    {
+      "title": "CAREL bossに攻撃、認証情報の脆弱性を悪用 - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeWJIM04tajVqbk1FZjF1M05pNTZwM1F6RS1kd19fY082NGx1SUtyczk3OE5jRTEybE1zZ2ZXVTlKazVCM2dRSURrU1pqcmdQMVF4UTJaOHYyTFFlc2hjMllHQnJEbzdBa3NZbTQ4dHM0SjVhb2pGY0p3RVB4MXI3MDJpWkdqRVB5OHlnOEhsNWdyY1ZwbW5DS0pB?oc=5",
+      "description": "CAREL bossに攻撃、認証情報の脆弱性を悪用&nbsp;&nbsp;Pasquale Pillitteri",
+      "source": "Pasquale Pillitteri",
+      "publishedAt": "2026-12-29T19:29:47.000Z"
+    },
+    {
+      "title": "CSE、日本企業に最適化された進化系EASMプラットフォーム「RiskSen..（株式会社シー・エス・イー プレスリリース） - 財経新聞",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tZ0ZEVDg1bzNHcDVRRVN0V3c5RExHa3F0OHJ6cVpCZHdYZGZ6bVl0UmpVVXlOMVhBUUUzTS1PYXJUWk0tcGQ3MFQ2U1hITXlfVlhlMg?oc=5",
+      "description": "CSE、日本企業に最適化された進化系EASMプラットフォーム「RiskSen..（株式会社シー・エス・イー プレスリリース）&nbsp;&nbsp;財経新聞",
+      "source": "財経新聞",
+      "publishedAt": "2026-12-29T04:56:11.000Z"
+    },
+    {
       "title": "脆弱性管理クラウド「yamory」、セキュリティ評価プラットフォーム「Assured」運営の株式会社アシュアードが「情報セキュリティワークショップ in 越後湯沢 2024」に協賛 - PR TIMES",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yQU5KTE8yRU1ZM18tUTBmck1XRlUtMy1VNm4xUHlNQk5KMkJNdW9QY2xJX3B4Mmx4U2hDaUpIOUhmdDBjY2EwTDFFaUdSTkNxU1FWOExiTEU4dVNrT09DSDNGeXo3S21vTzk0?oc=5",
       "description": "脆弱性管理クラウド「yamory」、セキュリティ評価プラットフォーム「Assured」運営の株式会社アシュアードが「情報セキュリティワークショップ in 越後湯沢 2024」に協賛&nbsp;&nbsp;PR TIMES",
@@ -9,16 +30,9 @@
       "publishedAt": "2026-12-28T09:58:19.000Z"
     },
     {
-      "title": "サイバーセキュリティクラウド、国内WAF運用監視サービス市場で 2年連続売上金額シェアNo.1を獲得 - 株式会社サイバーセキュリティクラウド",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ITkJXMF93SnNTTld3TnFVcDJXUnFkNDdNeWItcV9wR2E4NEJwc05oektWWmZfT2dCeHc5NVZyTWJDWU1EU193TlBXdHNRTTZfTERXaXNsa3NHdw?oc=5",
-      "description": "サイバーセキュリティクラウド、国内WAF運用監視サービス市場で 2年連続売上金額シェアNo.1を獲得&nbsp;&nbsp;株式会社サイバーセキュリティクラウド",
-      "source": "株式会社サイバーセキュリティクラウド",
-      "publishedAt": "2026-12-28T03:24:05.000Z"
-    },
-    {
       "title": "スリーシェイク代表・吉田が「PIVOT」に出演。辻伸弘氏と語る「AI時代のサイバー防御」 - ニコニコニュース",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wVEhwSEd3WDBscktuVjJGVzU5bHRmdXg4b002d19iNVc3UlJoVTJEUi1sdTIxMFhhcHh4aFZDalk3Z0hTYlFIZTdjUGpYNmZOQVNNZzBOWVYzRHBXRW9VYnZXbFJ3Qk5RTW9RZzFZeElZYlk?oc=5",
-      "description": "スリーシェイク代表・吉田が「PIVOT」に出演。辻伸弘氏と語る「AI時代のサイバー防御」&nbsp;&nbsp;ニコニコニュース",
+      "description": "スリーシェイク代表・吉田が「PIVOT」に出演。辻伸弘氏と語る「AI時代のサ���バー防御」&nbsp;&nbsp;ニコニコニュース",
       "source": "ニコニコニュース",
       "publishedAt": "2026-12-28T02:45:25.000Z"
     },
@@ -28,13 +42,6 @@
       "description": "スリーシェイク吉田氏出演のサイバー防御動画が公開&nbsp;&nbsp;Dellows News",
       "source": "Dellows News",
       "publishedAt": "2026-12-28T01:07:54.000Z"
-    },
-    {
-      "title": "Linuxの管理者権限は「偽の返事」で奪える 24年間見逃された脆弱性を技術解説：バージョンさえ上げれば安全？ - ITmedia",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xc25BakJQWmM4MUM4c3ROMklidUJ3bmEzaFc4c1FlQ2pobHpzU1pOcmxvUDFKMUU0YXR5eERaX0RZMnc4eE96OXRydFNXZnpnemNJcE9DalpyTU84bjdzZ1V6cWZQd19rR0xJaG1RcGhBZw?oc=5",
-      "description": "Linuxの管理者権限は「偽の返事」で奪える 24年間見逃された脆弱性を技術解説：バージョンさえ上げれば安全？&nbsp;&nbsp;ITmedia",
-      "source": "ITmedia",
-      "publishedAt": "2026-12-27T23:15:00.000Z"
     },
     {
       "title": "「AI×専門家」の3層ハイブリッド型Webサイト脆弱性診断サービスを刷新・提供開始 - valuepress",
@@ -51,25 +58,18 @@
       "publishedAt": "2026-12-24T22:55:00.000Z"
     },
     {
-      "title": "内部情報を活用した「グレーボックス型Webアプリケーション脆弱性診断」提供開始 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tdnVMNmRfaDU0clZCUmtmX0lkWUVEbDRHMHRMczE3RzlSLWRySWNscGZCLXV6UGI0NDloRl8wVW1IVEtWdExoYzM5Y3lBaGdpMzBfTHlQOFhHanBKVUQ1UTBhZGFVUEhTNWhBTUdJQ0h4UE0?oc=5",
-      "description": "内部情報を活用した「グレーボックス型Webアプリケーション脆弱性診断」提供開始&nbsp;&nbsp;ニコニコニュース",
-      "source": "ニコニコニュース",
-      "publishedAt": "2026-12-23T08:48:16.000Z"
+      "title": "内部情報を活用した「グレーボックス型Webアプリケーション脆弱性診断」提供開始 | 兵庫関連のプレスリリース - 神戸新聞",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wYjAxTWh3UTc1cVRTVFl6UUNfUTZuWlhCaE9uNmYwbW10RWxWMkUwMEZ1YVBYZ2sxTDVUY1U2UjdWYk4tazM4dUw2UkJSNmdUOVlnRmI5ZXNJX1pUNTMzejNBc1NWOWF4elpyc2J5MA?oc=5",
+      "description": "内部情報を活用した「グレーボックス型Webアプリケーション脆弱性診断」提供開始 | 兵庫関連のプレスリリース&nbsp;&nbsp;神戸新聞",
+      "source": "神戸新聞",
+      "publishedAt": "2026-12-23T02:00:00.000Z"
     },
     {
-      "title": "キヤノンITSがStrobes Security社のCTEMプラットフォーム「Strobes」の提供開始 AIによるリスク分析と攻撃者視点の検証で効果的なセキュリティ対策を支援 - Excite エキサイト",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IdmV2ODduc3pHNHVkRENJUHhsWE5WUF9jNWoxR0ltdnpVUGs5UDR6WlFaUkZuQm9VT2wwSml3Yks3Xzd3M3hzTzJqak1MaVgyM2VKUXVHVnVxS1ZOcVB4S0tITXJtdkhoVmNnZjBBeDZNa0Zv?oc=5",
-      "description": "キヤノンITSがStrobes Security社のCTEMプラットフォーム「Strobes」の提供開始 AIによるリスク分析と攻撃者視点の検証で効果的なセキュリティ対策を支援&nbsp;&nbsp;Excite エキサイト",
-      "source": "Excite エキサイト",
-      "publishedAt": "2026-12-22T20:10:00.000Z"
-    },
-    {
-      "title": "シェイク シャック創業者に学ぶ、「可もなく不可もない��材」を採用してはいけない理由と「51対49のルール」 - NewsPicks",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wbi1xX2RnOHdnQzgtRHRxVlZGbzRrWW12VThnUEdnRi1DcENReFZmX3RDQm9HOUl4T1d1N2tKaGRadFlIZk5mREtnb2k?oc=5",
-      "description": "シェイク シャック創業者に学ぶ、「可もなく不可もない人材」を採用してはいけない理由と「51対49のルール」&nbsp;&nbsp;NewsPicks",
-      "source": "NewsPicks",
-      "publishedAt": "2026-12-21T21:00:00.000Z"
+      "title": "キヤノンITS、悪用されうる脆弱性や攻撃経路を可視化しリスクを優先度���けするCTEM基盤「Strobes」を提供 - クラウド Watch",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CTUtUa2NrREFGeWxKMFFYcjdwLV9Ibm9CLVJzMjB3ajBNV3BxTTlKR0lFRkR1UlpxUEZxMzNLckRhamxobk8tSGhadzhxcXd2MDYwTm1ZbFpDQXl3M1lzSDg2OGF1bTg?oc=5",
+      "description": "キヤノンITS、悪用されうる脆弱性や攻撃経路を可視化しリスクを優先度付けするCTEM基盤「Strobes」を提供&nbsp;&nbsp;クラウド Watch",
+      "source": "クラウド Watch",
+      "publishedAt": "2026-12-21T08:15:00.000Z"
     },
     {
       "title": "DeviceTotal、Janus netKeeper、Cynergy CTEM ～ネットワーク機器、OT/IoT機器、シャドーITを含めた企業ネットワーク全域を守る - アイマガジン",
@@ -77,13 +77,6 @@
       "description": "DeviceTotal、Janus netKeeper、Cynergy CTEM ～ネットワーク機器、OT/IoT機器、シャドーITを含めた企業ネットワーク全域を守る&nbsp;&nbsp;アイマガジン",
       "source": "アイマガジン",
       "publishedAt": "2026-12-20T11:36:06.000Z"
-    },
-    {
-      "title": "キヤノンITS、CTEMサービス「Strobes」を提供、AIが攻撃を試して悪用できる脆弱性を特定 - IT Leaders",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56QTh4X1Q1b3dmYUF1RTlSUUZwMEtOU0pLR1o3amowdTdwVGNyYk5tNEpqY3VNRmNXSzNSVGdueXVwN3o5MUpSbWd4NXlmVld0OURB?oc=5",
-      "description": "キヤノンITS、CTEMサービス「Strobes」を提供、AIが攻撃を試して悪用できる脆弱性を特定&nbsp;&nbsp;IT Leaders",
-      "source": "IT Leaders",
-      "publishedAt": "2026-12-18T06:44:07.000Z"
     },
     {
       "title": "アタックサーフェス管理市場が56.7％増 ITRが指摘する「可視化の次」の役割：IT調査ピックアップ - ITmedia",
@@ -98,6 +91,13 @@
       "description": "攻撃対象領域管理（ASM）市場、2035年に100億米ドル規模へ拡大予測｜サイバー攻撃の高度化とデジタル資産の可視化需要が成長を後押し&nbsp;&nbsp;Newscast.jp",
       "source": "Newscast.jp",
       "publishedAt": "2026-11-24T08:00:00.000Z"
+    },
+    {
+      "title": "統合セキュリティプラットフォーム「Securify」、Japan IT Week／Japan DX & AX Week【関西】2026 に出展 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2dDVNbFg0bnZWSWUxRVczVkxlOUE2eEp0YmE4dEttZy02Njc4YmU1VFc5UTVxa1dmVFJ4RVdSaEYwSWN0dXN1dHJaU09YSFZHOUQtNXItRi1uTGdBeHNyTXBiZEFHU3dBNXVv?oc=5",
+      "description": "統合セキュリティプラットフォーム「Securify」、Japan IT Week／Japan DX & AX Week【関西】2026 に出展&nbsp;&nbsp;PR TIMES",
+      "source": "PR TIMES",
+      "publishedAt": "2026-11-11T08:00:00.000Z"
     },
     {
       "title": "アタックサーフェスマネジメント（ASM）とは何かを図解、専門家の製品選定のキモとは - ビジネス+IT",
