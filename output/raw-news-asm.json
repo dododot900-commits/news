@@ -2,25 +2,25 @@
   "topic": "asm",
   "articles": [
     {
+      "title": "W3Cへの侵入に悪用されたNu HTML Checkerの脆弱性、米CISAが「CVE-2026-161211」をKEVに追加 - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNanU5UlpNeTM3b3JGX2xwTXJqSWZRZ1hiMTZRUC1iNDBzT21WT2dzSXZISXVJU29mSFloOWJwR1ZwemdWWG91SGpHYUFFMXU1Nl9Fb0htUUVETHdaeTVjbjZWRUQzUkxJbTBvYXh3X2NuYkhIcU1FMTRoTTI3T0VYakcyU2xUc3dqVVZyMWJzVk9uZE1QemJMZHFvblREdw?oc=5",
+      "description": "W3Cへの侵入に悪用されたNu HTML Checkerの脆弱性、米CISAが「CVE-2026-161211」をKEVに追加&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "source": "合同会社ロケットボーイズ",
+      "publishedAt": "2027-01-01T23:30:00.000Z"
+    },
+    {
+      "title": "Vite+の脆弱性「CVE-2026-162119」でPoC公開、バージョン確認時にも開発端末でコード実行の恐れ｜セキュリティニュース - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeGx2eFpDazJSV1d4WF9RTktQSVQyQ2Jkczh3Q1dDMDdPNEtoMEs1ZWdSY1V1MjhidktuczAySFhNSm1SWElhN3JEQVY4QWw5T3Q4SmtfWEtsVkFvbFJqWnFTZG9mUWVUb1dmeVBuQU1YeVNOdnJTRlVzOEJMamVoMklmcUw?oc=5",
+      "description": "Vite+の脆弱性「CVE-2026-162119」でPoC公開、バージョン確認時にも開発端末でコード実行の恐れ｜セキュリティニュース&nbsp;&nbsp;合同会社ロケットボーイズ",
+      "source": "合同会社ロケットボーイズ",
+      "publishedAt": "2027-01-01T03:00:00.000Z"
+    },
+    {
       "title": "データベース管理ツール「Adminer」にCVSS 9.8の脆弱性、ログイン前にコードを実行できるPoC公開｜セキュリティニュース - 合同会社ロケットボーイズ",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMUVEeXpKcUwzRzIyV2dmMlNMLXB4b0c5UENiVkhPY0E0bzc5ODI3andyZE5ESEVGM1c1XzZwUWxaSndsOXBaR1hXMzNMRU55U1hyRm0wZkc4WFltWVhVMjJlSEExSXAyaXRuQklBN0tnVTZxXzNKakVWckRKd2k5SHhvUQ?oc=5",
       "description": "データベース管理ツール「Adminer」にCVSS 9.8の脆弱性、ログイン前にコードを実行できるPoC公開｜セキュリティニュース&nbsp;&nbsp;合同会社ロケットボーイズ",
       "source": "合同会社ロケットボーイズ",
       "publishedAt": "2026-12-31T11:00:00.000Z"
-    },
-    {
-      "title": "IT資産管理ツール「GLPI」とプラグインの脆弱性2件が悪用、米CISAが2020年公表の問題もKEVに追加｜セキュリティニュース - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSlU4ZHB1a05Fek5YUDEwaHZJelkyajIwcXhLWjFUU2ZNb0dvNVUwM09uenY4dEFXZjA2OWtaeWgzb20zaXd0QWsxYVJtQ00xd1JfVy1XLUpsNnEzZ09FbmU2NXFkdkpxU0FaUHBtVUhzQjh6Tmp4QXNHZlhybDZ6amZvSGlFTFU?oc=5",
-      "description": "IT資産管理ツール「GLPI」とプラグインの脆弱性2件が悪用、米CISAが2020年公表の問題もKEVに追加｜セキュリティニュース&nbsp;&nbsp;合同会社ロケットボーイズ",
-      "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-31T10:00:00.000Z"
-    },
-    {
-      "title": "CactiにCVSS 9.8の脆弱性、ログインせずに管理者アカウントを作成できるPoC公開｜セキュリティニュース - 合同会社ロケットボーイズ",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSERMbE5fa3A2dzA3Tk1BQjl1a0E0Z0poR0RHSUNoY1otMW1ua1JjWF80TDR3MHQ1b2NHVzlpQmFjbmdtLXBWV1U1S1RYX0gydmtCTmNVWFZHU0h0dHpNalZmMV9DN1dSamNIU3JUNG1iWTdvVHBYcVM5cXlvVjR6SnBYNkdqLTJpRkg0bFRn?oc=5",
-      "description": "CactiにCVSS 9.8の脆弱性、ログインせずに管理者アカウントを作成できるPoC公開｜セキュリティニュース&nbsp;&nbsp;合同会社ロケットボーイズ",
-      "source": "合同会社ロケットボーイズ",
-      "publishedAt": "2026-12-31T09:00:00.000Z"
     },
     {
       "title": "GENSHI AIが診療システム向け診断を開始、修正後の再確認も支援 - とれまがニュース",
@@ -32,7 +32,7 @@
     {
       "title": "GENSHI AI、医療機関・医療システムに特化したセキュリティ診断「MedGuard」を提供開始 - ニコニコニュース",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0ckhIM2pOYmo2Ym9qS010cnhZdE84ajVITGgxUWVocEdHWllRWE5uaF82YUNETDB1Ny15UnZaem1EalpZTnNCWk14amx0SU5IZFhuZi1PNTVyeHRucng4Z05FNkd6cC1fcnF6aVd5bHI1b2s?oc=5",
-      "description": "GENSHI AI、医療機関・医療システムに特化したセキュリティ診断「MedGuard」��提供開始&nbsp;&nbsp;ニコニコニュース",
+      "description": "GENSHI AI、医療機関・医療システムに特化したセキュリティ診断「MedGuard」を提供開始&nbsp;&nbsp;ニコニコニュース",
       "source": "ニコニコニュース",
       "publishedAt": "2026-12-31T03:00:12.000Z"
     },
@@ -44,7 +44,7 @@
       "publishedAt": "2026-12-31T02:54:00.000Z"
     },
     {
-      "title": "CSE、日本企業に最適化された進化系EASMプラットフォーム「RiskSen..（株式会社シー・エス・イー プレスリリース） - 財経新聞",
+      "title": "CSE、日本企業に最適化された進化系EASMプラットフォーム「RiskSen..（株式会社シー・エス・��ー プレスリリース） - 財経新聞",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tZ0ZEVDg1bzNHcDVRRVN0V3c5RExHa3F0OHJ6cVpCZHdYZGZ6bVl0UmpVVXlOMVhBUUUzTS1PYXJUWk0tcGQ3MFQ2U1hITXlfVlhlMg?oc=5",
       "description": "CSE、日本企業に最適化された進化系EASMプラットフォーム「RiskSen..（株式会社シー・エス・イー プレスリリース）&nbsp;&nbsp;財経新聞",
       "source": "財経新聞",
@@ -52,7 +52,7 @@
     },
     {
       "title": "スリーシェイク代表・吉田が「PIVOT」に出演。辻伸弘氏と語る「AI時代のサイバー防御」 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wVEhwSEd3WDBscktuVjJGVzU5bHRmdXg4b002d19iNVc3UlJoVTJEUi1sdTIxMFhhcHh4aFZDalk3Z0hTYlFIZTdjUGpYNmZOQVNNZzBOWVYzRHBXRW9VYnZXbFJ3Qk5RTW9RZzFZeElZYlk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tRlZRT2lYaGdZeUc4THBzT1M5cklIWmljS0JZcVZDMDYtZlR3alRWYkxINGNfQXdsdHlyS2NvTnJ1V1pXeWdYa1p5NlNDd09JVVA3Vw?oc=5",
       "description": "スリーシェイク代表・吉田が「PIVOT」に出演。辻伸弘氏と語る「AI時代のサイバー防御」&nbsp;&nbsp;ニコニコニュース",
       "source": "ニコニコニュース",
       "publishedAt": "2026-12-28T02:45:25.000Z"
@@ -65,18 +65,11 @@
       "publishedAt": "2026-12-28T02:01:31.000Z"
     },
     {
-      "title": "スリーシェイク吉田氏出演のサイバー防御動画が公開 - Dellows News",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8zRm1hQzRkanlGVWltSk5CV3BCT1NxRHFrT2FjeHk0QlJUSGFDbmVuTXAyUGlmUWZ0QkJIU05iVlNJdzVRQ1o4?oc=5",
-      "description": "スリーシェイク吉田氏出演のサイバー防御動画が公開&nbsp;&nbsp;Dellows News",
-      "source": "Dellows News",
-      "publishedAt": "2026-12-28T01:00:02.000Z"
-    },
-    {
-      "title": "キヤノンITS、悪用されうる脆弱性や攻撃経路を可視化しリスクを優先度���けするCTEM基盤「Strobes」を提供 - クラウド Watch",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CTUtUa2NrREFGeWxKMFFYcjdwLV9Ibm9CLVJzMjB3ajBNV3BxTTlKR0lFRkR1UlpxUEZxMzNLckRhamxobk8tSGhadzhxcXd2MDYwTm1ZbFpDQXl3M1lzSDg2OGF1bTg?oc=5",
-      "description": "キヤノンITS、悪用されうる脆弱性や攻撃経路を可視化しリスクを優先度付けするCTEM基盤「Strobes」を提供&nbsp;&nbsp;クラウド Watch",
-      "source": "クラウド Watch",
-      "publishedAt": "2026-12-21T08:15:00.000Z"
+      "title": "自動脆弱性診断ツール『Securify』がアップデート！ポートスキャン、JavaScript認証など複数の機能追加！ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53WFZKOFZhSmwxMG1Md1lvUi1ncW00eVZ5NTRabEhXT2E5MVYxakVyalhtOFJ1ck9zc2dqN0RGSm44WjY0eG55R1VqUWwwaTF1bXlJTDJ1OHVSbEZ5YmQ3MjhZM2NkYVo4ekRj?oc=5",
+      "description": "自動脆弱性診断ツール『Securify』がアップデート！ポートスキャン、JavaScript認証など複数の機能追加！&nbsp;&nbsp;PR TIMES",
+      "source": "PR TIMES",
+      "publishedAt": "2026-12-21T00:05:45.000Z"
     },
     {
       "title": "DeviceTotal、Janus netKeeper、Cynergy CTEM ～ネットワーク機器、OT/IoT機器、シャドーITを含めた企業ネットワーク全域を守る - アイマガジン",
@@ -84,6 +77,13 @@
       "description": "DeviceTotal、Janus netKeeper、Cynergy CTEM ～ネットワーク機器、OT/IoT機器、シャドーITを含めた企業ネットワーク全域を守る&nbsp;&nbsp;アイマガジン",
       "source": "アイマガジン",
       "publishedAt": "2026-12-20T11:36:06.000Z"
+    },
+    {
+      "title": "キヤノンITSがStrobes Security社のCTEMプラットフォーム「Strobes」の提供開始 AIによるリスク分析と攻撃者視点の検証で効果的なセキュリティ対策を支援 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LU3J1cVk1Y3BRUGRHRHNwWlp6NHZaa245X2hPXzltQk40MjdxWl9xcjdYX0pYWU1jNUxUU1N6eWREN3JpMXhEenVmcm02WTUyUFEwSno3NHBzWEtxR1RINnJqR0NIblVzSXM4?oc=5",
+      "description": "キヤノンITSがStrobes Security社のCTEMプラットフォーム「Strobes」の提供開始 AIによるリスク分析と攻撃者視点の検証で効果的なセキュリティ対策を支援&nbsp;&nbsp;PR TIMES",
+      "source": "PR TIMES",
+      "publishedAt": "2026-12-18T08:00:00.000Z"
     },
     {
       "title": "アタックサーフェス管理市場が56.7％増 ITRが指摘する「可視化の次」の役割：IT調査ピックアップ - ITmedia",
